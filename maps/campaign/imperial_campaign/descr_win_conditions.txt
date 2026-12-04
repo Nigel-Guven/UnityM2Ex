@@ -1,375 +1,236 @@
-england
-hold_regions Jerusalem_Province 
-take_regions 45
+wales
+hold_regions Caernarvon_Province Dublin_Province London_Province Cairo_Province 
+take_regions 50
+outlive england, scotland
 short_campaign hold_regions
-take_regions 15
-outlive france scotland
-
-france
-hold_regions Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 20
-outlive england
-
-hre
-hold_regions Roman_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 20
-outlive denmark milan
-
-spain
-hold_regions Jerusalem_Province Granada_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive moors portugal
-
-venice
-hold_regions Constantinople_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive milan byzantium
-
-sicily
-hold_regions Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive milan venice
-
-milan
-hold_regions Constantinople_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive venice hre
-
-scotland
-hold_regions Jerusalem_Province Edinburgh_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive england
-
-byzantium
-hold_regions Roman_Province Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive turks venice
-
-russia
-hold_regions Constantinople_Province Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive poland hungary
-
-moors
-hold_regions Jerusalem_Province Toledo_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive spain portugal
-
-turks
-hold_regions Constantinople_Province Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 20
-outlive byzantium
-
-egypt
-hold_regions Constantinople_Province Jerusalem_Province Mekka_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive turks moors
-
-denmark
-hold_regions Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 20
-outlive hre
-
-portugal
-hold_regions Jerusalem_Province Granada_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive moors spain
-
-poland
-hold_regions Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive russia hungary
-
-hungary
-hold_regions Jerusalem_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive poland hre
-
-papal_states
-hold_regions Roman_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive hre 
-
-mongols
-hold_regions Samarkand_Province Baghdad_Province Kiev_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 20
-outlive azumi timurids
-
-timurids
-hold_regions Kiev_Province Constantinople_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive russia novgorod
-
-norway
-hold_regions London_Province Carolina_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 20
-outlive scotland denmark
+take_regions 25
+outlive england, scotland
 
 ireland
-hold_regions Jerusalem_Province 
-take_regions 45
+hold_regions Cork_Province Dublin_Province London_Province Cairo_Province  
+take_regions 50
+outlive england, scotland
 short_campaign hold_regions
-take_regions 20
-outlive england norway
-
-wales
-hold_regions Caernarvon_Province Powys_Principality Morgannwg_Principality London_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive england
-
-lithuania
-hold_regions Frankfurt_Province Kaunas_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive hre
+take_regions 25
+outlive england, scotland
 
 novgorod
-hold_regions Constantinople_Province Jerusalem_Province 
-take_regions 45
+hold_regions Novgorod_Province Konigsberg_Province Krakow_Province Riga_Province Kiev_Province 
+take_regions 50
+outlive teutonic_order, russia
 short_campaign hold_regions
-take_regions 15
-outlive poland hungary
-
-tuareg
-hold_regions Cairo_Province Baghdad_Province  
-take_regions 45
-outlive egypt
-short_campaign hold_regions
-take_regions 15
-outlive egypt turks
-
-damascus
-hold_regions Jerusalem_Province Mekka_Province Cairo_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive turks egypt
-
-azumi
-hold_regions Rayy_Province Karakorum_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive turks damascus
-
-cilicia
-hold_regions Jerusalem_Province Constantinople_Province Yerevan_Province 
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-outlive byzantium turks
-
-aztecs
-hold_regions Toledo_Province Choctaw_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-
-apachean
-hold_regions London_Province  Tenochtitlan_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-
-mayans
-hold_regions Yucatan Tenochtitlan_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-
-chichimeca
-hold_regions Northern_Mexico Tenochtitlan_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-
-tarascans
-hold_regions Apatzingan_Province Tenochtitlan_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-
-tlaxcalans
-hold_regions Tlaxcala_Province Tenochtitlan_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-
-jerusalem
-hold_regions Jerusalem_Province Acre_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
-
-antioch
-hold_regions Antioch_Province Edessa_Province
-take_regions 45
-short_campaign hold_regions
-take_regions 15
+take_regions 30
+outlive teutonic_order, russia
 
 teutonic_order
-hold_regions Riga_Province Stettin_Province
-take_regions 45
+hold_regions Marienburg_Province Novgorod_Province Vilnius_Province Riga_Province Kalmar_Province 
+take_regions 50
+outlive lithuania, poland
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive lithuania, poland
 
-edessa
-hold_regions Edessa_Province
-take_regions 45
+lithuania
+hold_regions Vilnius_Province Konigsberg_Province Krakow_Province Novgorod_Province Riga_Province 
+take_regions 50
+outlive teutonic_order, poland
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive teutonic_order, poland
 
-ismailites
-hold_regions Masyaf_Province
-take_regions 45
+jerusalem
+hold_regions Jerusalem_Province Cairo_Province Alexandria_Province Constantinople_Province
+take_regions 50
+outlive egypt, turks
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive turks, egypt
 
-manchuria
-hold_regions Yarkand_Province Osh_Province
-take_regions 45
-short_campaign hold_regions Yarkand_Province Osh_Province
-take_regions 15
-
-ming
-hold_regions Balagasun_Province Yasi_Province
-take_regions 45
-short_campaign hold_regions Balagasun_Province Yasi_Province
-take_regions 15
-
-korea
-hold_regions Lahore_Province Peshawar_Province
-take_regions 45
+antioch
+hold_regions Antioch_Province Constantinople_Province Baghdad_Province Damascus_Province Iconium_Province
+take_regions 50
+outlive turks, egypt
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive turks, egypt
 
-vietnam
-hold_regions Shiraz_Province Yazd_Province
-take_regions 45
-short_campaign hold_regions Shiraz_Province Yazd_Province
-take_regions 15
-
-burma
-hold_regions Balkh_Province Bamiyan_Province
-take_regions 45
-short_campaign hold_regions Balkh_Province Bamiyan_Province
-take_regions 15
-
-dzungaria
-hold_regions Ongud_Province Almaliq_Province
-take_regions 45
-short_campaign hold_regions Ongud_Province Almaliq_Province
-take_regions 15
-
-trebizond
-hold_regions Trebizond_Province Sinope_Province
-take_regions 45
+norway
+hold_regions Oslo_Province Edinburgh_Province Dublin_Province Arhus_Province Stockholm_Province
+take_regions 50
+outlive denmark, scotland
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive denmark, scotland
 
-georgia
-hold_regions Tbilisi_Province Yerevan_Province
-take_regions 45
+scotland
+hold_regions Edinburgh_Province London_Province Dublin_Province Caernarvon_Province Oslo_Province
+take_regions 50
+outlive england, ireland
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive england, ireland
 
-uyunids
-hold_regions Al-Hasa_Province Yamama_Province Najran_Province
-take_regions 45
+milan
+hold_regions Milan_Province Constantinople_Province Venice_Province Roman_Province Marseille_Province 
+take_regions 50
+outlive venice, sicily
 short_campaign hold_regions
-take_regions 15
+take_regions 30
+outlive venice, sicily
 
-naples
-hold_regions Brazil
-take_regions 45
+venice
+hold_regions Venice_Province Constantinople_Province Milan_Province Corinth_Province 
+take_regions 50
+outlive byzantium, milan
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive byzantium, milan
 
-genoa
-hold_regions Paramaribo_Province
-take_regions 45
+sicily
+hold_regions Naples_Province Constantinople_Province Venice_Province Bologna_Province Tunis_Province 
+take_regions 50
+outlive moors, venice
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive moors, venice
 
-savoy
-hold_regions Caracas_Province
-take_regions 45
+spain
+hold_regions Leon_Province Cordoba_Province Granada_Province Valencia_Province Lisbon_Province 
+take_regions 50
+outlive moors, portugal
 short_campaign hold_regions
-take_regions 15
+take_regions 25
+outlive moors, portugal
+
+portugal
+hold_regions Lisbon_Province Cordoba_Province Granada_Province Toledo_Province Pamplona_Province 
+take_regions 50
+outlive moors, spain
+short_campaign hold_regions
+take_regions 25
+outlive moors, spain
+
+denmark
+hold_regions Arhus_Province Constantinople_Province Frankfurt_Province Konigsberg_Province Riga_Province
+take_regions 50
+outlive hre, norway
+short_campaign hold_regions
+take_regions 25
+outlive hre, norway
+
+poland
+hold_regions Krakow_Province Novgorod_Province Konigsberg_Province Vilnius_Province Hamburg_Province
+take_regions 50
+outlive lithuania, hre
+short_campaign hold_regions
+take_regions 25
+outlive lithuania, hre
+
+hungary
+hold_regions Budapest_Province Constantinople_Province Kiev_Province Zagreb_Province Belgrade_Province 
+take_regions 50
+outlive byzantium, venice
+short_campaign hold_regions
+take_regions 25
+outlive byzantium, venice
+
+russia
+hold_regions Kiev_Province Novgorod_Province Konigsberg_Province Sarkel_Province Riga_Province
+take_regions 50
+outlive mongols, novgorod
+short_campaign hold_regions
+take_regions 30
+outlive mongols, novgorod
+
+mongols
+hold_regions Constantinople_Province Kiev_Province Novgorod_Province Vilnius_Province Budapest_Province 
+take_regions 50
+outlive russia, novgorod, hungary
+short_campaign hold_regions
+take_regions 25
+outlive russia, novgorod, hungary
+
+egypt
+hold_regions Cairo_Province Jerusalem_Province Antioch_Province Krak_de_Chevaliers_Province Constantinople_Province
+take_regions 50
+outlive jerusalem, antioch
+short_campaign hold_regions
+take_regions 25
+outlive jerusalem, antioch
+
+france
+hold_regions Paris_Province London_Province Turin_Province Genoa_Province Metz_Province 
+take_regions 50
+outlive england, hre
+short_campaign hold_regions
+take_regions 25
+outlive england, hre
+
+england
+hold_regions London_Province Paris_Province Edinburgh_Province Dublin_Province Caernarvon_Province
+take_regions 50
+outlive france, scotland
+short_campaign hold_regions
+take_regions 25
+outlive france, scotland
+
+turks
+hold_regions Baghdad_Province Constantinople_Province Jerusalem_Province Antioch_Province Budapest_Province 
+take_regions 50
+outlive byzantium, antioch
+short_campaign hold_regions
+take_regions 25
+outlive byzantium, antioch
+
+moors
+hold_regions Cordoba_Province Leon_Province Lisbon_Province Toledo_Province Tunis_Province
+take_regions 50
+outlive spain, portugal
+short_campaign hold_regions
+take_regions 25
+outlive spain, portugal
+
+hre
+hold_regions Frankfurt_Province Roman_Province Arhus_Province Venice_Province Milan_Province 
+take_regions 60
+outlive denmark, france
+short_campaign hold_regions
+take_regions 30
+outlive denmark, france
+
+byzantium
+hold_regions Roman_Province Constantinople_Province Antioch_Province Alexandria_Province Jerusalem_Province 
+take_regions 60
+outlive turks, hungary
+short_campaign hold_regions
+take_regions 30
+outlive turks, hungary
+
+papal_states Roman_Province Jerusalem_Province Alexandria_Province Constantinople_Province Kiev_Province
+hold_regions
+take_regions 100
+short_campaign hold_regions
+take_regions 30
+
+aztecs
+hold_regions Tenochtitlan_Province Lisbon_Province Leon_Province Cordoba_Province Roman_Province
+take_regions 50
+outlive spain, portugal
+short_campaign hold_regions
+take_regions 25
+outlive spain, portugal
+
+timurids
+hold_regions Baghdad_Province Constantinople_Province Jerusalem_Province Antioch_Province Cairo_Province
+take_regions 50
+outlive byzantium, turks
+short_campaign hold_regions
+take_regions 25
+outlive byzantium, turks
 
 slave
 hold_regions Roman_Province Tenochtitlan_Province 
-take_regions 180
-short_campaign hold_regions Tenochtitlan_Province Roman_Province 
-take_regions 180
+take_regions 175
+short_campaign hold_regions
+take_regions 160
 
-japan
-hold_regions Harat_Province Zaranj_Province
-take_regions 45
-short_campaign hold_regions Harat_Province Zaranj_Province
-take_regions 15
-outlive slave
-
-india
-hold_regions Mansura_Province Debal_Province
-take_regions 45
-short_campaign hold_regions Mansura_Province Debal_Province
-take_regions 15
-outlive slave
-
-mali
-hold_regions Niani_Province
-take_regions 45
-short_campaign hold_regions Niani_Province
-take_regions 15
-outlive slave
-
-zimbabwe
-hold_regions Zimbabwe_Province
-take_regions 45
-short_campaign hold_regions Zimbabwe_Province
-take_regions 15
-outlive slave

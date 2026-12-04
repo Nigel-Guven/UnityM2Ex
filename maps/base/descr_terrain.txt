@@ -1,7 +1,7 @@
-﻿dimensions
+dimensions
 {
-	width  440
-	height  189
+	width  627
+	height  337
 }
 heights
 {

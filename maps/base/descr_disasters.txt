@@ -1,3 +1,4 @@
+; disabled flood event - permanently unable to build towers or forts after the event (gigantus)
 
 ; event			event_type
 ; frequency		in years

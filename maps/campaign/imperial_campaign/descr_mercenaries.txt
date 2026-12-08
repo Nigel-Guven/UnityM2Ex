@@ -5,7 +5,17 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 pool Scotland_Ireland
-	regions Edinburgh_Province Cork_Province Galway_Province Inverness_Province Aberdeen_Province Dumfries_Province Dublin_Province Wexford_Province Donegal_Province
+	regions Cork_Province Dublin_Province Wexford_Province
+	regions Donegal_Province
+	regions Galway_Province
+	regions Carrickfergus_Province
+	regions Edinburgh_Province
+	regions Inverness_Province
+	regions Aberdeen_Province
+	regions Dumfries_Province
+	regions Inveraray_Province
+
+
 	unit Irish Kerns Mercs			exp 0 cost 480 replenish 0.04 - 0.13 max 2 initial 1
 	unit Mercenary Crossbowmen		exp 0 cost 900 replenish 0.04 - 0.13 max 2 initial 1 end_year 1280
 	unit Mercenary Arquebusiers		exp 0 cost 930 replenish 0.04 - 0.13 max 2 initial 0 start_year 1280 events { gunpowder_discovered }
@@ -14,7 +24,19 @@ pool Scotland_Ireland
 	unit Flemish Pikemen Mercs		exp 0 cost 570 replenish 0.06 - 0.18 max 3 initial 0 start_year 1280
 
 pool England_Wales
-	regions London_Province Caernarvon_Province Lancaster_Province Cardiff_Province Exeter_Province Gloucester_Province
+	regions Cardiff_Province
+Caernarvon_Province
+Manx_Province
+Pembroke_Province
+London_Province
+Lancaster_Province
+Exeter_Province
+Gloucester_Province
+York_Province
+Nottingham_Province
+Winchester_Province
+Carlisle_Province
+
 	unit Mercenary Crossbowmen		exp 0 cost 900 replenish 0.04 - 0.13 max 2 initial 1 end_year 1280
 	unit Mercenary Arquebusiers		exp 0 cost 930 replenish 0.04 - 0.13 max 2 initial 0 start_year 1280 events { gunpowder_discovered }
 	unit Mercenary Knights			exp 0 cost 1270 replenish 0.02 - 0.07 max 2 initial 0 end_year 1280 religions { catholic orthodox }

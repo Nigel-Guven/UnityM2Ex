@@ -1095,7 +1095,7 @@ resource	camels,	385,	7
 ; ## Faction Provinces
 
 faction ireland, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -1234,7 +1234,7 @@ character_record		Aisling, 	female, age 32, alive, never_a_leader
 relative 	Connor MacCarthy,	Aisling,	Dermot MacCarthy,	end
 
 faction england, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -1476,7 +1476,7 @@ relative 	Harold Godwinson,	Ysabelle,	Nigel Godwinson,	Arthur Godwinson,	end
 
 
 faction wales, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -1596,7 +1596,7 @@ relative 	Llywelyn of Gwynedd,	Gwenllian,	Dafydd,	Rhodri,	end
 
 
 faction norway, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -1789,7 +1789,7 @@ character_record		Freydis, 	female, age 32, alive, never_a_leader
 relative 	Magnus Thorrodson,	Freydis,	Olaf Thorrodson,	Valdemar Thorrodson,	end
 
 faction scotland, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -1923,7 +1923,7 @@ relative 	Robert Bruce,	Anabella,	Edward Bruce,	end
 
 
 faction denmark, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -2108,7 +2108,7 @@ relative 	Bjorn Forkbeard,	Ingrid,	Henrik Forkbeard,	Erik Forkbeard,	end
 
 
 faction france, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -2352,7 +2352,7 @@ relative 	Philip Poitevin,	Eustace,	Raoulet Poitevin,	Francois Poitevin,	end
 
 
 faction savoy, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -2438,7 +2438,7 @@ relative 	Giacomo Laskaris,	Valentina,	Federico Laskaris,	end
 
 
 faction papal_states, balanced smith
-ai_label        default
+ai_label        papal_faction
 denari          8000
 denari_kings_purse 2400
 
@@ -2572,7 +2572,7 @@ character	Tomascius, priest, male, age 28, x 255, y 166
 character	Vivianus, merchant, male, age 22, x 265, y 155 
 
 faction portugal, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -2728,7 +2728,7 @@ relative 	Manoel Fernandez,	Catalina,	Rodrigo Fernandez,	Johao Fernandez,	end
 
 
 faction spain, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -2952,7 +2952,7 @@ relative 	Vaasco Cortes,	Manuela,	Francisco Cortes,	Fernando Cortes,	end
 
 
 faction moors, balanced smith
-ai_label        default
+ai_label        islam
 denari          8000
 denari_kings_purse 2400
 
@@ -3175,7 +3175,7 @@ character_record		Malika, 	female, age 32, alive, never_a_leader
 relative 	Mohamed Ouaziz,	Malika,	Qassim Ouaziz,	Salim Ouaziz,	end
 
 faction milan, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -3279,7 +3279,7 @@ relative 	Bernardo Mondello,	Anastasia,	Frolio Mondello,	end
 
 
 faction genoa, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -3474,7 +3474,7 @@ character_record		Jacopa, 	female, age 32, alive, never_a_leader
 relative 	Matteo Spinola,	Jacopa,	Massimiliano Spinola,	Francesco Spinola,	end
 
 faction venice, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -3678,7 +3678,7 @@ relative 	Leonardo Donatello,	Florentia,	Lorenzo Donatello,	Dragano Donatello,	e
 
 
 faction naples, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -3782,7 +3782,7 @@ relative 	Napoleone Copolla,	Ippolita,	Raimondo Copolla,	end
 
 
 faction antioch, balanced smith
-ai_label        default
+ai_label        teutonic
 denari          8000
 denari_kings_purse 2400
 
@@ -4000,7 +4000,7 @@ character_record		Catherine, 	female, age 32, alive, never_a_leader
 relative 	Philip Saisset,	Catherine,	Raymond Saisset,	Simon Saisset,	end
 
 faction sicily, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -4222,7 +4222,7 @@ character_record		Noor, 	female, age 32, alive, never_a_leader
 relative 	Masid Moussa,	Noor,	Aswad Moussa,	end
 
 faction zimbabwe, balanced smith
-ai_label        default
+ai_label        mongol
 denari          8000
 denari_kings_purse 2400
 
@@ -4336,7 +4336,7 @@ relative 	Matope Mututa,	Mudiwa,	Baroma Mututa,	Mugabe Mututa,	end
 
 
 faction egypt, balanced smith
-ai_label        default
+ai_label        islam
 denari          8000
 denari_kings_purse 2400
 
@@ -4552,7 +4552,7 @@ relative 	Saladin Gaballah,	Sumayya,	Imad ad Din Gaballah,	Mostafa Gaballah,	end
 
 
 faction jerusalem, balanced smith
-ai_label        default
+ai_label        teutonic
 denari          8000
 denari_kings_purse 2400
 
@@ -4744,7 +4744,7 @@ relative 	Reynald Despenser,	Estrelda,	Raymond Despenser,	Morcar Despenser,	end
 
 
 faction ismailites, balanced smith
-ai_label        default
+ai_label        pagan
 denari          8000
 denari_kings_purse 2400
 
@@ -4908,7 +4908,7 @@ relative 	Azedine Abrami,	Fathima,	Ibrahim Abrami,	Tahar Abrami,	end
 
 
 faction damascus, balanced smith
-ai_label        default
+ai_label        islam
 denari          8000
 denari_kings_purse 2400
 
@@ -5014,7 +5014,7 @@ relative 	Amir Yasser,	Itimad,	Saad Yasser,	Medhat Yasser,	end
 
 
 faction edessa, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -5112,7 +5112,7 @@ relative 	Baldwin Xavier,	Margot,	Hermant Xavier,	end
 
 
 faction uyunids, balanced smith
-ai_label        default
+ai_label        islam
 denari          8000
 denari_kings_purse 2400
 
@@ -5236,7 +5236,7 @@ relative 	Ahmad Sulayman,	Hakeema,	Zein Sulayman,	Rassul Sulayman,	end
 
 
 faction tuareg, balanced smith
-ai_label        default
+ai_label        islam
 denari          8000
 denari_kings_purse 2400
 
@@ -5416,7 +5416,7 @@ relative 	Salam Abbas,	Nabila,	Samy Abbas,	Rassul Abbas,	end
 
 
 faction turks, balanced smith
-ai_label        default
+ai_label        islam
 denari          8000
 denari_kings_purse 2400
 
@@ -5690,7 +5690,7 @@ relative 	Osman Arslan,	Emine,	Nur ed-Din Arslan,	Murad Arslan,	end
 
 
 faction byzantium, balanced smith
-ai_label        default
+ai_label        orthodox
 denari          8000
 denari_kings_purse 2400
 
@@ -6002,7 +6002,7 @@ relative 	Alexius Comnenus,	Irene,	Theodoros Comnenus,	Mavros Comnenus,	end
 
 
 faction trebizond, balanced smith
-ai_label        default
+ai_label        orthodox
 denari          8000
 denari_kings_purse 2400
 
@@ -6086,7 +6086,7 @@ relative 	Constantine Palaeologus,	Tobranna,	Pyrros Palaeologus,	end
 
 
 faction hre, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -6306,7 +6306,7 @@ relative 	Ludwig Karolinger,	Olga,	Heinrich Karolinger,	Dietrich Karolinger,	end
 
 
 faction hungary, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -6472,7 +6472,7 @@ relative 	Istvan Ferenc,	Dorottya,	Laszlo Ferenc,	Baltasar Ferenc,	end
 
 
 faction poland, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -6630,7 +6630,7 @@ relative 	Joachim Jagiello,	Katarzina,	Wladyslaw Jagiello,	Godzimir Jagiello,	en
 
 
 faction teutonic_order, balanced smith
-ai_label        default
+ai_label        catholic
 denari          8000
 denari_kings_purse 2400
 
@@ -6762,7 +6762,7 @@ relative 	Maximillian von Schwaben,	Bertha,	Leopold Blankenberg,	Tancred von Lux
 
 
 faction russia, balanced smith
-ai_label        default
+ai_label        orthodox
 denari          8000
 denari_kings_purse 2400
 
@@ -6974,7 +6974,7 @@ relative 	Miroslav Ivanovich,	Nastasiia,	Vladimir Ivanovich, Artyom Ivanovich,	e
 
 
 faction lithuania, balanced smith
-ai_label        default
+ai_label        pagan
 denari          8000
 denari_kings_purse 2400
 
@@ -7164,7 +7164,7 @@ relative 	Mindaugas,	Sofija,	Vaisalgas,	Preigilas,	end
 
 
 faction novgorod, balanced smith
-ai_label        default
+ai_label        orthodox
 denari          8000
 denari_kings_purse 2400
 
@@ -7338,7 +7338,7 @@ relative 	Viktor Kozlov,	Tatiana,	Yaroslav Kozlov,	Ysevolod Kozlov,	end
 
 
 faction cilicia, balanced smith
-ai_label        default
+ai_label        orthodox
 denari          8000
 denari_kings_purse 2400
 
@@ -7462,7 +7462,7 @@ relative 	Aram Kasabian,	Mariam,	Toros Kasabian,	Vardan Kasabian,	end
 
 
 faction georgia, balanced smith
-ai_label        default
+ai_label        orthodox
 denari          8000
 denari_kings_purse 2400
 
@@ -7564,7 +7564,7 @@ relative 	Stepane Palavandishvili,	Martha,	Demetrius Palavandishvili,	end
 
 
 faction timurids, balanced smith
-ai_label        default
+ai_label        pagan
 denari          8000
 denari_kings_purse 2400
 
@@ -7886,7 +7886,7 @@ relative 	Timurbugha Shah,	Gulfem,	Jalal Shah,	Janbulat Shah,	end
 
 
 faction dzungaria, balanced smith
-ai_label        default
+ai_label        mongol
 denari          8000
 denari_kings_purse 2400
 
@@ -8036,7 +8036,7 @@ relative 	M-07-0309-Xm,	Ayuanshi,	M-09-0018-Xm,	M-09-0013-Xm,	end
 
 
 faction azumi, balanced smith
-ai_label        default
+ai_label        islam
 denari          8000
 denari_kings_purse 2400
 
@@ -8323,7 +8323,7 @@ relative 	Shaykh al Turkumani,	Neslihan,	Atilla al Turkumani,	Bayezid al Turkuma
 
 
 faction india, balanced smith
-ai_label        default
+ai_label        pagan
 denari          8000
 denari_kings_purse 2400
 
@@ -8443,7 +8443,7 @@ relative 	Vikrama Bharani,	Elisai,	Rajendra Bharani,	end
 
 
 faction apachean, balanced smith
-ai_label        default
+ai_label        pagan
 denari          8000
 denari_kings_purse 2400
 settlement
@@ -8515,7 +8515,7 @@ character_record		Nascha, 	female, age 32, alive, never_a_leader
 relative 	Geronimo,	Nascha,	Chalipun,	Dasodaha,	end
 
 faction chichimeca, balanced smith
-ai_label        default
+ai_label        pagan
 denari          8000
 denari_kings_purse 2400
 
@@ -8639,7 +8639,7 @@ relative 	Chimalpopoca of Azcapotzalco,	Atototl,	Tangaxoan of Zacatecas,	Yaotl o
 
 
 faction tarascans, balanced smith
-ai_label        default
+ai_label        aztecs
 denari          8000
 denari_kings_purse 2400
 
@@ -8791,7 +8791,7 @@ relative 	Cacamatzin,	Omixochitl,	Xolotl,	Tariacuri,	end
 
 
 faction aztecs, balanced smith
-ai_label        default
+ai_label        aztecs
 denari          8000
 denari_kings_purse 2400
 
@@ -9031,7 +9031,7 @@ character_record		Eloxochitl, 	female, age 32, alive, never_a_leader
 relative 	Montezuma,	Eloxochitl,	Cuitlauac,	Matlal,	end
 
 faction tlaxcalans, balanced smith
-ai_label        default
+ai_label        aztecs
 denari          8000
 denari_kings_purse 2400
 
@@ -9146,7 +9146,7 @@ relative 	Tlacateotl,	Eloxochitl,	Tlalchiac,	Tlacotzin,	end
 
 
 faction mayans, balanced smith
-ai_label        default
+ai_label        pagan
 denari          8000
 denari_kings_purse 2400
 
@@ -9351,7 +9351,7 @@ relative 	Ah Tzul,	Pichanto,	Cocijo,	Cocom,	end
 
 
 faction slave, balanced smith
-ai_label        default
+ai_label        slave_faction
 denari          8000
 denari_kings_purse 2400
 

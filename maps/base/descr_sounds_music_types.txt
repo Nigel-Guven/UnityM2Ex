@@ -6,65 +6,389 @@
 
 music_type northern_european
 
-regions London_Province Edinburgh_Province Cork_Province Caernarvon_Province Lancaster_Province
-regions Galway_Province Cardiff_Province Exeter_Province Gloucester_Province Inverness_Province
-regions Aberdeen_Province Dumfries_Province Dublin_Province Wexford_Province Donegal_Province
+regions Cork_Province
+regions Dublin_Province
+regions Wexford_Province
+regions Donegal_Province
+regions Galway_Province
+regions Carrickfergus_Province
+regions Cardiff_Province
+regions Caernarvon_Province
+regions Manx_Province
+regions Pembroke_Province
+regions London_Province
+regions Lancaster_Province
+regions Exeter_Province
+regions Gloucester_Province
+regions York_Province
+regions Nottingham_Province
+regions Winchester_Province
+regions Carlisle_Province
+regions Edinburgh_Province
+regions Inverness_Province
+regions Aberdeen_Province
+regions Dumfries_Province
+regions Inveraray_Province
+regions Wick_Province
+regions Kirkwall_Province
+
  
 factions wales ireland scotland england
 
 music_type eastern_european
 
-regions Frankfurt_Province Sarkel_Province Kiev_Province Budapest_Province Krakow_Province
-regions Arhus_Province Oslo_Province Vilnius_Province Marienburg_Province Novgorod_Province
-regions Murom_Province Tingvalla_Province Tver_Province Castle_Town_Province Wick_Province
-regions Skara_Province Agder_Province Hrodna_Province Pskov_Province Arensburg_Province
-regions Poznan_Province Palanga_Province Utrecht_Province Visby_Province Reval_Province
-regions Lund_Province Konigsberg_Province Danzig_Province Stockholm_Province Kalmar_Province
-regions Helsinki_Province Moscow_Province Belo-Ozero_Province Riga_Province Smolensk_Province
-regions Ryazan_Province Nottingham_Province Stettin_Province Hamburg_Province Roskilde_Province
-regions Azov_Province Atil_Province Samandar_Province Antwerp_Province Magdeburg_Province
-regions Halych_Province Peremyshl_Province Tzernigov_Province Kozelsk_Province Turov_Province
-regions Minsk_Province Metz_Province Prague_Province Nuremburg_Province Hohenstauffen_Province
-regions Iasi_Province Bran_Province Vienna_Province Bern_Province Innsbruck_Province
-regions Bucharest_Province Zagreb_Province Belgrade_Province Sofia_Province Preslav_Province
-regions Ragusa_Province Zara_Province Dagestan Dacia_Province
+regions Oslo_Province
+regions Agder_Province
+regions Tingvalla_Province
+regions Stockholm_Province
+regions Orebro_Province
+regions Gothenburg_Province
+regions Skara_Province
+regions Kalmar_Province
+regions Visby_Province
+regions Lund_Province
+regions Roskilde_Province
+regions Arhus_Province
+regions Flensburg_Province
+regions Frankfurt_Province
+regions Utrecht_Province
+regions Hamburg_Province
+regions Olmutz_Province
+regions Metz_Province
+regions Prague_Province
+regions Nuremburg_Province
+regions Hohenstauffen_Province
+regions Bremen_Province
+regions Vienna_Province
+regions Bern_Province
+regions Innsbruck_Province
+regions Magdeburg_Province
+regions Cologne_Province
+regions Augsburg_Province
+regions Budapest_Province
+regions Skopje_Province
+regions Dacia_Province
+regions Zagreb_Province
+regions Belgrade_Province
+regions Sofia_Province
+regions Preslav_Province
+regions Iasi_Province
+regions Bucharest_Province
+regions Bran_Province
+regions Durazzo_Province
+regions Kerkyra_Province
+regions Shkoder_Province
+regions Szeged_Province
+regions Mohacs_Province
+regions Krakow_Province
+regions Marienburg_Province
+regions Poznan_Province
+regions Halych_Province
+regions Peremyshl_Province
+regions Stettin_Province
+regions Konigsberg_Province
+regions Danzig_Province
+regions Plock_Province
+regions Kiev_Province
+regions Turov_Province
+regions Murom_Province
+regions Tzernigov_Province
+regions Kozelsk_Province
+regions Zhytomyr_Province
+regions Mykolaiv_Province
+regions Vilnius_Province
+regions Minsk_Province
+regions Hrodna_Province
+regions Arensburg_Province
+regions Palanga_Province
+regions Riga_Province
+regions Reval_Province
+regions Helsinki_Province
+regions Viipuri_Province
+regions Novgorod_Province
+regions Tver_Province
+regions Pskov_Province
+regions Moscow_Province
+regions Belozersk_Province
+regions Viatka_Province
+regions Smolensk_Province
+regions Ryazan_Province
+regions Toropets_Province
+
 
 factions novgorod teutonic_order lithuania norway denmark poland hungary russia hre
 
 music_type southern_european
 
-regions Roman_Province Constantinople_Province Paris_Province Lisbon_Province Toledo_Province
-regions Naples_Province Venice_Province Milan_Province Badajoz_Province Santiago_Province
-regions Ancona_Province Valladolid_Province Clermont_Province Bruges_Province Caen_Province
-regions Rheims_Province Rennes_Province Angers_Province Tmutarakan_Province Cherson_Province
-regions Dijon_Province Bordeaux_Province Turin_Province Toulouse_Province Barcelona_Province
-regions Leon_Province Bologna_Province Pamplona_Province Genoa_Province Florence_Province
-regions Trebizond_Province Sinope_Province Marseille_Province Zaragoza_Province Oporto_Province
-regions Thessalonica_Province Ajaccio_Province Nicaea_Province Athens_Province Adrianople_Province
-regions Abydus_Province Bari_Province Durazzo_Province Kerkyra_Province
-regions Valencia_Province Mallorca_Province Cagliari_Province Smyrna_Province Corinth_Province
-regions Isle_of_Cyprus Isle_of_Rhodes Isle_of_Crete Skopje_Province
+regions Bruges_Province
+regions Antwerp_Province
+regions Paris_Province
+regions Clermont_Province
+regions Caen_Province
+regions Rheims_Province
+regions Rennes_Province
+regions Angers_Province
+regions Poitiers_Province
+regions Orleans_Province
+regions Dijon_Province
+regions Bordeaux_Province
+regions Toulouse_Province
+regions Marseille_Province
+regions Lyon_Province
+regions Avignon_Province
+regions Grenoble_Province
+regions Lisbon_Province
+regions Oporto_Province
+regions Coimbra_Province
+regions Barcelona_Province
+regions Toledo_Province
+regions Badajoz_Province
+regions Santiago_Province
+regions Valladolid_Province
+regions Leon_Province
+regions Pamplona_Province
+regions Zaragoza_Province
+regions Valencia_Province
+regions Mallorca_Province
+regions Murcia_Province
+regions Granada_Province
+regions Cordoba_Province
+regions Sevilla_Province
+regions Silves_Province
+regions Milan_Province
+regions Turin_Province
+regions Genoa_Province
+regions Ajaccio_Province
+regions Venice_Province
+regions Mantua_Province
+regions Padua_Province
+regions Ragusa_Province
+regions Zara_Province
+regions Bologna_Province
+regions Florence_Province
+regions Ancona_Province
+regions Ravenna_Province
+regions Roman_Province
+regions Trieste_Province
+regions Naples_Province
+regions Bari_Province
+regions Catanzaro_Province
+regions Foggia_Province
+regions Malta_Province
+regions Palermo_Province
+regions Syracuse_Province
+regions Cagliari_Province
+regions Sassari_Province
+regions Mytilene_Province
+regions Abydus_Province
+regions Smyrna_Province
+regions Isparta_Province
+regions Rhodes_Province
+regions Nicaea_Province
+regions Dorylaeum_Province
+regions Iconium_Province
+regions Attalia_Province
+regions Ankara_Province
+regions Trebizond_Province
+regions Sinope_Province
+regions Caesarea_Province
+regions Malatya_Province
+regions South_Cyprus_Province
+regions North_Cyprus_Province
+regions Constantinople_Province
+regions Thessalonica_Province
+regions Athens_Province
+regions Adrianople_Province
+regions Corinth_Province
+regions Crete_Province
+regions Kalamata_Province
+regions Larissa_Province
+
 
 factions milan venice sicily spain portugal france byzantium papal_states slave
 
 music_type middle_eastern
 
-regions Cordoba_Province Iconium_Province Cairo_Province Jerusalem_Province Antioch_Province
-regions Malta_Province Malatya_Province Krak_de_Chevaliers_Province Kerak_Province Volga-Bulgar_Province
-regions Viatka_Province Tbilisi_Province Kutais_Province Yerevan_Province Tabriz_Province
-regions Caesarea_Province Ankara_Province Baghdad_Province Sevilla_Province Adana_Province
-regions Attalia_Province Mosul_Province Edessa_Province Granada_Province Aleppo_Province
-regions Ayla_Province Al_Suways_Province Mekka_Province Medina_Province 
-regions Palermo_Province Marrakesh_Province Fez_Province Sijilmasa_Province Damascus_Province
-regions Algiers_Province Tunis_Province Acre_Province Ascalon_Province Tripoli_Province
-regions Al-Mahdiya_Province Barqa_Province Alexandria_Province Dumyat_Province Arguin_Province
-regions Timbuktu_Province Thebes_Province Dongola_Province Fezzan Media_Province Euphrates_Province
+regions Fez_Province
+regions Marrakesh_Province
+regions Agadir_Province
+regions Oran_Province
+regions Algiers_Province
+regions Qusantinah_Province
+regions Tunis_Province
+regions Kasserine_Province
+regions Tripoli_Province
+regions Sirte_Province
+regions Sijilmasa_Province
+regions Djelfa_Province
+regions Timbuktu_Province
+regions Bambuk_Province
+regions Jolof_Province
+regions Garama_Province
+regions Djanet_Province
+regions Tamanrasset_Province
+regions Arguin_Province
+regions Gadira_Province
+regions Barqa_Province
+regions Awjila_Province
+regions Tobruk_Province
+regions Siwa_Province
+regions Tazirbu_Province
+regions Dongola_Province
+regions Cairo_Province
+regions Luxor_Province
+regions Alexandria_Province
+regions Dumyat_Province
+regions Kharga_Province
+regions Ayla_Province
+regions Al_Suways_Province
+regions Ascalon_Province
+regions Jerusalem_Province
+regions Kerak_Province
+regions Acre_Province
+regions Tyre_Province
+regions Krak_de_Chevaliers_Province
+regions Antioch_Province
+regions Aleppo_Province
+regions Damascus_Province
+regions Harran_Province
+regions Mekka_Province
+regions Medina_Province
+regions Buraydah_Province
+regions Sharjah_Province
+regions Muscat_Province
+regions Bahrain_Province
+regions Hasa_Province
+regions Sakaka_Province
+regions Bostra_Province
+regions Mangaf_Province
+regions Beni_Sulaym_Province
+regions Baghdad_Province
+regions Kazma_Province
+regions Kufa_Province
+regions Qarisiya_Province
+regions Mosul_Province
+regions Edessa_Province
+regions Raqqah_Province
+regions Erbil_Province
+regions Ardabil_Province
+regions Baku_Province
+regions Ganja_Province
+regions Barda_Province
+regions Yerevan_Province
+regions Kars_Province
+regions Tabriz_Province
+regions Adana_Province
+regions Tbilisi_Province
+regions Kutais_Province
+regions Sokhumi_Province
+regions Azov_Province
+regions Cherson_Province
+regions Oleshe_Province
+regions Theodoro_Province
+regions Tana_Province
+regions Tmutarakan_Province
+regions Sarkel_Province
+regions Cherkessk_Province
+regions Elista_Province
+regions Gulistan_Province
+regions Atil_Province
+regions Samandar_Province
+regions Astrakhan_Province
+regions Atyrau_Province
+regions Zhanaqala_Province
+regions Volga-Bulgar_Province
+regions Samara_Province
+regions Kazan_Province
+regions Yelabuga_Province
+regions Saransk_Province
+regions Ufa_Province
+regions Aksay_Province
+regions Embi_Province
+regions Jaiksk_Province
+regions Aktau_Province
+regions Turkmenbashi_Province
+regions Tengiz_Province
+regions Bugulma_Province
+regions Alamut_Province
+regions Jandaq_Province
+regions Dakhly_Province
+regions Urgench_Province
+regions Merv_Province
+regions Konjikala_Province
+regions Ashgabat_Province
+regions Gorgan_Province
+regions Mashad_Province
+regions Damghan_Province
+regions Ray_Province
+regions Zahedan_Province
+regions Isfahan_Province
+regions Yazd_Province
+regions Shiraz_Province
+regions Kermanshah_Province
+regions Bushehr_Province
+regions Hamedan_Province
+regions Iranshahr_Province
+regions Minab_Province
+regions Derbent_Province
+regions Quba_Province
+
 
 factions jerusalem antioch mongols egypt turks moors
 
 music_type mesoamerican
 
-regions Tenochtitlan_Province Huaxtepec_Province Cuba Tollan_Province
-regions Tixtla_Province Brazil
+regions Tequesta_Province
+regions Calusa_Province
+regions Yamacraw_Province
+regions Miccosukee_Province
+regions Alibamu_Province
+regions Choctaw_Province
+regions Chickasaw_Province
+regions Caddo_Province
+regions Comanche_Province
+regions Pueblo_Province
+regions Coahuila_Province
+regions Apache_Province
+regions Yuma_Province
+regions Aguapalam_Province
+regions Cuahtemoc_Province
+regions Zacatecas_Province
+regions Colotan_Province
+regions Ocotlan_Province
+regions Zacapu_Province
+regions Apatzingan_Province
+regions Fortaleza_Province
+regions Tupinamba_Province
+regions Tecoman_Province
+regions Tolocan_Province
+regions Tochpan_Province
+regions Tenochtitlan_Province
+regions Tollan_Province
+regions Huaxtepec_Province
+regions Tixtla_Province
+regions Tototepec_Province
+regions Tlaxcallan_Province
+regions Cholollan_Province
+regions Tehuacan_Province
+regions Taniquiecache_Province
+regions Mictlan_Province
+regions Tecuantepec_Province
+regions Coatzalcoalcos_Province
+regions Mixtec_Province
+regions Tochtlan_Province
+regions Xelaju_Province
+regions Potonchan_Province
+regions Yaxchilan_Province
+regions Xicallanco_Province
+regions Tikal_Province
+regions Altun_Province
+regions Chetumal_Province
+regions Canpech_Province
+regions Uxmal_Province
+regions Chichen_Itza_Province
+regions Havana_Province
+regions Guantanamo_Province
+
 
 factions aztecs

@@ -230,7 +230,7 @@ outlive byzantium turks
 
 slave
 hold_regions Roman_Province Tenochtitlan_Province 
-take_regions 175
+take_regions 250
 short_campaign hold_regions
-take_regions 160
+take_regions 300
 

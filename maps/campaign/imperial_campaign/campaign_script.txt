@@ -1,7 +1,5415 @@
 ;
 ; Campaign script
-;
+; 1. Counters
+; 2. Pagan Norway
+; 3. Kalmar Union
+; 4. Catholic Lithuania
+; 5. Protestant Reformation
+; 6. Mongol Islamic Conversion
+; 7. Checks and Balances Script
+; 8. Faction Debt Removal
+; 9. Cities Captured
+; 10. Wonders
+; 11. Hussite Uprising
+; 12. Cathar Uprising
+; 13. Spanish Inquisition
+; 14. Garrison Scripts
+; 15. Hanseatic League
+
+
 script
+	
+; ---------------------
+; 1. Counters
+; ---------------------
+		
+	declare_counter Opened_Faction_Overview_Scroll
+	declare_counter Opened_Settlement_Scroll
+
+; BEGIN RandomStartTW persistent temple permissions
+; These are owner-specific, persistent flags, never current-turn selectors.
+	add_events
+		event counter rstw_temple_catholic_denmark
+		event counter rstw_temple_catholic_england
+		event counter rstw_temple_catholic_france
+		event counter rstw_temple_catholic_hre
+		event counter rstw_temple_catholic_hungary
+		event counter rstw_temple_catholic_ireland
+		event counter rstw_temple_catholic_lithuania
+		event counter rstw_temple_catholic_milan
+		event counter rstw_temple_catholic_norway
+		event counter rstw_temple_catholic_poland
+		event counter rstw_temple_catholic_portugal
+		event counter rstw_temple_catholic_scotland
+		event counter rstw_temple_catholic_sicily
+		event counter rstw_temple_catholic_spain
+		event counter rstw_temple_catholic_venice
+		event counter rstw_temple_islam_mongols
+		event counter rstw_temple_pagan_lithuania
+		event counter rstw_temple_pagan_norway
+		event counter rstw_temple_protestant_denmark
+		event counter rstw_temple_protestant_england
+		event counter rstw_temple_protestant_france
+		event counter rstw_temple_protestant_hre
+		event counter rstw_temple_protestant_hungary
+		event counter rstw_temple_protestant_ireland
+		event counter rstw_temple_protestant_lithuania
+		event counter rstw_temple_protestant_milan
+		event counter rstw_temple_protestant_norway
+		event counter rstw_temple_protestant_poland
+		event counter rstw_temple_protestant_portugal
+		event counter rstw_temple_protestant_scotland
+		event counter rstw_temple_protestant_sicily
+		event counter rstw_temple_protestant_spain
+		event counter rstw_temple_protestant_venice
+		event counter rstw_temple_tengri_mongols
+		date 0
+	end_add_events
+	
+	set_event_counter rstw_temple_catholic_denmark 1
+	set_event_counter rstw_temple_catholic_england 1
+	set_event_counter rstw_temple_catholic_france 1
+	set_event_counter rstw_temple_catholic_hre 1
+	set_event_counter rstw_temple_catholic_hungary 1
+	set_event_counter rstw_temple_catholic_ireland 1
+	set_event_counter rstw_temple_catholic_lithuania 0
+	set_event_counter rstw_temple_catholic_milan 1
+	set_event_counter rstw_temple_catholic_norway 1
+	set_event_counter rstw_temple_catholic_poland 1
+	set_event_counter rstw_temple_catholic_portugal 1
+	set_event_counter rstw_temple_catholic_scotland 1
+	set_event_counter rstw_temple_catholic_sicily 1
+	set_event_counter rstw_temple_catholic_spain 1
+	set_event_counter rstw_temple_catholic_venice 1
+	set_event_counter rstw_temple_islam_mongols 0
+	set_event_counter rstw_temple_pagan_lithuania 1
+	set_event_counter rstw_temple_pagan_norway 0
+	set_event_counter rstw_temple_protestant_denmark 0
+	set_event_counter rstw_temple_protestant_england 0
+	set_event_counter rstw_temple_protestant_france 0
+	set_event_counter rstw_temple_protestant_hre 0
+	set_event_counter rstw_temple_protestant_hungary 0
+	set_event_counter rstw_temple_protestant_ireland 0
+	set_event_counter rstw_temple_protestant_lithuania 0
+	set_event_counter rstw_temple_protestant_milan 0
+	set_event_counter rstw_temple_protestant_norway 0
+	set_event_counter rstw_temple_protestant_poland 0
+	set_event_counter rstw_temple_protestant_portugal 0
+	set_event_counter rstw_temple_protestant_scotland 0
+	set_event_counter rstw_temple_protestant_sicily 0
+	set_event_counter rstw_temple_protestant_spain 0
+	set_event_counter rstw_temple_protestant_venice 0
+	set_event_counter rstw_temple_tengri_mongols 1
+
 	restrict_strat_radar false
+
+	set_event_counter is_turn_end 0
+
+	monitor_event ButtonPressed ButtonPressed end_turn
+		set_event_counter is_turn_end 1
+	end_monitor
+
+	monitor_event PreFactionTurnStart not IsFactionAIControlled
+		set_event_counter is_turn_end 0
+	end_monitor
+	
+	;setup HANSEATIC LEAGUE counters
+
+	add_events
+		event	counter	hanseatic_formation_timer
+		event	counter	hanseatic_constructed
+		date	0
+	end_add_events
+	
+	generate_random_counter	hanseatic_formation_timer 0 10 		
+	set_event_counter hanseatic_constructed 0
+
+; ---------------------
+; 2. Pagan Norway
+; ---------------------
+
+	monitor_event FactionTurnStart
+        
+        add_events
+            event    counter    norway_conversion_accepted
+            event    counter    norway_conversion_declined
+            event    counter    norse_question
+             date    0
+         end_add_events
+
+        set_event_counter norway_conversion_accepted 0
+        set_event_counter norway_conversion_declined 0
+        set_event_counter norse_question 0
+        
+        ;setup TECH TREE counters
+        
+        add_events
+            event    counter    pagan_norway          ;DONT RENAME - counter referenced by name in export_descr_buildings
+            event    counter    not_pagan_norway        ;DONT RENAME - counter referenced by name in export_descr_buildings
+             date    0
+         end_add_events
+        
+        set_event_counter pagan_norway 0
+        set_event_counter not_pagan_norway 0
+		
+	
+        terminate_monitor
+    
+    end_monitor
+    
+    monitor_event PreFactionTurnStart not FactionType norway
+        
+        set_event_counter pagan_norway 0
+        set_event_counter not_pagan_norway 1
+        
+    end_monitor
+    
+    monitor_event PreFactionTurnStart FactionType norway
+        
+        set_event_counter pagan_norway 0
+        set_event_counter not_pagan_norway 1
+        
+        if I_EventCounter norway_conversion_accepted = 1
+            set_event_counter pagan_norway 1
+            set_event_counter not_pagan_norway 0
+        end_if
+        
+            
+    end_monitor
+    
+    monitor_event FactionTurnStart not FactionType norway
+        
+        set_event_counter pagan_norway 0
+        set_event_counter not_pagan_norway 1
+        
+        terminate_monitor
+        
+    end_monitor
+    
+    monitor_event FactionTurnStart FactionType norway
+        
+        set_event_counter pagan_norway 0
+        set_event_counter not_pagan_norway 1
+        
+        if I_EventCounter norway_conversion_accepted = 1
+            set_event_counter pagan_norway 1
+            set_event_counter not_pagan_norway 0
+        end_if
+        
+        terminate_monitor
+            
+    end_monitor
+
+	monitor_event FactionTurnStart FactionType norway
+    
+        and FactionIsLocal
+		and I_TurnNumber >= 1
+			
+            historic_event norway_conversion true factions { norway, }
+            set_event_counter norway_conversion_accepted = 1
+			
+            terminate_monitor
+            
+        
+    end_monitor
+    
+    monitor_conditions I_EventCounter norway_conversion_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion norway pagan
+        set_event_counter rstw_temple_catholic_norway 0
+        set_event_counter rstw_temple_pagan_norway 1
+        set_event_counter rstw_temple_protestant_norway 0
+        change_population_religion norway pagan 75
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings norway catholic true
+        destroy_buildings norway catholic_castle true
+        
+        ;3 - Disband the christian units
+        retire_characters norway priest
+        ;destroy_units norway pagan_unit
+        
+        ;notify all factions that norway has converted and become Pagan
+        historic_event norway_converts event/norway_convert.bik
+        
+        set_event_counter pagan_norway 1
+        set_event_counter not_pagan_norway 0
+        
+        terminate_monitor
+    
+    end_monitor
+
+; ---------------------
+; Kalmar Union
+; ---------------------
+
+	monitor_event FactionTurnStart FactionType norway
+		and FactionIsLocal
+		and I_EventCounter norway_conversion_accepted = 1
+		and I_NumberOfSettlements denmark >= 1
+		and I_SettlementOwner London = norway
+		and I_SettlementOwner Exeter = norway
+		and I_SettlementOwner Nottingham = norway
+		and I_SettlementOwner York = norway
+		and I_SettlementOwner Lancaster = norway
+		and I_SettlementOwner Edinburgh = norway
+		and I_SettlementOwner Inverness = norway
+		and I_SettlementOwner Caernarvon = norway
+		and I_SettlementOwner Limerick = norway
+		and I_SettlementOwner Dublin = norway
+		and I_SettlementOwner Cork = norway
+		
+		historic_event norse_question true factions { norway, }
+		
+		terminate_monitor
+	end_monitor
+	
+	monitor_conditions I_EventCounter norse_question_accepted = 1
+
+		set_religion denmark pagan
+		set_event_counter rstw_temple_catholic_denmark 0
+		set_event_counter rstw_temple_protestant_denmark 0
+		change_population_religion denmark pagan 75
+		
+		destroy_buildings denmark catholic true
+		destroy_buildings denmark catholic_castle true
+		retire_characters denmark priest
+		
+				give_everything_to_faction denmark norway false
+		
+		terminate_monitor
+	end_monitor
+	
+; ---------------------
+; 4. Catholic Lithuania
+; ---------------------
+	
+	monitor_event FactionTurnStart
+    
+        
+        add_events
+            event    counter    lithuania_conversion_accepted
+            event    counter    lithuania_conversion_declined
+            event    counter lithuania_conversion_timer
+             date    0
+         end_add_events
+
+        generate_random_counter    lithuania_conversion_timer 1 20
+        set_event_counter lithuania_conversion_accepted 0
+        set_event_counter lithuania_conversion_declined 0
+        
+        ;setup TECH TREE counters
+        
+        add_events
+            event    counter    pagan_lithuania         
+            event    counter    not_pagan_lithuania     
+             date    0
+         end_add_events
+        
+        set_event_counter pagan_lithuania 0
+        set_event_counter not_pagan_lithuania 0
+		
+	
+        terminate_monitor
+    
+    end_monitor
+
+    monitor_event PreFactionTurnStart not FactionType lithuania
+        
+        set_event_counter pagan_lithuania 0
+        set_event_counter not_pagan_lithuania 1
+        
+    end_monitor
+    
+    monitor_event PreFactionTurnStart FactionType lithuania
+        
+        set_event_counter pagan_lithuania 1
+        set_event_counter not_pagan_lithuania 0
+        
+        if I_EventCounter lithuania_conversion_accepted = 1
+            set_event_counter pagan_lithuania 0
+            set_event_counter not_pagan_lithuania 1
+        end_if
+        
+            
+    end_monitor
+    
+    monitor_event FactionTurnStart not FactionType lithuania
+        
+        set_event_counter pagan_lithuania 0
+        set_event_counter not_pagan_lithuania 1
+        
+        terminate_monitor
+        
+    end_monitor
+    
+    monitor_event FactionTurnStart FactionType lithuania
+        
+        set_event_counter pagan_lithuania 1
+        set_event_counter not_pagan_lithuania 0
+        
+        if I_EventCounter lithuania_conversion_accepted = 1
+            set_event_counter pagan_lithuania 0
+            set_event_counter not_pagan_lithuania 1
+        end_if
+        
+        terminate_monitor
+            
+    end_monitor
+	
+    monitor_event FactionTurnStart FactionType lithuania
+    
+            inc_event_counter lithuania_conversion_timer 1
+            
+            if I_EventCounter lithuania_conversion_accepted = 1
+                terminate_monitor
+            end_if
+            
+    end_monitor
+    
+    monitor_event FactionTurnStart FactionType lithuania
+    
+        if I_NumberOfSettlements lithuania < 5
+            and I_EventCounter lithuania_conversion_timer >= 30
+            and I_EventCounter lithuania_conversion_accepted = 0
+            
+            ;offer conversion to christianity
+            historic_event lithuania_conversion true factions { lithuania, }
+            
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled lithuania
+            
+                generate_random_counter    random_accept_lithuania 0 2
+                if I_EventCounter random_accept_lithuania < 2
+                    set_event_counter lithuania_conversion_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+        
+        if I_EventCounter lithuania_conversion_timer >= 90
+            and I_EventCounter lithuania_conversion_accepted = 0
+            
+            ;offer conversion to christianity
+            historic_event lithuania_conversion true factions { lithuania, }
+            
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled lithuania
+            
+                generate_random_counter    random_accept_lithuania2 0 2
+                if I_EventCounter random_accept_lithuania2 < 2
+                    set_event_counter lithuania_conversion_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+        
+    end_monitor
+    
+    monitor_conditions I_EventCounter lithuania_conversion_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion lithuania catholic
+        set_event_counter rstw_temple_catholic_lithuania 1
+        set_event_counter rstw_temple_pagan_lithuania 0
+        set_event_counter rstw_temple_protestant_lithuania 0
+        change_population_religion lithuania catholic 75 pagan
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings lithuania temple_dievas true
+        destroy_buildings lithuania temple_dievas_castle true
+        destroy_buildings lithuania temple_perkunas true
+        destroy_buildings lithuania temple_perkunas_castle true
+        destroy_buildings lithuania temple_giltine true
+        destroy_buildings lithuania temple_giltine_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters Lithuania priest
+        destroy_units Lithuania pagan_unit
+        
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event lithuania_converts event/Lithuania_converts.bik
+        
+        set_event_counter pagan_lithuania 0
+        set_event_counter not_pagan_lithuania 1
+        
+        terminate_monitor
+    
+    end_monitor
+
+; ---------------------
+; 5. Protestant Reformation
+; ---------------------
+	
+	monitor_event FactionTurnStart
+        
+        add_events
+            event    counter    protestant_conversion_hre_accepted
+            event    counter    protestant_conversion_hre_declined
+			
+			event    counter    protestant_conversion_england_accepted
+            event    counter    protestant_conversion_england_declined
+			
+			event    counter    protestant_conversion_scotland_accepted
+            event    counter    protestant_conversion_scotland_declined
+			
+			event    counter    protestant_conversion_ireland_accepted
+            event    counter    protestant_conversion_ireland_declined
+			
+			event    counter    protestant_conversion_spain_accepted
+            event    counter    protestant_conversion_spain_declined
+			
+			event    counter    protestant_conversion_portugal_accepted
+            event    counter    protestant_conversion_portugal_declined
+			
+			event    counter    protestant_conversion_france_accepted
+            event    counter    protestant_conversion_france_declined
+			
+			event    counter    protestant_conversion_venice_accepted
+            event    counter    protestant_conversion_venice_declined
+			
+			event    counter    protestant_conversion_milan_accepted
+            event    counter    protestant_conversion_milan_declined
+			
+			event    counter    protestant_conversion_sicily_accepted
+            event    counter    protestant_conversion_sicily_declined
+			
+			event    counter    protestant_conversion_hungary_accepted
+			event    counter    protestant_conversion_hungary_declined
+			
+			event    counter    protestant_conversion_poland_accepted
+            event    counter    protestant_conversion_poland_declined
+			
+			event    counter    protestant_conversion_denmark_accepted
+            event    counter    protestant_conversion_denmark_declined
+			
+			event    counter    protestant_conversion_norway_accepted
+            event    counter    protestant_conversion_norway_declined
+			
+			event    counter    protestant_conversion_lithuania_accepted
+            event    counter    protestant_conversion_lithuania_declined
+			
+			event    counter    protestant_emerge
+			event    counter    protestant_emerge_not
+			
+            event    counter protestant_conversion_timer
+             date    0
+         end_add_events
+
+        generate_random_counter    protestant_conversion_timer 1 50
+        
+		set_event_counter protestant_conversion_hre_accepted 0
+        set_event_counter protestant_conversion_hre_declined 0
+		
+		set_event_counter protestant_conversion_england_accepted 0
+        set_event_counter protestant_conversion_england_declined 0
+		
+		set_event_counter protestant_conversion_scotland_accepted 0
+        set_event_counter protestant_conversion_scotland_declined 0
+		
+		set_event_counter protestant_conversion_ireland_accepted 0
+        set_event_counter protestant_conversion_ireland_declined 0
+		
+		set_event_counter protestant_conversion_spain_accepted 0
+        set_event_counter protestant_conversion_spain_declined 0
+		
+		set_event_counter protestant_conversion_portugal_accepted 0
+        set_event_counter protestant_conversion_portugal_declined 0
+		
+		set_event_counter protestant_conversion_france_accepted 0
+        set_event_counter protestant_conversion_france_declined 0
+		
+		set_event_counter protestant_conversion_venice_accepted 0
+        set_event_counter protestant_conversion_venice_declined 0
+		
+		set_event_counter protestant_conversion_milan_accepted 0
+        set_event_counter protestant_conversion_milan_declined 0
+		
+		set_event_counter protestant_conversion_sicily_accepted 0
+        set_event_counter protestant_conversion_sicily_declined 0
+		
+		set_event_counter protestant_conversion_hungary_accepted 0
+        set_event_counter protestant_conversion_hungary_declined 0
+		
+		set_event_counter protestant_conversion_poland_accepted 0
+        set_event_counter protestant_conversion_poland_declined 0
+		
+		set_event_counter protestant_conversion_denmark_accepted 0
+        set_event_counter protestant_conversion_denmark_declined 0
+		
+		set_event_counter protestant_conversion_norway_accepted 0
+        set_event_counter protestant_conversion_norway_declined 0
+		
+		set_event_counter protestant_conversion_lithuania_accepted 0
+        set_event_counter protestant_conversion_lithuania_declined 0
+        
+		set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+	
+        terminate_monitor
+    
+    end_monitor
+	
+	
+	monitor_event FactionTurnStart FactionType slave
+    
+            inc_event_counter protestant_conversion_timer 1
+            
+            if I_EventCounter protestant_conversion_timer >= 220 
+                terminate_monitor
+            end_if
+            
+    end_monitor
+	
+	monitor_conditions I_EventCounter protestant_conversion_timer >= 215
+        
+        
+                
+        ;notify all factions that Protestantism is on the rise
+        historic_event protestantism_warning 
+        
+        terminate_monitor
+    
+    end_monitor
+
+
+	monitor_event PreFactionTurnStart FactionType hre
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_hre_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+
+	
+	; ---------------------
+	; HRE Reformation
+	; ---------------------
+		
+	monitor_event FactionTurnStart FactionType hre
+    
+        if I_EventCounter protestant_conversion_timer >= 218
+           and I_EventCounter protestant_conversion_hre_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_hre true factions { hre, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled hre
+            
+                generate_random_counter    random_accept_hre 1 4
+                if I_EventCounter random_accept_hre < 4
+                    set_event_counter protestant_conversion_hre_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_hre_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion hre protestant
+        set_event_counter rstw_temple_catholic_hre 0
+        set_event_counter rstw_temple_protestant_hre 1
+        change_population_religion hre protestant 75 catholic
+		link_faction_ai hre protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings hre catholic true
+        destroy_buildings hre catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters hre priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; England Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType england
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_england_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType england
+    
+        if I_EventCounter protestant_conversion_timer >= 218
+           and I_EventCounter protestant_conversion_england_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_england true factions { england, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled england
+            
+                generate_random_counter    random_accept_england 1 4
+                if I_EventCounter random_accept_england < 4
+                    set_event_counter protestant_conversion_england_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_england_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion england protestant
+        set_event_counter rstw_temple_catholic_england 0
+        set_event_counter rstw_temple_protestant_england 1
+        change_population_religion england protestant 75 catholic
+		link_faction_ai england protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings england catholic true
+        destroy_buildings england catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters england priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Ireland Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType ireland
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_ireland_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType ireland
+    
+        if I_EventCounter protestant_conversion_timer >= 218
+           and I_EventCounter protestant_conversion_ireland_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_ireland true factions { ireland, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled ireland
+            
+                generate_random_counter    random_accept_ireland 1 4
+                if I_EventCounter random_accept_ireland < 2
+                    set_event_counter protestant_conversion_ireland_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_ireland_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion ireland protestant
+        set_event_counter rstw_temple_catholic_ireland 0
+        set_event_counter rstw_temple_protestant_ireland 1
+        change_population_religion ireland protestant 75 catholic
+		link_faction_ai ireland protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings ireland catholic true
+        destroy_buildings ireland catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters ireland priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Scotland Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType scotland
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_scotland_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType scotland
+    
+        if I_EventCounter protestant_conversion_timer >= 218
+           and I_EventCounter protestant_conversion_scotland_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_scotland true factions { scotland, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled scotland
+            
+                generate_random_counter    random_accept_scotland 1 4
+                if I_EventCounter random_accept_scotland < 4
+                    set_event_counter protestant_conversion_scotland_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_scotland_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion scotland protestant
+        set_event_counter rstw_temple_catholic_scotland 0
+        set_event_counter rstw_temple_protestant_scotland 1
+        change_population_religion scotland protestant 75 catholic
+		link_faction_ai scotland protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings scotland catholic true
+        destroy_buildings scotland catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters scotland priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+
+	; ---------------------
+	; France Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType france
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_france_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType france
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_france_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_france true factions { france, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled france
+            
+                generate_random_counter    random_accept_france 1 4
+                if I_EventCounter random_accept_france < 3
+                    set_event_counter protestant_conversion_france_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_france_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion france protestant
+        set_event_counter rstw_temple_catholic_france 0
+        set_event_counter rstw_temple_protestant_france 1
+        change_population_religion france protestant 75 catholic
+		link_faction_ai france protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings france catholic true
+        destroy_buildings france catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters france priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Spain Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType spain
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_spain_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType spain
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_spain_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_spain true factions { spain, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled spain
+            
+                generate_random_counter    random_accept_spain 1 4
+                if I_EventCounter random_accept_spain < 2
+                    set_event_counter protestant_conversion_spain_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_spain_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion spain protestant
+        set_event_counter rstw_temple_catholic_spain 0
+        set_event_counter rstw_temple_protestant_spain 1
+        change_population_religion spain protestant 75 catholic
+		link_faction_ai spain protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings spain catholic true
+        destroy_buildings spain catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters spain priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Portugal Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType portugal
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_portugal_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType portugal
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_portugal_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_portugal true factions { portugal, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled portugal
+            
+                generate_random_counter    random_accept_portugal 1 4
+                if I_EventCounter random_accept_portugal < 2
+                    set_event_counter protestant_conversion_portugal_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_portugal_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion portugal protestant
+        set_event_counter rstw_temple_catholic_portugal 0
+        set_event_counter rstw_temple_protestant_portugal 1
+        change_population_religion portugal protestant 75 catholic
+		link_faction_ai portugal protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings portugal catholic true
+        destroy_buildings portugal catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters portugal priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	
+	; ---------------------
+	; Venice Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType venice
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_venice_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType venice
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_venice_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_venice true factions { venice, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled venice
+            
+                generate_random_counter    random_accept_venice 1 4
+                if I_EventCounter random_accept_venice < 2
+                    set_event_counter protestant_conversion_venice_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_venice_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion venice protestant
+        set_event_counter rstw_temple_catholic_venice 0
+        set_event_counter rstw_temple_protestant_venice 1
+        change_population_religion venice protestant 75 catholic
+		link_faction_ai venice protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings venice catholic true
+        destroy_buildings venice catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters venice priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	
+	; ---------------------
+	; Milan Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType milan
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_milan_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType milan
+    
+        if I_EventCounter protestant_conversion_timer >= 218
+           and I_EventCounter protestant_conversion_milan_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_milan true factions { milan, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled milan
+            
+                generate_random_counter    random_accept_milan 1 4
+                if I_EventCounter random_accept_milan < 2
+                    set_event_counter protestant_conversion_milan_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_milan_accepted = 1
+        
+        ;Tmilane easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion milan protestant
+        set_event_counter rstw_temple_catholic_milan 0
+        set_event_counter rstw_temple_protestant_milan 1
+        change_population_religion milan protestant 75 catholic
+		link_faction_ai milan protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings milan catholic true
+        destroy_buildings milan catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters milan priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	
+	; ---------------------
+	; Sicily Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType sicily
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_sicily_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType sicily
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_sicily_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_sicily true factions { sicily, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled sicily
+            
+                generate_random_counter    random_accept_sicily 1 4
+                if I_EventCounter random_accept_sicily < 2
+                    set_event_counter protestant_conversion_sicily_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_sicily_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion sicily protestant
+        set_event_counter rstw_temple_catholic_sicily 0
+        set_event_counter rstw_temple_protestant_sicily 1
+        change_population_religion sicily protestant 75 catholic
+		link_faction_ai sicily protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings sicily catholic true
+        destroy_buildings sicily catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters sicily priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Hungary Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType hungary
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_hungary_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType hungary
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_hungary_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_hungary true factions { hungary, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled hungary
+            
+                generate_random_counter    random_accept_hungary 1 4
+                if I_EventCounter random_accept_hungary < 4
+                    set_event_counter protestant_conversion_hungary_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_hungary_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion hungary protestant
+        set_event_counter rstw_temple_catholic_hungary 0
+        set_event_counter rstw_temple_protestant_hungary 1
+        change_population_religion hungary protestant 75 catholic
+		link_faction_ai hungary protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings hungary catholic true
+        destroy_buildings hungary catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters hungary priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	
+	; ---------------------
+	; Poland Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType poland
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_poland_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType poland
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_poland_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_poland true factions { poland, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled poland
+            
+                generate_random_counter    random_accept_poland 1 4
+                if I_EventCounter random_accept_poland < 2
+                    set_event_counter protestant_conversion_poland_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_poland_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion poland protestant
+        set_event_counter rstw_temple_catholic_poland 0
+        set_event_counter rstw_temple_protestant_poland 1
+        change_population_religion poland protestant 75 catholic
+		link_faction_ai poland protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings poland catholic true
+        destroy_buildings poland catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters poland priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Denmark Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType denmark
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_denmark_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType denmark
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_denmark_accepted = 0            
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_denmark true factions { denmark, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled denmark
+            
+                generate_random_counter    random_accept_denmark 1 4
+                if I_EventCounter random_accept_denmark < 4
+                    set_event_counter protestant_conversion_denmark_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_denmark_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion denmark protestant
+        set_event_counter rstw_temple_catholic_denmark 0
+        set_event_counter rstw_temple_protestant_denmark 1
+        change_population_religion denmark protestant 75 catholic
+		link_faction_ai denmark protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings denmark catholic true
+        destroy_buildings denmark catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters denmark priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Norway Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType norway
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_norway_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType norway
+    
+        if I_EventCounter protestant_conversion_timer >= 218 
+           and I_EventCounter protestant_conversion_norway_accepted = 0
+			and I_EventCounter norway_conversion_accepted = 0
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_norway true factions { norway, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled norway
+            
+                generate_random_counter    random_accept_norway 1 4
+                if I_EventCounter random_accept_norway < 4
+				and I_EventCounter norway_conversion_accepted = 0
+                    set_event_counter protestant_conversion_norway_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_norway_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion norway protestant
+        set_event_counter rstw_temple_catholic_norway 0
+        set_event_counter rstw_temple_pagan_norway 0
+        set_event_counter rstw_temple_protestant_norway 1
+        change_population_religion norway protestant 75 catholic
+		link_faction_ai norway protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings norway catholic true
+        destroy_buildings norway catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters norway priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+	; ---------------------
+	; Lithuania Reformation
+	; ---------------------
+	
+	monitor_event PreFactionTurnStart FactionType lithuania
+        
+        set_event_counter protestant_emerge_not 1
+        set_event_counter protestant_emerge 0
+        
+        if I_EventCounter protestant_conversion_lithuania_accepted = 1
+            set_event_counter protestant_emerge_not 0
+            set_event_counter protestant_emerge 1
+        end_if
+        
+            
+    end_monitor
+	
+	monitor_event FactionTurnStart FactionType lithuania
+    
+        if I_EventCounter protestant_conversion_timer >= 218
+           and I_EventCounter protestant_conversion_lithuania_accepted = 0
+			and I_EventCounter lithuania_conversion_accepted = 1
+					   
+            ;offer conversion to protestantism
+            historic_event protestant_conversion_lithuania true factions { lithuania, }
+            			
+            ;if AI random chance to accept
+            if I_IsFactionAIControlled lithuania
+            
+                generate_random_counter    random_accept_lithuania 1 4
+                if I_EventCounter random_accept_lithuania < 4
+				and I_EventCounter lithuania_conversion_accepted = 1
+                    set_event_counter protestant_conversion_lithuania_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+
+        
+    end_monitor
+	
+	
+	monitor_conditions I_EventCounter protestant_conversion_lithuania_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion lithuania protestant
+        set_event_counter rstw_temple_catholic_lithuania 0
+        set_event_counter rstw_temple_pagan_lithuania 0
+        set_event_counter rstw_temple_protestant_lithuania 1
+        change_population_religion lithuania protestant 75 catholic
+		link_faction_ai lithuania protestant
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings lithuania catholic true
+        destroy_buildings lithuania catholic_castle true
+        
+        ;3 - Disband the pagan units
+        retire_characters lithuania priest
+                
+        ;notify all factions that Lithuania has converted and become Catholic
+        historic_event protestant_converts
+        
+        set_event_counter protestant_emerge 1
+        set_event_counter protestant_emerge_not 0
+        
+        terminate_monitor
+    
+    end_monitor
+	
+; ---------------------
+; 6. Mongol Islamic Conversion
+; ---------------------
+
+		monitor_event FactionTurnStart
+    
+        ;setup MONGOLS CONVERSION counters
+        
+        add_events
+            event    counter    mongols_conversion_accepted
+            event    counter    mongols_conversion_declined
+            event    counter 	mongols_conversion_timer
+             date    0
+         end_add_events
+
+        generate_random_counter    mongols_conversion_timer 1 10
+        set_event_counter mongols_conversion_accepted 0
+        set_event_counter mongols_conversion_declined 0
+        
+        ;setup TECH TREE counters
+        
+        add_events
+            event    counter    pagan_mongols          ;DONT RENAME - counter referenced by name in export_descr_buildings
+            event    counter    not_pagan_mongols        ;DONT RENAME - counter referenced by name in export_descr_buildings
+             date    0
+         end_add_events
+        
+        set_event_counter pagan_mongols 0
+        set_event_counter not_pagan_mongols 0
+		
+	
+        terminate_monitor
+    
+    end_monitor
+    
+    monitor_event PreFactionTurnStart not FactionType mongols
+        
+        set_event_counter pagan_mongols 0
+        set_event_counter not_pagan_mongols 1
+        
+    end_monitor
+    
+    monitor_event PreFactionTurnStart FactionType mongols
+        
+        set_event_counter pagan_mongols 1
+        set_event_counter not_pagan_mongols 0
+        
+        if I_EventCounter mongols_conversion_accepted = 1
+            set_event_counter pagan_mongols 0
+            set_event_counter not_pagan_mongols 1
+        end_if
+        
+            
+    end_monitor
+    
+    ;set counters on FactionTurnStart once only to ensure correct tech tree options are present at turn 0
+    
+    monitor_event FactionTurnStart not FactionType mongols
+        
+        set_event_counter pagan_mongols 0
+        set_event_counter not_pagan_mongols 1
+        
+        terminate_monitor
+        
+    end_monitor
+    
+    monitor_event FactionTurnStart FactionType mongols
+        
+        set_event_counter pagan_mongols 1
+        set_event_counter not_pagan_mongols 0
+        
+        if I_EventCounter mongols_conversion_accepted = 1
+            set_event_counter pagan_mongols 0
+            set_event_counter not_pagan_mongols 1
+        end_if
+        
+        terminate_monitor
+            
+    end_monitor
+    
+    ;increment the timer for conversion offer
+    monitor_event FactionTurnStart FactionType mongols
+    
+            inc_event_counter mongols_conversion_timer 1
+            
+            if I_EventCounter mongols_conversion_accepted = 1
+                terminate_monitor
+            end_if
+            
+    end_monitor
+    
+    ;offer the conversion to mongols if the correct conditions are met
+    
+    monitor_event FactionTurnStart FactionType mongols
+        
+        if I_EventCounter mongols_conversion_timer >= 126
+            and I_EventCounter mongols_conversion_accepted = 0
+
+            historic_event mongols_conversion true factions { mongols, }
+
+            if I_IsFactionAIControlled mongols
+            
+                generate_random_counter    random_accept_mongols2 0 2
+                if I_EventCounter random_accept_mongols2 < 2
+                    set_event_counter mongols_conversion_accepted 1
+                end_if
+                
+            end_if
+            
+            terminate_monitor
+            
+        end_if
+        
+    end_monitor
+    
+    monitor_conditions I_EventCounter mongols_conversion_accepted = 1
+        
+        ;Three easy steps for conversion
+        
+        ;1 - Convert the people
+        set_religion mongols islam
+        set_event_counter rstw_temple_islam_mongols 1
+        set_event_counter rstw_temple_tengri_mongols 0
+        change_population_religion mongols islam 75
+        
+        ;2 - Destroy the pagan buildings
+        destroy_buildings mongols temple_tengri true
+        
+        ;3 - Disband the pagan units
+        ;retire_characters mongols priest
+        ;destroy_units mongols pagan_unit
+        
+        ;notify all factions that mongols has converted and become Islamic
+        historic_event mongols_converts event/mongols_convert.bik
+        
+        set_event_counter pagan_mongols 0
+        set_event_counter not_pagan_mongols 1
+        
+        terminate_monitor
+    
+    end_monitor
+	
+; ---------------------
+; 7. Checks and Balances Script
+; ---------------------
+
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 1000000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 950000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 900000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 850000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	 
+	 monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 800000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	 
+	 monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 750000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	 
+	 monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 700000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	 
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 650000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 600000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 550000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 500000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 450000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 400000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 350000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 300000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 250000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 200000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 150000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 100000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+	monitor_event FactionTurnStart FactionIsLocal
+	and Treasury > 50000
+
+		if I_LocalFaction england
+		add_money england -5000
+		end_if
+
+		if I_LocalFaction france
+		add_money france -5000
+		end_if
+		
+		if I_LocalFaction scotland
+		add_money scotland -5000
+		end_if
+		
+		if I_LocalFaction ireland
+		add_money ireland -5000
+		end_if
+		
+		if I_LocalFaction norway
+		add_money norway -5000
+		end_if
+		
+		if I_LocalFaction denmark
+		add_money denmark -5000
+		end_if
+		
+		if I_LocalFaction hre
+		add_money hre -5000
+		end_if
+		
+		if I_LocalFaction poland
+		add_money poland -5000
+		end_if
+		
+		if I_LocalFaction hungary
+		add_money hungary -5000
+		end_if
+		
+		if I_LocalFaction lithuania
+		add_money lithuania -5000
+		end_if
+		
+		if I_LocalFaction novgorod
+		add_money novgorod -5000
+		end_if
+		
+		if I_LocalFaction russia
+		add_money russia -5000
+		end_if
+		
+		if I_LocalFaction byzantium
+		add_money byzantium -5000
+		end_if
+		
+		if I_LocalFaction venice
+		add_money venice -5000
+		end_if
+		
+		if I_LocalFaction milan
+		add_money milan -5000
+		end_if
+		
+		if I_LocalFaction papal_states
+		add_money papal_states -5000
+		end_if
+		
+		if I_LocalFaction sicily
+		add_money sicily -5000
+		end_if
+		
+		if I_LocalFaction spain
+		add_money spain -5000
+		end_if
+		
+		if I_LocalFaction portugal
+		add_money portugal -5000
+		end_if
+		
+		if I_LocalFaction moors
+		add_money moors -5000
+		end_if
+		
+		if I_LocalFaction egypt
+		add_money egypt -5000
+		end_if
+		
+		if I_LocalFaction damascus
+		add_money damascus -5000
+		end_if
+		
+		if I_LocalFaction tuareg
+		add_money tuareg -5000
+		end_if
+		
+		if I_LocalFaction turks
+		add_money turks -5000
+		end_if
+		
+		if I_LocalFaction azumi
+		add_money azumi -5000
+		end_if
+		
+		if I_LocalFaction timurids
+		add_money timurids -5000
+		end_if
+		
+		if I_LocalFaction mongols
+		add_money mongols -5000
+		end_if
+		
+		if I_LocalFaction aztecs
+		add_money aztecs -5000
+		end_if
+		
+		if I_LocalFaction apachean
+		add_money apachean -5000
+		end_if
+		
+		if I_LocalFaction cilicia
+		add_money cilicia -5000
+		end_if
+		
+	end_monitor
+	
+; ---------------------
+; 8. Faction Debt Removal
+; ---------------------
+
+;Debt Script
+		 
+		monitor_event FactionTurnStart
+        
+        add_events
+			event	counter		england_debt
+			event	counter		france_debt
+			event	counter		hre_debt
+			event	counter		spain_debt
+			event	counter		venice_debt
+			event	counter		sicily_debt
+			event	counter		milan_debt
+			event	counter		scotland_debt
+			event	counter		byzantium_debt
+			event	counter		russia_debt
+			event	counter		moors_debt
+			event	counter		turks_debt
+			event	counter		egypt_debt
+			event	counter		denmark_debt
+			event	counter		portugal_debt
+			event	counter		poland_debt
+			event	counter		hungary_debt
+			event	counter		papal_states_debt
+			event	counter		mongols_debt
+			event	counter		timurids_debt
+			event	counter		norway_debt
+			event	counter		ireland_debt
+			event	counter		lithuania_debt
+			event	counter		novgorod_debt
+			event	counter		tuareg_debt
+			event	counter		azumi_debt
+			event	counter		cilicia_debt
+			event	counter		aztecs_debt
+			event	counter		apachean_debt
+			event 	counter		damascus_debt
+			date    0
+         end_add_events
+
+		set_event_counter england_debt 0
+		set_event_counter france_debt 0
+		set_event_counter hre_debt 0
+		set_event_counter spain_debt 0
+		set_event_counter venice_debt 0
+		set_event_counter sicily_debt 0
+		set_event_counter milan_debt 0
+		set_event_counter scotland_debt 0
+		set_event_counter byzantium_debt 0
+		set_event_counter russia_debt 0
+		set_event_counter moors_debt 0
+		set_event_counter turks_debt 0
+		set_event_counter egypt_debt 0
+		set_event_counter denmark_debt 0
+		set_event_counter portugal_debt 0
+		set_event_counter poland_debt 0
+		set_event_counter hungary_debt 0
+		set_event_counter papal_states_debt 0
+		set_event_counter mongols_debt 0
+		set_event_counter timurids_debt 0
+		set_event_counter norway_debt 0
+		set_event_counter ireland_debt 0
+		set_event_counter lithuania_debt 0
+		set_event_counter novgorod_debt 0
+		set_event_counter tuareg_debt 0
+		set_event_counter azumi_debt 0
+		set_event_counter cilicia_debt 0
+		set_event_counter aztecs_debt 0
+		set_event_counter apachean_debt 0
+		set_event_counter damascus_debt 0
+		
+    
+        terminate_monitor
+    
+		end_monitor
+
+		;england<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+		
+				monitor_event FactionTurnStart FactionType england
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money england -2147483647
+			add_money england 2147483647
+			add_money england 50
+			set_event_counter england_debt 1
+			;historic_event england_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType england
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter england_debt = 1
+			set_event_counter england_debt 0
+			add_money england 10000
+			;historic_event england_debt_free
+		end_monitor
+		
+		;france<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+		
+			monitor_event FactionTurnStart FactionType france
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money france -2147483647
+			add_money france 2147483647
+			add_money france 50
+			set_event_counter france_debt 1
+			;historic_event france_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType france
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter france_debt = 1
+			set_event_counter france_debt 0
+			add_money france 10000
+			;historic_event france_debt_free
+		end_monitor
+		
+		
+		;hre
+			monitor_event FactionTurnStart FactionType hre
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money hre -2147483647
+			add_money hre 2147483647
+			add_money hre 50
+			set_event_counter hre_debt 1
+			;historic_event hre_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType hre
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter hre_debt = 1
+			set_event_counter hre_debt 0
+			add_money hre 10000
+			;historic_event hre_debt_free
+		end_monitor
+		
+		;spain
+		monitor_event FactionTurnStart FactionType spain
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money spain -2147483647
+			add_money spain 2147483647
+			add_money spain 50
+			set_event_counter spain_debt 1
+			;historic_event spain_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType spain
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter spain_debt = 1
+			set_event_counter spain_debt 0
+			add_money spain 10000
+			;historic_event spain_debt_free
+		end_monitor
+		
+		;venice
+		monitor_event FactionTurnStart FactionType venice
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money venice -2147483647
+			add_money venice 2147483647
+			add_money venice 50
+			set_event_counter venice_debt 1
+			;historic_event venice_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType venice
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter venice_debt = 1
+			set_event_counter venice_debt 0
+			add_money venice 10000
+			;historic_event venice_debt_free
+		end_monitor
+		
+		;sicily
+			monitor_event FactionTurnStart FactionType sicily
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money sicily -2147483647
+			add_money sicily 2147483647
+			add_money sicily 50
+			set_event_counter sicily_debt 1
+			;historic_event sicily_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType sicily
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter sicily_debt = 1
+			set_event_counter sicily_debt 0
+			add_money sicily 10000
+			;historic_event sicily_debt_free
+		end_monitor
+		
+		;milan
+			monitor_event FactionTurnStart FactionType milan
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money milan -2147483647
+			add_money milan 2147483647
+			add_money milan 50
+			set_event_counter milan_debt 1
+			;historic_event milan_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType milan
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter milan_debt = 1
+			set_event_counter milan_debt 0
+			add_money milan 10000
+			;historic_event milan_debt_free
+		end_monitor
+		
+		;scotland
+		
+		monitor_event FactionTurnStart FactionType scotland
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money scotland -2147483647
+			add_money scotland 2147483647
+			add_money scotland 50
+			set_event_counter scotland_debt 1
+			;historic_event scotland_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType scotland
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter scotland_debt = 1
+			set_event_counter scotland_debt 0
+			add_money scotland 10000
+			;historic_event scotland_debt_free
+		end_monitor
+		
+		;byzantium
+			monitor_event FactionTurnStart FactionType byzantium
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money byzantium -2147483647
+			add_money byzantium 2147483647
+			add_money byzantium 50
+			set_event_counter byzantium_debt 1
+			;historic_event byzantium_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType byzantium
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter byzantium_debt = 1
+			set_event_counter byzantium_debt 0
+			add_money byzantium 10000
+			;historic_event byzantium_debt_free
+		end_monitor
+		
+		;russia
+			monitor_event FactionTurnStart FactionType russia
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money russia -2147483647
+			add_money russia 2147483647
+			add_money russia 50
+			set_event_counter russia_debt 1
+			;historic_event russia_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType russia
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter russia_debt = 1
+			set_event_counter russia_debt 0
+			add_money russia 10000
+			;historic_event russia_debt_free
+		end_monitor
+		
+		;moors
+			monitor_event FactionTurnStart FactionType moors
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money moors -2147483647
+			add_money moors 2147483647
+			add_money moors 50
+			set_event_counter moors_debt 1
+			;historic_event moors_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType moors
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter moors_debt = 1
+			set_event_counter moors_debt 0
+			add_money moors 10000
+			;historic_event moors_debt_free
+		end_monitor
+		
+		;turks
+			monitor_event FactionTurnStart FactionType turks
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money turks -2147483647
+			add_money turks 2147483647
+			add_money turks 50
+			set_event_counter turks_debt 1
+			;historic_event turks_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType turks
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter turks_debt = 1
+			set_event_counter turks_debt 0
+			add_money turks 10000
+			;historic_event turks_debt_free
+		end_monitor
+		
+		;egypt
+			monitor_event FactionTurnStart FactionType egypt
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money egypt -2147483647
+			add_money egypt 2147483647
+			add_money egypt 50
+			set_event_counter egypt_debt 1
+			;historic_event egypt_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType egypt
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter egypt_debt = 1
+			set_event_counter egypt_debt 0
+			add_money egypt 10000
+			;historic_event egypt_debt_free
+		end_monitor
+		
+		;denmark
+			monitor_event FactionTurnStart FactionType denmark
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money denmark -2147483647
+			add_money denmark 2147483647
+			add_money denmark 50
+			set_event_counter denmark_debt 1
+			;historic_event denmark_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType denmark
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter denmark_debt = 1
+			set_event_counter denmark_debt 0
+			add_money denmark 10000
+			;historic_event denmark_debt_free
+		end_monitor
+		
+		;portugal
+			monitor_event FactionTurnStart FactionType portugal
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money portugal -2147483647
+			add_money portugal 2147483647
+			add_money portugal 50
+			set_event_counter portugal_debt 1
+			;historic_event portugal_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType portugal
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter portugal_debt = 1
+			set_event_counter portugal_debt 0
+			add_money portugal 10000
+			;historic_event portugal_debt_free
+		end_monitor
+		
+		;poland
+			monitor_event FactionTurnStart FactionType poland
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money poland -2147483647
+			add_money poland 2147483647
+			add_money poland 50
+			set_event_counter poland_debt 1
+			;historic_event poland_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType poland
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter poland_debt = 1
+			set_event_counter poland_debt 0
+			add_money poland 10000
+			;historic_event poland_debt_free
+		end_monitor
+		
+		;hungary
+			monitor_event FactionTurnStart FactionType hungary
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money hungary -2147483647
+			add_money hungary 2147483647
+			add_money hungary 50
+			set_event_counter hungary_debt 1
+			;historic_event hungary_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType hungary
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter hungary_debt = 1
+			set_event_counter hungary_debt 0
+			add_money hungary 10000
+			;historic_event hungary_debt_free
+		end_monitor
+		
+		;papal_states
+			monitor_event FactionTurnStart FactionType papal_states
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money papal_states -2147483647
+			add_money papal_states 2147483647
+			add_money papal_states 50
+			set_event_counter papal_states_debt 1
+			;historic_event papal_states_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType papal_states
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter papal_states_debt = 1
+			set_event_counter papal_states_debt 0
+			add_money papal_states 10000
+			;historic_event papal_states_debt_free
+		end_monitor
+		
+		;mongols
+			monitor_event FactionTurnStart FactionType mongols
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money mongols -2147483647
+			add_money mongols 2147483647
+			add_money mongols 50
+			set_event_counter mongols_debt 1
+			;historic_event mongols_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType mongols
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter mongols_debt = 1
+			set_event_counter mongols_debt 0
+			add_money mongols 10000
+			;historic_event mongols_debt_free
+		end_monitor
+		
+		;timurids
+			monitor_event FactionTurnStart FactionType timurids
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money timurids -2147483647
+			add_money timurids 2147483647
+			add_money timurids 50
+			set_event_counter timurids_debt 1
+			;historic_event timurids_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType timurids
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter timurids_debt = 1
+			set_event_counter timurids_debt 0
+			add_money timurids 10000
+			;historic_event timurids_debt_free
+		end_monitor
+		
+		;norway
+			monitor_event FactionTurnStart FactionType norway
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money norway -2147483647
+			add_money norway 2147483647
+			add_money norway 50
+			set_event_counter norway_debt 1
+			;historic_event norway_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType norway
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter norway_debt = 1
+			set_event_counter norway_debt 0
+			add_money norway 10000
+			;historic_event norway_debt_free
+		end_monitor
+		
+		;ireland
+			monitor_event FactionTurnStart FactionType ireland
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money ireland -2147483647
+			add_money ireland 2147483647
+			add_money ireland 50
+			set_event_counter ireland_debt 1
+			;historic_event ireland_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType ireland
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter ireland_debt = 1
+			set_event_counter ireland_debt 0
+			add_money ireland 10000
+			;historic_event ireland_debt_free
+		end_monitor
+		
+		;lithuania
+			monitor_event FactionTurnStart FactionType lithuania
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money lithuania -2147483647
+			add_money lithuania 2147483647
+			add_money lithuania 50
+			set_event_counter lithuania_debt 1
+			;historic_event lithuania_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType lithuania
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter lithuania_debt = 1
+			set_event_counter lithuania_debt 0
+			add_money lithuania 10000
+			;historic_event lithuania_debt_free
+		end_monitor
+		
+		;novgorod
+			monitor_event FactionTurnStart FactionType novgorod
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money novgorod -2147483647
+			add_money novgorod 2147483647
+			add_money novgorod 50
+			set_event_counter novgorod_debt 1
+			;historic_event novgorod_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType novgorod
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter novgorod_debt = 1
+			set_event_counter novgorod_debt 0
+			add_money novgorod 10000
+			;historic_event novgorod_debt_free
+		end_monitor
+		
+		;tuareg
+			monitor_event FactionTurnStart FactionType tuareg
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money tuareg -2147483647
+			add_money tuareg 2147483647
+			add_money tuareg 50
+			set_event_counter tuareg_debt 1
+			;historic_event tuareg_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType tuareg
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter tuareg_debt = 1
+			set_event_counter tuareg_debt 0
+			add_money tuareg 10000
+			;historic_event tuareg_debt_free
+		end_monitor
+		
+		;damascus
+			monitor_event FactionTurnStart FactionType damascus
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money damascus -2147483647
+			add_money damascus 2147483647
+			add_money damascus 50
+			set_event_counter damascus_debt 1
+			;historic_event damascus_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType damascus
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter damascus_debt = 1
+			set_event_counter damascus_debt 0
+			add_money damascus 10000
+			;historic_event damascus_debt_free
+		end_monitor
+		
+		;azumi
+			monitor_event FactionTurnStart FactionType azumi
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money azumi -2147483647
+			add_money azumi 2147483647
+			add_money azumi 50
+			set_event_counter azumi_debt 1
+			;historic_event azumi_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType azumi
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter azumi_debt = 1
+			set_event_counter azumi_debt 0
+			add_money azumi 10000
+			;historic_event azumi_debt_free
+		end_monitor
+		
+		;cilicia
+			monitor_event FactionTurnStart FactionType cilicia
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money cilicia -2147483647
+			add_money cilicia 2147483647
+			add_money cilicia 50
+			set_event_counter cilicia_debt 1
+			;historic_event cilicia_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType cilicia
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter cilicia_debt = 1
+			set_event_counter cilicia_debt 0
+			add_money cilicia 10000
+			;historic_event cilicia_debt_free
+		end_monitor
+		
+		;aztecs
+			monitor_event FactionTurnStart FactionType aztecs
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money aztecs -2147483647
+			add_money aztecs 2147483647
+			add_money aztecs 50
+			set_event_counter aztecs_debt 1
+			;historic_event aztecs_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType aztecs
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter aztecs_debt = 1
+			set_event_counter aztecs_debt 0
+			add_money aztecs 10000
+			;historic_event aztecs_debt_free
+		end_monitor
+		
+		;apachean
+			monitor_event FactionTurnStart FactionType apachean
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money apachean -2147483647
+			add_money apachean 2147483647
+			add_money apachean 50
+			set_event_counter apachean_debt 1
+			;historic_event apachean_idebt
+		end_monitor
+		
+		monitor_event FactionTurnStart FactionType apachean
+			and IsFactionAIControlled
+			and Treasury > 0
+			and FactionIncome > 50
+			and I_EventCounter apachean_debt = 1
+			set_event_counter apachean_debt 0
+			add_money apachean 10000
+			;historic_event apachean_debt_free
+		end_monitor
+		
+		;slave
+		monitor_event FactionTurnStart FactionType slave
+			and IsFactionAIControlled
+			and Treasury < 0
+			and FactionIncome < 0
+			add_money slave -2147483647
+			add_money slave 2147483647
+			add_money slave 50
+			;historic_event tuareg_idebt
+		end_monitor
+		
+; ---------------------
+; 9. Cities Captured
+; ---------------------
+		
+	monitor_event GeneralCaptureSettlement SettlementName Jerusalem
+		and FactionReligion catholic
+			historic_event jerusalem_christendom_captured event/christians_capture_jerusalem.bik
+	end_monitor
+	
+	monitor_event GeneralCaptureSettlement SettlementName Jerusalem
+		and FactionReligion orthodox
+			historic_event jerusalem_christendom_captured event/christians_capture_jerusalem.bik
+	end_monitor
+
+	monitor_event GeneralCaptureSettlement SettlementName Jerusalem
+		and FactionReligion islam
+			historic_event jerusalem_islam_captured event/muslims_capture_jerusalem.bik
+	end_monitor
+		
+	monitor_event GeneralCaptureSettlement SettlementName Constantinople
+		and FactionReligion catholic
+			historic_event constantinople_latin_captured
+	end_monitor
+	
+	monitor_event GeneralCaptureSettlement SettlementName Constantinople
+		and FactionType byzantium
+			historic_event constantinople_byzantium_captured 
+	end_monitor
+
+	monitor_event GeneralCaptureSettlement SettlementName Constantinople
+		and FactionReligion islam
+			historic_event constantinople_islam_captured 
+	end_monitor
+		
+	monitor_event GeneralCaptureSettlement SettlementName Vienna
+		and FactionReligion islam
+			historic_event vienna_islam_captured
+	end_monitor
+		
+	monitor_event GeneralCaptureSettlement SettlementName Rome
+		and FactionReligion catholic
+			historic_event rome_christendom_captured
+	end_monitor
+	
+	monitor_event GeneralCaptureSettlement SettlementName Rome
+		and FactionType byzantium
+			historic_event rome_byzantium_captured
+	end_monitor
+
+	monitor_event GeneralCaptureSettlement SettlementName Rome
+		and FactionReligion islam
+			historic_event rome_islam_captured 
+	end_monitor
+	
+; ---------------------
+; 10. Wonders
+; ---------------------
+
+	monitor_event EventCounter EventCounterType building_completed_player_huge_cathedral and EventCounter = 1
+		historic_event player_first_huge_cathedral event/huge_cathedral_built.bik
+		terminate_monitor
+	end_monitor
+
+	monitor_event BuildingCompleted SettlementBuildingFinished = great_jama and FactionIsLocal
+		historic_event player_first_great_jama event/great_mosque_created.bik
+		terminate_monitor
+	end_monitor
+
+	monitor_event FactionTurnStart FactionIsLocal
+		set_faction_standing papal_states papal_states 1.0
+	end_monitor 
+
+; ---------------------
+; 11. Hussite Uprising
+; ---------------------
+
+	monitor_event EventCounter EventCounterType hussites_uprising and EventCounter > 0
+		
+		add_settlement_turmoil Prague 14
+		add_settlement_turmoil Olmutz 14
+		add_settlement_turmoil Krakow 14
+		
+		spawn_character slave random_name, heretic, age 36, x 264, y 242
+		spawn_character slave random_name, heretic, age 36, x 255, y 240
+		spawn_character slave random_name, heretic, age 36, x 267, y 237
+		spawn_character slave random_name, heretic, age 36, x 278, y 233
+		
+		spawn_character slave random_name, heretic, age 36, x 282, y 229
+		spawn_character slave random_name, heretic, age 36, x 286, y 236
+		spawn_character slave random_name, heretic, age 36, x 291, y 243
+		
+		spawn_character slave random_name, heretic, age 36, x 296, y 223
+		spawn_character slave random_name, heretic, age 36, x 308, y 237
+		
+		spawn_army
+	
+			faction slave, subfaction hre
+			character random_name, named character, age 30, x 293, y 239, family
+			traits ReligionStarter 1, LoyaltyStarter 1, NaturalMilitarySkill 2, GoodCommander 4, BattleChivalry 2, Loyal 2, Just 2
+			unit NE Bodyguard	exp 9 armour 1 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 7 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 7 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 7 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 7 armour 1 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit NE Cannon								exp 6 armour 0 weapon_lvl 0
+	
+		end
+	
+		spawn_army
+		
+			faction slave, subfaction hre
+			character random_name, named character, age 30, x 273, y 243, family
+			traits ReligionStarter 1, LoyaltyStarter 1, NaturalMilitarySkill 2, GoodCommander 2, BattleChivalry 2, Loyal 2, Just 2
+			unit NE Bodyguard	exp 9 armour 1 weapon_lvl 0
+			unit Hussites	exp 1 armour 9 weapon_lvl 0
+			unit Hussites	exp 1 armour 9 weapon_lvl 0
+			unit Hussites	exp 1 armour 9 weapon_lvl 0
+			unit Hussites	exp 1 armour 9 weapon_lvl 0
+			unit Hussites	exp 1 armour 9 weapon_lvl 0
+			unit Hussites	exp 1 armour 9 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 6 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 7 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 7 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 7 armour 1 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 6 armour 0 weapon_lvl 0
+			unit NE Cannon								exp 6 armour 0 weapon_lvl 0
+		
+		
+		end
+	
+		spawn_army
+		
+			faction slave, subfaction hre
+			character random_name, named character, age 30, x 281, y 241, family
+			traits ReligionStarter 1, LoyaltyStarter 1, NaturalMilitarySkill 2, GoodCommander 2, BattleChivalry 2, Loyal 2, Just 2
+			unit NE Bodyguard	exp 9 armour 1 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Hussites	exp 9 armour 0 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 7 armour 1 weapon_lvl 0
+			unit Dismounted Mercenary German Knights	exp 7 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 6 armour 1 weapon_lvl 0
+			unit Mercenary German Knights				exp 6 armour 1 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 9 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 9 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 9 armour 0 weapon_lvl 0
+			unit Landschneckt Pikemen					exp 9 armour 0 weapon_lvl 0
+			unit NE Cannon								exp 9 armour 0 weapon_lvl 0
+			unit NE Cannon								exp 9 armour 0 weapon_lvl 0
+		
+		end
+		
+		
+		terminate_monitor
+	end_monitor
+
+; ---------------------
+; 12. Cathar Uprising
+; ---------------------
+
+	monitor_event EventCounter EventCounterType science_maths_zero_europe
+		and EventCounter > 0
+		
+		add_settlement_turmoil Toulouse 2
+		
+		spawn_character slave random_name, heretic, age 36, x 182, y 193
+		spawn_character slave random_name, heretic, age 36, x 186, y 193
+		spawn_character slave random_name, heretic, age 36, x 190, y 188
+		spawn_character slave random_name, heretic, age 36, x 184, y 181
+		spawn_character slave random_name, heretic, age 36, x 191, y 181
+
+		
+		terminate_monitor
+	end_monitor
+
+	monitor_event EventCounter EventCounterType mongols_invasion_warn
+		and EventCounter > 0
+		
+		add_settlement_turmoil Toulouse 4
+		
+		spawn_character slave random_name, heretic, age 36, x 197, y 192
+		spawn_character slave random_name, heretic, age 36, x 203, y 188
+		spawn_character slave random_name, heretic, age 36, x 203, y 182
+		spawn_character slave random_name, heretic, age 36, x 196, y 183
+		spawn_character slave random_name, heretic, age 36, x 175, y 184
+
+		
+		terminate_monitor
+	end_monitor
+
+	monitor_event EventCounter EventCounterType cathar_massacre
+		and EventCounter > 0
+		
+		add_settlement_turmoil Toulouse 8
+		
+		spawn_character slave random_name, heretic, age 36, x 178, y 166
+		spawn_character slave random_name, heretic, age 36, x 186, y 201
+		spawn_character slave random_name, heretic, age 36, x 172, y 205
+
+
+		
+		terminate_monitor
+	end_monitor
+
+	monitor_event EventCounter EventCounterType nibelungenlied
+		and EventCounter > 0
+		
+		add_settlement_turmoil Toulouse 12
+		
+		spawn_character slave random_name, heretic, age 36, x 226, y 215
+		spawn_character slave random_name, heretic, age 36, x 217, y 210
+		spawn_character slave random_name, heretic, age 36, x 221, y 204
+		spawn_character slave random_name, heretic, age 36, x 221, y 199
+		spawn_character slave random_name, heretic, age 36, x 235, y 208
+
+		
+		terminate_monitor
+	end_monitor
+
+	monitor_event EventCounter EventCounterType cathar_burn
+		and EventCounter > 0
+		
+		add_settlement_turmoil Toulouse 14
+		
+		spawn_character slave random_name, heretic, age 36, x 206, y 232
+		spawn_character slave random_name, heretic, age 36, x 224, y 231
+		spawn_character slave random_name, heretic, age 36, x 235, y 193
+
+		
+		terminate_monitor
+	end_monitor
+
+; ---------------------
+; 13. Inquisition
+; ---------------------
+
+	monitor_event EventCounter EventCounterType spanish_inquisition
+		and EventCounter > 0
+		
+		spawn_character papal_states random_name, inquisitor, age 36, x 130, y 74
+		spawn_character papal_states random_name, inquisitor, age 36, x 163, y 171
+		spawn_character papal_states random_name, inquisitor, age 36, x 145, y 154
+		spawn_character papal_states random_name, inquisitor, age 36, x 112, y 179
+		spawn_character papal_states random_name, inquisitor, age 36, x 248, y 193
+		spawn_character papal_states random_name, inquisitor, age 36, x 239, y 212
+		spawn_character papal_states random_name, inquisitor, age 36, x 212, y 220
+		spawn_character papal_states random_name, inquisitor, age 36, x 171, y 228
+		spawn_character papal_states random_name, inquisitor, age 36, x 172, y 214
+		
+		spawn_character papal_states random_name, inquisitor, age 36, x 182, y 266
+		spawn_character papal_states random_name, inquisitor, age 36, x 284, y 213
+		spawn_character papal_states random_name, inquisitor, age 36, x 240, y 249
+		
+		terminate_monitor
+	end_monitor
+
+; ---------------------
+; 14. Garrison Scripts
+; ---------------------
+
+	declare_counter tenochtitlan_siege
+	
+	monitor_conditions not I_SettlementUnderSiege Tenochtitlan
+		set_counter tenochtitlan_siege 0
+	end_monitor
+	
+	monitor_conditions I_SettlementUnderSiege Tenochtitlan
+		and I_CompareCounter tenochtitlan_siege = 0
+		
+			if I_SettlementOwner Tenochtitlan = aztecs
+				create_unit Tenochtitlan, Jaguar Warriors, num 4, exp 6, arm 1, wep 1
+				create_unit Tenochtitlan, Eagle Warriors, num 4, exp 6, arm 1, wep 1
+				create_unit Tenochtitlan, Cuahchiqueh, num 2, exp 6, arm 1, wep 1
+				create_unit Tenochtitlan, Coyote Priests, num 2, exp 6, arm 1, wep 1
+				create_unit Tenochtitlan, Arrow Warriors, num 2, exp 6, arm 1, wep 1
+				create_unit Tenochtitlan, Aztec Archers, num 4, exp 6, arm 1, wep 1
+				create_unit Tenochtitlan, Aztec Spearmen, num 2, exp 6, arm 1, wep 1
+			end_if
+	
+	set_counter tenochtitlan_siege 1
+	end_monitor
+	
+	declare_counter apache_siege
+	
+	monitor_conditions not I_SettlementUnderSiege Apache
+		set_counter apache_siege 0
+	end_monitor
+	
+	monitor_conditions I_SettlementUnderSiege Apache
+		and I_CompareCounter apache_siege = 0
+		
+			if I_SettlementOwner Apache = apachean
+				create_unit Apache, Koitsenko, num 4, exp 6, arm 1, wep 1
+				create_unit Apache, Onde's Men, num 4, exp 6, arm 1, wep 1
+				create_unit Apache, Medicine Men, num 2, exp 6, arm 1, wep 1
+				create_unit Apache, Apachean Brave, num 4, exp 6, arm 1, wep 1
+				create_unit Apache, Dog Soldiers, num 4, exp 6, arm 1, wep 1
+				create_unit Apache, Mounted Apache, num 2, exp 6, arm 1, wep 1
+				
+			end_if
+	
+	set_counter apache_siege 1
+	end_monitor
+	
+; ---------------------
+; 15. Hanseatic League
+; ---------------------
+	
+	monitor_event SettlementTurnStart SettlementName Visby
+	
+		inc_event_counter hanseatic_formation_timer 1
+		
+		if I_EventCounter hanseatic_formation_timer >= 25
+			historic_event hanseatic_formation factions { england, scotland, hre, france, denmark, norway, ireland, wales, jerusalem, antioch, teutonic_order, edessa, russia, poland, hungary, novgorod, lithuania, } 
+			terminate_monitor
+		end_if
+	
+	end_monitor
+
+	monitor_event GuildUpgraded BuildingName = hanseatic_guild
+		
+			historic_event hanseatic_built_teutonic factions { england, scotland, hre, france, denmark, norway, ireland, wales, jerusalem, antioch, teutonic_order, edessa, russia, poland, hungary, novgorod, lithuania, } 
+
+	end_monitor
+	
+	monitor_event BuildingDestroyed BuildingName = hanseatic_guild
+	
+			historic_event hanseatic_destroyed factions { england, scotland, hre, france, denmark, norway, ireland, wales, jerusalem, antioch, teutonic_order, edessa, russia, poland, hungary, novgorod, lithuania, }
+
+	end_monitor
 	
 end_script

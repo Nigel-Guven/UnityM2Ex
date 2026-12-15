@@ -3,7 +3,7 @@ Cork_Province
 	ireland
 	Irish_Rebels
 	188 23 23
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -12,7 +12,7 @@ Dublin_Province
 	ireland
 	Irish_Rebels
 	10 232 10
-	none
+	atlantic, britannia, dublin
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -21,7 +21,7 @@ Wexford_Province
 	ireland
 	Irish_Rebels
 	5 110 5
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -30,7 +30,7 @@ Donegal_Province
 	ireland
 	Irish_Rebels
 	209 171 39
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -39,7 +39,7 @@ Galway_Province
 	ireland
 	Irish_Rebels
 	161 87 59
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -48,7 +48,7 @@ Carrickfergus_Province
 	ireland
 	Irish_Rebels
 	127 3 110
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -57,7 +57,7 @@ Cardiff_Province
 	wales
 	Welsh_Rebels
 	103 165 87
-	none
+	atlantic, britannia, wales
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -66,7 +66,7 @@ Caernarvon_Province
 	wales
 	Welsh_Rebels
 	41 232 63
-	none
+	atlantic, britannia, wales
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -75,7 +75,7 @@ Manx_Province
 	wales
 	Welsh_Rebels
 	21 77 191
-	none
+	atlantic, britannia, wales
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -84,7 +84,7 @@ Pembroke_Province
 	wales
 	Welsh_Rebels
 	225 129 182
-	none
+	atlantic, britannia, wales
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -93,7 +93,7 @@ London_Province
 	england
 	English_Rebels
 	232 41 46
-	none
+	atlantic, britannia, london
 	5
 	7
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -102,7 +102,7 @@ Lancaster_Province
 	england
 	English_Rebels
 	141 98 66
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -111,7 +111,7 @@ Exeter_Province
 	england
 	English_Rebels
 	40 137 86
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -129,7 +129,7 @@ York_Province
 	england
 	English_Rebels
 	230 30 35
-	none
+	atlantic, britannia, hanse
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -138,7 +138,7 @@ Nottingham_Province
 	england
 	English_Rebels
 	232 41 198
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -147,7 +147,7 @@ Winchester_Province
 	england
 	English_Rebels
 	54 34 85
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -156,7 +156,7 @@ Carlisle_Province
 	england
 	English_Rebels
 	124 0 55
-	none
+	atlantic, britannia
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -165,7 +165,7 @@ Edinburgh_Province
 	scotland
 	Scots_Rebels
 	220 225 255
-	none
+	atlantic, britannia, hanse
 	5
 	6
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -174,7 +174,7 @@ Inverness_Province
 	scotland
 	Scots_Rebels
 	20 25 225
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -183,7 +183,7 @@ Aberdeen_Province
 	scotland
 	Scots_Rebels
 	36 193 24
-	none
+	atlantic, britannia
 	5
 	4
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -192,7 +192,7 @@ Dumfries_Province
 	scotland
 	Scots_Rebels
 	38 163 38
-	none
+	atlantic, britannia
 	5
 	4
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -201,7 +201,7 @@ Inveraray_Province
 	scotland
 	Scots_Rebels
 	127 103 0
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -210,7 +210,7 @@ Wick_Province
 	norway
 	Norse_Rebels
 	184 27 32
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -219,7 +219,7 @@ Kirkwall_Province
 	norway
 	Norse_Rebels
 	105 62 145
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 80 orthodox 1 islam 0 pagan 12 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -228,7 +228,7 @@ Oslo_Province
 	norway
 	Norse_Rebels
 	255 180 190
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -237,7 +237,7 @@ Agder_Province
 	norway
 	Norse_Rebels
 	115 70 166
-	none
+	atlantic, britannia
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -246,7 +246,7 @@ Tingvalla_Province
 	norway
 	Norse_Rebels
 	100 10 30
-	none
+	hanse
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -255,7 +255,7 @@ Stockholm_Province
 	norway
 	Norse_Rebels
 	252 245 42
-	none
+	hanse
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -264,7 +264,7 @@ Orebro_Province
 	norway
 	Norse_Rebels
 	98 30 86
-	none
+	hanse
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -273,7 +273,7 @@ Gothenburg_Province
 	norway
 	Norse_Rebels
 	34 221 141
-	none
+	hanse
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -282,7 +282,7 @@ Skara_Province
 	denmark
 	Norse_Rebels
 	180 249 243
-	none
+	hanse
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -291,7 +291,7 @@ Kalmar_Province
 	denmark
 	Norse_Rebels
 	96 171 90
-	none
+	hanse
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -300,7 +300,7 @@ Visby_Province
 	denmark
 	Norse_Rebels
 	98 151 120
-	none
+	hanse, visby
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -309,7 +309,7 @@ Lund_Province
 	denmark
 	Norse_Rebels
 	101 66 69
-	none
+	hanse
 	5
 	5
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -318,7 +318,7 @@ Roskilde_Province
 	denmark
 	Norse_Rebels
 	10 94 35
-	none
+	hanse
 	5
 	6
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -327,7 +327,7 @@ Arhus_Province
 	denmark
 	Norse_Rebels
 	232 41 55
-	none
+	atlantic, hanse
 	5
 	6
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -336,7 +336,7 @@ Flensburg_Province
 	denmark
 	Norse_Rebels
 	180 83 93
-	none
+	hanse
 	5
 	6
 	religions { catholic 55 orthodox 8 islam 0 pagan 24 heretic 12 sun 0 spirit 0 tengri 0 protestant 0 judaism 1 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -345,7 +345,7 @@ Bruges_Province
 	france
 	Flemish_Rebels
 	232 90 41
-	none
+	atlantic, hanse, bruges
 	5
 	6
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -354,7 +354,7 @@ Antwerp_Province
 	france
 	Flemish_Rebels
 	41 162 232
-	none
+	atlantic, hanse
 	5
 	6
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -363,7 +363,7 @@ Paris_Province
 	france
 	French_Rebels
 	203 202 201
-	none
+	paris
 	5
 	7
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -381,7 +381,7 @@ Caen_Province
 	france
 	French_Rebels
 	170 170 11
-	none
+	atlantic
 	5
 	5
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -399,7 +399,7 @@ Rennes_Province
 	france
 	French_Rebels
 	232 41 135
-	none
+	atlantic
 	5
 	6
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -417,7 +417,7 @@ Poitiers_Province
 	france
 	French_Rebels
 	132 251 192
-	none
+	atlantic
 	5
 	6
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -444,7 +444,7 @@ Bordeaux_Province
 	savoy
 	French_Rebels
 	68 232 41
-	none
+	atlantic
 	5
 	5
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -498,7 +498,7 @@ Lisbon_Province
 	portugal
 	Iberian_Rebels
 	13 198 30
-	none
+	atlantic, jihad, iberia, lisbon
 	5
 	7
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -507,7 +507,7 @@ Oporto_Province
 	portugal
 	Iberian_Rebels
 	141 18 142
-	none
+	atlantic, iberia
 	5
 	7
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -516,7 +516,7 @@ Coimbra_Province
 	portugal
 	Iberian_Rebels
 	4 24 122
-	none
+	atlantic, iberia
 	5
 	7
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -525,7 +525,7 @@ Barcelona_Province
 	spain
 	French_Rebels
 	39 25 172
-	none
+	iberia
 	5
 	6
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -534,7 +534,7 @@ Toledo_Province
 	spain
 	Spanish_Rebels
 	198 13 35
-	none
+	jihad, toledo, iberia
 	5
 	6
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -543,7 +543,7 @@ Badajoz_Province
 	spain
 	Spanish_Rebels
 	92 138 120
-	none
+	iberia
 	5
 	6
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -552,7 +552,7 @@ Santiago_Province
 	spain
 	Iberian_Rebels
 	205 210 150
-	none
+	atlantic, iberia, santiago
 	5
 	6
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -561,7 +561,7 @@ Valladolid_Province
 	spain
 	Spanish_Rebels
 	92 10 185
-	none
+	atlantic, toledo, iberia
 	5
 	6
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -570,7 +570,7 @@ Leon_Province
 	spain
 	Iberian_Rebels
 	13 157 198
-	none
+	atlantic, iberia, leon
 	5
 	7
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -579,7 +579,7 @@ Pamplona_Province
 	spain
 	Spanish_Rebels
 	31 100 37
-	none
+	atlantic, iberia
 	5
 	5
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -588,7 +588,7 @@ Zaragoza_Province
 	spain
 	Spanish_Rebels
 	13 196 198
-	none
+	iberia
 	5
 	6
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -597,7 +597,7 @@ Valencia_Province
 	spain
 	Spanish_Rebels
 	187 198 13
-	none
+	iberia
 	5
 	5
 	religions { catholic 72 orthodox 4 islam 6 pagan 1 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 10 shia 1 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -606,7 +606,7 @@ Mallorca_Province
 	moors
 	Spanish_Rebels
 	26 155 23
-	none
+	iberia
 	5
 	5
 	religions { catholic 19 orthodox 3 islam 52 pagan 2 heretic 4 sun 0 spirit 0 tengri 0 protestant 0 judaism 15 shia 5 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -615,7 +615,7 @@ Murcia_Province
 	moors
 	Spanish_Rebels
 	235 204 109
-	none
+	iberia
 	5
 	5
 	religions { catholic 19 orthodox 3 islam 52 pagan 2 heretic 4 sun 0 spirit 0 tengri 0 protestant 0 judaism 15 shia 5 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -624,7 +624,7 @@ Granada_Province
 	moors
 	Iberian_Rebels
 	180 198 180
-	none
+	iberia, granada
 	5
 	6
 	religions { catholic 19 orthodox 3 islam 52 pagan 2 heretic 4 sun 0 spirit 0 tengri 0 protestant 0 judaism 15 shia 5 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -633,7 +633,7 @@ Cordoba_Province
 	moors
 	Iberian_Rebels
 	17 13 198
-	none
+	iberia
 	5
 	6
 	religions { catholic 19 orthodox 3 islam 52 pagan 2 heretic 4 sun 0 spirit 0 tengri 0 protestant 0 judaism 15 shia 5 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -642,7 +642,7 @@ Sevilla_Province
 	moors
 	Iberian_Rebels
 	199 17 201
-	none
+	atlantic, iberia
 	5
 	6
 	religions { catholic 19 orthodox 3 islam 52 pagan 2 heretic 4 sun 0 spirit 0 tengri 0 protestant 0 judaism 15 shia 5 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -651,7 +651,7 @@ Silves_Province
 	moors
 	Iberian_Rebels
 	130 128 0
-	none
+	atlantic, iberia
 	5
 	6
 	religions { catholic 19 orthodox 3 islam 52 pagan 2 heretic 4 sun 0 spirit 0 tengri 0 protestant 0 judaism 15 shia 5 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -660,7 +660,7 @@ Milan_Province
 	milan
 	Italian_Rebels
 	221 232 41
-	none
+	missa
 	5
 	7
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -678,7 +678,7 @@ Genoa_Province
 	genoa
 	Italian_Rebels
 	157 13 198
-	none
+	silkroad
 	5
 	6
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -696,7 +696,7 @@ Venice_Province
 	venice
 	Italian_Rebels
 	13 198 117
-	none
+	venice, silkroad
 	5
 	7
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -732,7 +732,7 @@ Zara_Province
 	byzantium
 	Croatian_Rebels
 	63 66 231
-	none
+	crusade, silkroad
 	5
 	5
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -741,7 +741,7 @@ Bologna_Province
 	papal_states
 	Italian_Rebels
 	198 43 13
-	none
+	bologna
 	5
 	6
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -750,7 +750,7 @@ Florence_Province
 	papal_states
 	Italian_Rebels
 	157 198 13
-	none
+	florence
 	5
 	6
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -777,7 +777,7 @@ Roman_Province
 	papal_states
 	Italian_Rebels
 	52 13 198
-	none
+	rome
 	5
 	7
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -786,7 +786,7 @@ Trieste_Province
 	venice
 	Italian_Rebels
 	103 194 201
-	none
+	silkroad
 	5
 	6
 	religions { catholic 90 orthodox 2 islam 0 pagan 0 heretic 1 sun 0 spirit 0 tengri 0 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -876,7 +876,7 @@ Fez_Province
 	moors
 	Saharan_Rebels
 	94 194 124
-	none
+	atlantic
 	5
 	6
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -885,7 +885,7 @@ Marrakesh_Province
 	moors
 	Saharan_Rebels
 	202 126 17
-	none
+	atlantic
 	5
 	6
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -894,7 +894,7 @@ Agadir_Province
 	moors
 	Saharan_Rebels
 	251 125 34
-	none
+	atlantic
 	5
 	6
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -930,7 +930,7 @@ Tunis_Province
 	moors
 	Fatimid_Rebels
 	202 191 17
-	none
+	crusade, tunis
 	5
 	6
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -939,7 +939,7 @@ Kasserine_Province
 	moors
 	Fatimid_Rebels
 	20 65 193
-	none
+	tunis
 	5
 	5
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -984,7 +984,7 @@ Timbuktu_Province
 	mali
 	Saharan_Rebels
 	244 13 138
-	none
+	jihad, timbuktu
 	5
 	3
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1002,7 +1002,7 @@ Jolof_Province
 	mali
 	Saharan_Rebels
 	175 4 251
-	none
+	atlantic
 	5
 	4
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1038,7 +1038,7 @@ Arguin_Province
 	mali
 	Saharan_Rebels
 	244 171 13
-	none
+	atlantic
 	5
 	4
 	religions { catholic 1 orthodox 6 islam 64 pagan 15 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 5 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1110,7 +1110,7 @@ Cairo_Province
 	egypt
 	Fatimid_Rebels
 	122 13 244
-	none
+	crusade, silkroad, cairo
 	5
 	7
 	religions { catholic 2 orthodox 6 islam 78 pagan 2 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1128,7 +1128,7 @@ Alexandria_Province
 	egypt
 	Fatimid_Rebels
 	244 13 214
-	none
+	crusade, jihad, silkroad
 	5
 	6
 	religions { catholic 2 orthodox 6 islam 78 pagan 2 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1137,7 +1137,7 @@ Dumyat_Province
 	egypt
 	Fatimid_Rebels
 	80 122 8
-	none
+	silkroad
 	5
 	6
 	religions { catholic 2 orthodox 6 islam 78 pagan 2 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1155,7 +1155,7 @@ Ayla_Province
 	egypt
 	Arab_Rebels
 	197 38 199
-	none
+	south_levant, outremer
 	5
 	3
 	religions { catholic 2 orthodox 6 islam 78 pagan 2 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1164,7 +1164,7 @@ Al_Suways_Province
 	egypt
 	Arab_Rebels
 	241 19 92
-	none
+	silkroad, south_levant, outremer
 	5
 	3
 	religions { catholic 2 orthodox 6 islam 78 pagan 2 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 6 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1173,7 +1173,7 @@ Ascalon_Province
 	egypt
 	Arab_Rebels
 	35 244 13
-	none
+	silkroad, south_levant, outremer
 	5
 	4
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1182,7 +1182,7 @@ Jerusalem_Province
 	damascus
 	Arab_Rebels
 	244 13 29
-	none
+	crusade, jihad, jerusalem, silkroad, south_levant, outremer
 	5
 	7
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1191,7 +1191,7 @@ Kerak_Province
 	damascus
 	Arab_Rebels
 	125 174 105
-	none
+	jerusalem, south_levant, outremer
 	5
 	5
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1200,7 +1200,7 @@ Acre_Province
 	jerusalem
 	Arab_Rebels
 	33 131 128
-	none
+	jerusalem, tripoli, silkroad, acre, south_levant, outremer
 	5
 	4
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1209,7 +1209,7 @@ Tyre_Province
 	byzantium
 	Arab_Rebels
 	41 91 191
-	none
+	tripoli, silkroad, north_levant, outremer
 	5
 	6
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1218,7 +1218,7 @@ Krak_de_Chevaliers_Province
 	antioch
 	Arab_Rebels
 	130 184 114
-	none
+	antioch, north_levant, outremer
 	5
 	6
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1227,7 +1227,7 @@ Antioch_Province
 	byzantium
 	Seljuk_Rebels
 	13 244 165
-	none
+	crusade, jihad, antioch, silkroad, north_levant, outremer
 	5
 	7
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1236,7 +1236,7 @@ Aleppo_Province
 	damascus
 	Seljuk_Rebels
 	175 171 244
-	none
+	silkroad, hashashim, north_levant, outremer
 	5
 	6
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1245,7 +1245,7 @@ Damascus_Province
 	damascus
 	Arab_Rebels
 	244 203 14
-	none
+	crusade, jihad, damascus, silkroad, hashashim, north_levant, outremer
 	5
 	6
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1254,7 +1254,7 @@ Harran_Province
 	turks
 	Seljuk_Rebels
 	77 66 128
-	none
+	edessa, silkroad, hashashim, north_levant, outremer
 	5
 	4
 	religions { catholic 17 orthodox 16 islam 24 pagan 4 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 20 shia 12 manchu_shamanism 0 confucianism 2 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 2 bantu_beliefs 0 }
@@ -1263,7 +1263,7 @@ Mekka_Province
 	uyunids
 	Arab_Rebels
 	209 22 207
-	none
+	mekka
 	5
 	3
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1272,7 +1272,7 @@ Medina_Province
 	uyunids
 	Arab_Rebels
 	24 106 13
-	none
+	medina
 	5
 	3
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1290,7 +1290,7 @@ Sharjah_Province
 	uyunids
 	Arab_Rebels
 	16 96 31
-	none
+	silkroad
 	5
 	3
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1299,7 +1299,7 @@ Muscat_Province
 	uyunids
 	Arab_Rebels
 	123 253 200
-	none
+	silkroad, muscat
 	5
 	3
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1308,7 +1308,7 @@ Bahrain_Province
 	uyunids
 	Arab_Rebels
 	175 5 255
-	none
+	silkroad
 	5
 	3
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1317,7 +1317,7 @@ Hasa_Province
 	uyunids
 	Arab_Rebels
 	43 86 40
-	none
+	silkroad
 	5
 	3
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1344,7 +1344,7 @@ Mangaf_Province
 	uyunids
 	Arab_Rebels
 	2 125 74
-	none
+	silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1353,7 +1353,7 @@ Beni_Sulaym_Province
 	tuareg
 	Arab_Rebels
 	251 252 248
-	none
+	silkroad, hashashim
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1362,7 +1362,7 @@ Baghdad_Province
 	tuareg
 	Arab_Rebels
 	177 58 167
-	none
+	crusade, jihad, silkroad, hashashim, bagdad
 	5
 	7
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1371,7 +1371,7 @@ Kazma_Province
 	tuareg
 	Arab_Rebels
 	250 122 185
-	none
+	silkroad
 	5
 	7
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1380,7 +1380,7 @@ Kufa_Province
 	tuareg
 	Arab_Rebels
 	212 198 206
-	none
+	silkroad
 	5
 	6
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1389,7 +1389,7 @@ Qarisiya_Province
 	tuareg
 	Arab_Rebels
 	180 251 4
-	none
+	silkroad
 	5
 	6
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1398,7 +1398,7 @@ Mosul_Province
 	tuareg
 	Seljuk_Rebels
 	41 232 225
-	none
+	silkroad
 	5
 	6
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1407,7 +1407,7 @@ Edessa_Province
 	turks
 	Seljuk_Rebels
 	244 122 13
-	none
+	crusade, jihad, edessa, silkroad
 	5
 	6
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1416,7 +1416,7 @@ Raqqah_Province
 	tuareg
 	Arab_Rebels
 	62 98 157
-	none
+	silkroad
 	5
 	6
 	religions { catholic 0 orthodox 3 islam 36 pagan 6 heretic 3 sun 0 spirit 0 tengri 0 protestant 0 judaism 2 shia 49 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -1434,7 +1434,7 @@ Ardabil_Province
 	turks
 	Steppe_Rebels
 	1 73 128
-	none
+	silkroad
 	5
 	4
 	religions { catholic 6 orthodox 25 islam 43 pagan 3 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 5 shia 8 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 4 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1470,7 +1470,7 @@ Mytilene_Province
 	byzantium
 	Greek_Rebels
 	252 3 114
-	none
+	silkroad
 	5
 	6
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -1515,7 +1515,7 @@ Nicaea_Province
 	byzantium
 	Greek_Rebels
 	33 59 131
-	none
+	constantinople, silkroad
 	5
 	6
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -1524,7 +1524,7 @@ Dorylaeum_Province
 	byzantium
 	Anatolian_Rebels
 	121 4 112
-	none
+	silkroad
 	5
 	6
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -1533,7 +1533,7 @@ Iconium_Province
 	turks
 	Anatolian_Rebels
 	17 165 202
-	none
+	crusade, horde_target, silkroad, iconium
 	5
 	6
 	religions { catholic 6 orthodox 25 islam 43 pagan 3 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 5 shia 8 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 4 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1551,7 +1551,7 @@ Ankara_Province
 	turks
 	Anatolian_Rebels
 	171 160 36
-	none
+	horde_target
 	5
 	6
 	religions { catholic 6 orthodox 25 islam 43 pagan 3 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 5 shia 8 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 4 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1614,7 +1614,7 @@ Frankfurt_Province
 	hre
 	German_Rebels
 	63 232 41
-	none
+	hanse, frankfurt
 	5
 	5
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1623,7 +1623,7 @@ Utrecht_Province
 	hre
 	German_Rebels
 	255 100 50
-	none
+	atlantic
 	5
 	6
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1632,7 +1632,7 @@ Hamburg_Province
 	hre
 	German_Rebels
 	232 198 41
-	none
+	atlantic, hanse
 	5
 	6
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1659,7 +1659,7 @@ Prague_Province
 	hre
 	Bohemian_Rebels
 	58 150 177
-	none
+	hanse, prague
 	5
 	5
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1668,7 +1668,7 @@ Nuremburg_Province
 	hre
 	German_Rebels
 	230 41 232
-	none
+	ulf
 	5
 	4
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1686,7 +1686,7 @@ Bremen_Province
 	hre
 	German_Rebels
 	65 155 206
-	none
+	atlantic
 	5
 	3
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1695,7 +1695,7 @@ Vienna_Province
 	hre
 	Swiss_Rebels
 	131 61 33
-	none
+	vienna
 	5
 	6
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1704,7 +1704,7 @@ Bern_Province
 	hre
 	Swiss_Rebels
 	175 175 175
-	none
+	ulf
 	5
 	7
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1713,7 +1713,7 @@ Innsbruck_Province
 	hre
 	Swiss_Rebels
 	150 150 150
-	none
+	ulf
 	5
 	5
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1740,7 +1740,7 @@ Augsburg_Province
 	hre
 	German_Rebels
 	251 125 184
-	none
+	ulf
 	5
 	5
 	religions { catholic 80 orthodox 2 islam 1 pagan 3 heretic 6 sun 0 spirit 0 tengri 0 protestant 0 judaism 8 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1749,7 +1749,7 @@ Budapest_Province
 	hungary
 	Magyar_Rebels
 	33 100 131
-	none
+	jihad, hanse, budapest
 	5
 	7
 	religions { catholic 50 orthodox 7 islam 1 pagan 11 heretic 14 sun 0 spirit 0 tengri 12 protestant 0 judaism 3 shia 0 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1785,7 +1785,7 @@ Belgrade_Province
 	hungary
 	Croatian_Rebels
 	196 255 255
-	none
+	belgrade
 	5
 	3
 	religions { catholic 50 orthodox 7 islam 1 pagan 11 heretic 14 sun 0 spirit 0 tengri 12 protestant 0 judaism 3 shia 0 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1821,7 +1821,7 @@ Bucharest_Province
 	hungary
 	Wallachian_Rebels
 	218 246 61
-	none
+	jihad
 	5
 	6
 	religions { catholic 50 orthodox 7 islam 1 pagan 11 heretic 14 sun 0 spirit 0 tengri 12 protestant 0 judaism 3 shia 0 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1884,7 +1884,7 @@ Krakow_Province
 	poland
 	Polish_Rebels
 	177 78 58
-	none
+	hanse, krakow
 	5
 	4
 	religions { catholic 73 orthodox 13 islam 0 pagan 8 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1893,7 +1893,7 @@ Marienburg_Province
 	poland
 	Polish_Rebels
 	41 41 203
-	none
+	marienburg
 	5
 	6
 	religions { catholic 73 orthodox 13 islam 0 pagan 8 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1902,7 +1902,7 @@ Poznan_Province
 	poland
 	Polish_Rebels
 	247 92 54
-	none
+	hanse
 	5
 	7
 	religions { catholic 73 orthodox 13 islam 0 pagan 8 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1929,7 +1929,7 @@ Stettin_Province
 	hre
 	German_Rebels
 	203 41 232
-	none
+	hanse, stettin
 	5
 	6
 	religions { catholic 73 orthodox 13 islam 0 pagan 8 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1938,7 +1938,7 @@ Konigsberg_Province
 	hre
 	German_Rebels
 	137 109 230
-	none
+	crusade, jihad, hanse
 	5
 	6
 	religions { catholic 73 orthodox 13 islam 0 pagan 8 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1947,7 +1947,7 @@ Danzig_Province
 	hre
 	German_Rebels
 	175 173 52
-	none
+	hanse
 	5
 	6
 	religions { catholic 73 orthodox 13 islam 0 pagan 8 heretic 2 sun 0 spirit 0 tengri 0 protestant 0 judaism 4 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -1965,7 +1965,7 @@ Constantinople_Province
 	byzantium
 	Greek_Rebels
 	118 131 33
-	none
+	crusade, jihad, horde_target, constantinople, silkroad
 	5
 	7
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -1974,7 +1974,7 @@ Thessalonica_Province
 	byzantium
 	Greek_Rebels
 	177 58 145
-	none
+	constantinople, silkroad
 	5
 	6
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -1992,7 +1992,7 @@ Adrianople_Province
 	byzantium
 	Greek_Rebels
 	92 110 216
-	none
+	silkroad
 	5
 	6
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -2010,7 +2010,7 @@ Crete_Province
 	byzantium
 	Greek_Rebels
 	193 162 206
-	none
+	silkroad
 	5
 	6
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -2028,7 +2028,7 @@ Larissa_Province
 	byzantium
 	Greek_Rebels
 	249 230 130
-	none
+	arta
 	5
 	6
 	religions { catholic 11 orthodox 68 islam 1 pagan 2 heretic 4 sun 0 spirit 0 tengri 2 protestant 0 judaism 7 shia 1 manchu_shamanism 1 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 1 hinduism 1 bantu_beliefs 0 }
@@ -2037,7 +2037,7 @@ Kiev_Province
 	russia
 	Rus_Rebels
 	33 131 116
-	none
+	horde_target, kiev
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2046,7 +2046,7 @@ Turov_Province
 	russia
 	Rus_Rebels
 	12 19 176
-	none
+	pagan
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2055,7 +2055,7 @@ Murom_Province
 	russia
 	Rus_Rebels
 	200 82 60
-	none
+	horde_target
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2064,7 +2064,7 @@ Tzernigov_Province
 	russia
 	Rus_Rebels
 	164 22 223
-	none
+	horde_target
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2073,7 +2073,7 @@ Kozelsk_Province
 	russia
 	Rus_Rebels
 	223 22 22
-	none
+	pagan
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2082,7 +2082,7 @@ Zhytomyr_Province
 	russia
 	Rus_Rebels
 	0 22 125
-	none
+	pagan
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2091,7 +2091,7 @@ Mykolaiv_Province
 	russia
 	Rus_Rebels
 	0 65 135
-	none
+	horde_target, hanse
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2100,7 +2100,7 @@ Vilnius_Province
 	lithuania
 	Livonian_Rebels
 	131 33 125
-	none
+	crusade, jihad, pagan
 	5
 	4
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2109,7 +2109,7 @@ Minsk_Province
 	lithuania
 	Rus_Rebels
 	39 79 49
-	none
+	hanse, pagan
 	5
 	6
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2118,7 +2118,7 @@ Hrodna_Province
 	lithuania
 	Livonian_Rebels
 	207 30 23
-	none
+	pagan
 	5
 	4
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2127,7 +2127,7 @@ Arensburg_Province
 	lithuania
 	Livonian_Rebels
 	248 175 13
-	none
+	hanse, pagan
 	5
 	5
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2136,7 +2136,7 @@ Palanga_Province
 	lithuania
 	Livonian_Rebels
 	140 161 155
-	none
+	hanse, pagan
 	5
 	4
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2145,7 +2145,7 @@ Riga_Province
 	lithuania
 	Livonian_Rebels
 	58 177 95
-	none
+	horde_target, hanse, pagan
 	5
 	6
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2154,7 +2154,7 @@ Reval_Province
 	lithuania
 	Livonian_Rebels
 	254 34 254
-	none
+	hanse, pagan
 	5
 	5
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2163,7 +2163,7 @@ Helsinki_Province
 	lithuania
 	Norse_Rebels
 	66 47 85
-	none
+	hanse, pagan
 	5
 	3
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2172,7 +2172,7 @@ Viipuri_Province
 	lithuania
 	Norse_Rebels
 	176 0 252
-	none
+	pagan
 	5
 	6
 	religions { catholic 7 orthodox 12 islam 0 pagan 68 heretic 4 sun 0 spirit 0 tengri 1 protestant 0 judaism 7 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 1 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2181,7 +2181,7 @@ Novgorod_Province
 	novgorod
 	Rus_Rebels
 	241 211 25
-	none
+	jihad, horde_target, hanse, novgorod
 	5
 	5
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2199,7 +2199,7 @@ Pskov_Province
 	novgorod
 	Rus_Rebels
 	107 100 126
-	none
+	hanse
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2208,7 +2208,7 @@ Moscow_Province
 	novgorod
 	Rus_Rebels
 	58 89 177
-	none
+	jihad, horde_target
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2235,7 +2235,7 @@ Smolensk_Province
 	novgorod
 	Rus_Rebels
 	177 110 83
-	none
+	horde_target, hanse
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2262,7 +2262,7 @@ Yerevan_Province
 	cilicia
 	Armenian_Rebels
 	202 61 17
-	none
+	horde_target, silkroad, yerevan
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2280,7 +2280,7 @@ Tabriz_Province
 	cilicia
 	Armenian_Rebels
 	47 115 18
-	none
+	silkroad
 	5
 	5
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2289,7 +2289,7 @@ Adana_Province
 	cilicia
 	Armenian_Rebels
 	17 202 52
-	none
+	silkroad
 	5
 	6
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2298,7 +2298,7 @@ Tbilisi_Province
 	georgia
 	Armenian_Rebels
 	199 31 143
-	none
+	horde_target, hanse, silkroad
 	5
 	5
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2307,7 +2307,7 @@ Kutais_Province
 	georgia
 	Armenian_Rebels
 	33 94 196
-	none
+	silkroad
 	5
 	4
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2316,7 +2316,7 @@ Sokhumi_Province
 	georgia
 	Armenian_Rebels
 	217 254 131
-	none
+	silkroad
 	5
 	4
 	religions { catholic 6 orthodox 58 islam 2 pagan 10 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 5 shia 2 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 2 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2334,7 +2334,7 @@ Cherson_Province
 	byzantium
 	Steppe_Rebels
 	101 158 20
-	none
+	silkroad
 	5
 	6
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2352,7 +2352,7 @@ Theodoro_Province
 	genoa
 	Steppe_Rebels
 	251 131 181
-	none
+	silkroad
 	5
 	6
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2361,7 +2361,7 @@ Tana_Province
 	venice
 	Steppe_Rebels
 	123 1 60
-	none
+	silkroad
 	5
 	6
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2379,7 +2379,7 @@ Sarkel_Province
 	timurids
 	Steppe_Rebels
 	177 170 58
-	none
+	samarkand
 	5
 	5
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2478,7 +2478,7 @@ Kazan_Province
 	timurids
 	Steppe_Rebels
 	3 130 73
-	none
+	jihad, karakorum
 	5
 	4
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2505,7 +2505,7 @@ Ufa_Province
 	timurids
 	Steppe_Rebels
 	124 51 3
-	none
+	karakorum
 	5
 	4
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2577,7 +2577,7 @@ Alamut_Province
 	ismailites
 	Steppe_Rebels
 	254 3 223
-	none
+	hashashim
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2586,7 +2586,7 @@ Jandaq_Province
 	azumi
 	Steppe_Rebels
 	1 254 251
-	none
+	horde_target
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2595,7 +2595,7 @@ Dakhly_Province
 	azumi
 	Fatimid_Rebels
 	251 122 185
-	none
+	horde_target
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2604,7 +2604,7 @@ Urgench_Province
 	azumi
 	Fatimid_Rebels
 	2 255 32
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2613,7 +2613,7 @@ Merv_Province
 	azumi
 	Fatimid_Rebels
 	2 129 125
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2622,7 +2622,7 @@ Konjikala_Province
 	azumi
 	Fatimid_Rebels
 	2 17 128
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2631,7 +2631,7 @@ Ashgabat_Province
 	azumi
 	Fatimid_Rebels
 	2 73 119
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2640,7 +2640,7 @@ Gorgan_Province
 	azumi
 	Fatimid_Rebels
 	252 2 2
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2649,7 +2649,7 @@ Mashad_Province
 	azumi
 	Fatimid_Rebels
 	1 76 129
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2658,7 +2658,7 @@ Damghan_Province
 	azumi
 	Fatimid_Rebels
 	253 127 183
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2667,7 +2667,7 @@ Ray_Province
 	azumi
 	Fatimid_Rebels
 	16 166 201
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2676,7 +2676,7 @@ Zahedan_Province
 	azumi
 	Fatimid_Rebels
 	126 4 4
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2685,7 +2685,7 @@ Isfahan_Province
 	azumi
 	Fatimid_Rebels
 	62 131 74
-	none
+	horde_target, silkroad, isfahan
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2694,7 +2694,7 @@ Yazd_Province
 	azumi
 	Fatimid_Rebels
 	126 254 198
-	none
+	horde_target
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2703,7 +2703,7 @@ Shiraz_Province
 	azumi
 	Fatimid_Rebels
 	17 97 30
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2712,7 +2712,7 @@ Kermanshah_Province
 	azumi
 	Fatimid_Rebels
 	35 27 175
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2721,7 +2721,7 @@ Bushehr_Province
 	azumi
 	Fatimid_Rebels
 	159 128 255
-	none
+	horde_target
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2730,7 +2730,7 @@ Hamedan_Province
 	azumi
 	Fatimid_Rebels
 	252 216 1
-	none
+	horde_target
 	5
 	4
 	religions { catholic 0 orthodox 3 islam 27 pagan 5 heretic 5 sun 0 spirit 0 tengri 10 protestant 0 judaism 2 shia 31 manchu_shamanism 2 confucianism 3 mahayana 2 theravada 2 tibetan_buddhism 4 shinto 0 hinduism 4 bantu_beliefs 0 }
@@ -2739,7 +2739,7 @@ Iranshahr_Province
 	india
 	Fatimid_Rebels
 	253 1 1
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 1 islam 25 pagan 1 heretic 1 sun 0 spirit 0 tengri 4 protestant 0 judaism 1 shia 27 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 4 shinto 0 hinduism 36 bantu_beliefs 0 }
@@ -2748,7 +2748,7 @@ Minab_Province
 	india
 	Fatimid_Rebels
 	80 63 127
-	none
+	horde_target, silkroad
 	5
 	4
 	religions { catholic 0 orthodox 1 islam 25 pagan 1 heretic 1 sun 0 spirit 0 tengri 4 protestant 0 judaism 1 shia 27 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 4 shinto 0 hinduism 36 bantu_beliefs 0 }
@@ -2757,7 +2757,7 @@ Derbent_Province
 	timurids
 	Steppe_Rebels
 	253 1 221
-	none
+	horde_target
 	5
 	4
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2766,7 +2766,7 @@ Quba_Province
 	timurids
 	Steppe_Rebels
 	125 65 92
-	none
+	horde_target
 	5
 	4
 	religions { catholic 1 orthodox 9 islam 12 pagan 20 heretic 10 sun 0 spirit 0 tengri 35 protestant 0 judaism 1 shia 6 manchu_shamanism 1 confucianism 1 mahayana 1 theravada 1 tibetan_buddhism 1 shinto 0 hinduism 1 bantu_beliefs 0 }
@@ -2775,7 +2775,7 @@ Tequesta_Province
 	apachean
 	Mexican_Rebels
 	236 204 109
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2784,7 +2784,7 @@ Calusa_Province
 	apachean
 	Mexican_Rebels
 	142 18 142
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2793,7 +2793,7 @@ Yamacraw_Province
 	apachean
 	Mexican_Rebels
 	93 10 185
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2802,7 +2802,7 @@ Miccosukee_Province
 	apachean
 	Mexican_Rebels
 	12 157 198
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2811,7 +2811,7 @@ Alibamu_Province
 	apachean
 	Mexican_Rebels
 	4 25 122
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2820,7 +2820,7 @@ Choctaw_Province
 	apachean
 	Mexican_Rebels
 	131 128 0
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2829,7 +2829,7 @@ Chickasaw_Province
 	apachean
 	Mexican_Rebels
 	13 198 29
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2838,7 +2838,7 @@ Caddo_Province
 	apachean
 	Mexican_Rebels
 	54 13 198
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2847,7 +2847,7 @@ Comanche_Province
 	apachean
 	Mexican_Rebels
 	91 138 120
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2856,7 +2856,7 @@ Pueblo_Province
 	apachean
 	Mexican_Rebels
 	30 100 37
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2865,7 +2865,7 @@ Coahuila_Province
 	apachean
 	Mexican_Rebels
 	198 17 201
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2874,7 +2874,7 @@ Apache_Province
 	apachean
 	Mexican_Rebels
 	199 13 35
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2883,7 +2883,7 @@ Yuma_Province
 	chichimeca
 	Mexican_Rebels
 	40 25 172
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2892,7 +2892,7 @@ Aguapalam_Province
 	chichimeca
 	Mexican_Rebels
 	14 196 198
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2901,7 +2901,7 @@ Cuahtemoc_Province
 	chichimeca
 	Mexican_Rebels
 	18 13 198
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2910,7 +2910,7 @@ Zacatecas_Province
 	chichimeca
 	Mexican_Rebels
 	55 34 85
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2919,7 +2919,7 @@ Colotan_Province
 	chichimeca
 	Mexican_Rebels
 	188 198 13
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 25 spirit 50 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2928,7 +2928,7 @@ Ocotlan_Province
 	tarascans
 	Mexican_Rebels
 	239 204 109
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2937,7 +2937,7 @@ Zacapu_Province
 	tarascans
 	Mexican_Rebels
 	128 103 0
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2946,7 +2946,7 @@ Apatzingan_Province
 	tarascans
 	Mexican_Rebels
 	39 163 35
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2955,7 +2955,7 @@ Fortaleza_Province
 	tarascans
 	Mexican_Rebels
 	125 0 55
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2964,7 +2964,7 @@ Tupinamba_Province
 	tarascans
 	Mexican_Rebels
 	230 41 198
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2973,7 +2973,7 @@ Tecoman_Province
 	tarascans
 	Mexican_Rebels
 	65 42 53
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2982,7 +2982,7 @@ Tolocan_Province
 	tarascans
 	Mexican_Rebels
 	21 25 225
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -2991,7 +2991,7 @@ Tochpan_Province
 	aztecs
 	Mexican_Rebels
 	104 165 87
-	none
+	america, tenoch
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3000,7 +3000,7 @@ Tenochtitlan_Province
 	aztecs
 	Mexican_Rebels
 	80 170 221
-	none
+	america, crusade, tenoch
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3009,7 +3009,7 @@ Tollan_Province
 	aztecs
 	Mexican_Rebels
 	42 232 63
-	none
+	america, tenoch
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3018,7 +3018,7 @@ Huaxtepec_Province
 	aztecs
 	Mexican_Rebels
 	184 26 33
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3027,7 +3027,7 @@ Tixtla_Province
 	aztecs
 	Mexican_Rebels
 	221 225 255
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3036,7 +3036,7 @@ Tototepec_Province
 	aztecs
 	Mexican_Rebels
 	88 86 255
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3045,7 +3045,7 @@ Tlaxcallan_Province
 	tlaxcalans
 	Mexican_Rebels
 	106 61 146
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3054,7 +3054,7 @@ Cholollan_Province
 	tlaxcalans
 	Mexican_Rebels
 	233 41 135
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3063,7 +3063,7 @@ Tehuacan_Province
 	tlaxcalans
 	Mexican_Rebels
 	37 28 174
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3072,7 +3072,7 @@ Taniquiecache_Province
 	tlaxcalans
 	Mexican_Rebels
 	37 193 24
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3081,7 +3081,7 @@ Mictlan_Province
 	tlaxcalans
 	Mexican_Rebels
 	129 85 254
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3090,7 +3090,7 @@ Tecuantepec_Province
 	tlaxcalans
 	Mexican_Rebels
 	233 41 46
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3099,7 +3099,7 @@ Coatzalcoalcos_Province
 	mayans
 	Mexican_Rebels
 	41 137 86
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3108,7 +3108,7 @@ Mixtec_Province
 	mayans
 	Mexican_Rebels
 	224 129 182
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3117,7 +3117,7 @@ Tochtlan_Province
 	mayans
 	Mexican_Rebels
 	20 77 191
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3126,7 +3126,7 @@ Xelaju_Province
 	mayans
 	Mexican_Rebels
 	128 3 110
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3135,7 +3135,7 @@ Potonchan_Province
 	mayans
 	Mexican_Rebels
 	9 232 0
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3144,7 +3144,7 @@ Yaxchilan_Province
 	mayans
 	Mexican_Rebels
 	210 171 39
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3153,7 +3153,7 @@ Xicallanco_Province
 	mayans
 	Mexican_Rebels
 	160 87 59
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3162,7 +3162,7 @@ Tikal_Province
 	mayans
 	Mexican_Rebels
 	4 110 5
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3171,7 +3171,7 @@ Altun_Province
 	mayans
 	Mexican_Rebels
 	187 23 23
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3180,7 +3180,7 @@ Chetumal_Province
 	mayans
 	Mexican_Rebels
 	229 222 160
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3189,7 +3189,7 @@ Canpech_Province
 	mayans
 	Mexican_Rebels
 	18 83 202
-	none
+	america
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3198,7 +3198,7 @@ Uxmal_Province
 	mayans
 	Mexican_Rebels
 	95 194 124
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3207,7 +3207,7 @@ Chichen_Itza_Province
 	mayans
 	Mexican_Rebels
 	161 100 200
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3216,7 +3216,7 @@ Havana_Province
 	mayans
 	Mexican_Rebels
 	181 198 180
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
@@ -3225,7 +3225,412 @@ Guantanamo_Province
 	mayans
 	Mexican_Rebels
 	27 155 23
-	none
+	america, atlantic
 	5
 	3
 	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Tucaia_Province
+	Tucaia
+	tarascans
+	Mexican_Rebels
+	14 85 17
+	america, atlantic
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 10 heretic 15 sun 65 spirit 10 tengri 0 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Toungoo_Province
+	Toungoo
+	burma
+	Steppe_Rebels
+	245 12 214
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 2 pagan 4 heretic 4 sun 8 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 80 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Bassein_Province
+	Bassein
+	burma
+	Steppe_Rebels
+	42 238 237
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 2 pagan 4 heretic 4 sun 8 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 80 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Kyaukse_Province
+	Kyaukse
+	burma
+	Steppe_Rebels
+	122 5 115
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 2 pagan 4 heretic 4 sun 8 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 80 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Tagaung_Province
+	Tagaung
+	burma
+	Steppe_Rebels
+	82 122 7
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 2 pagan 4 heretic 4 sun 8 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 0 confucianism 0 mahayana 0 theravada 80 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Hai_Phong_Province
+	Hai_Phong
+	vietnam
+	Steppe_Rebels
+	130 34 102
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 2 heretic 1 sun 2 spirit 2 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 4 confucianism 6 mahayana 80 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Thai_Binh_Province
+	Thai_Binh
+	vietnam
+	Steppe_Rebels
+	245 121 12
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 2 heretic 1 sun 2 spirit 2 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 4 confucianism 6 mahayana 80 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Lang_Son_Province
+	Lang_Son
+	vietnam
+	Steppe_Rebels
+	203 16 50
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 2 heretic 1 sun 2 spirit 2 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 4 confucianism 6 mahayana 80 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Ha_Tinh_Province
+	Ha_Tinh
+	vietnam
+	Steppe_Rebels
+	203 61 12
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 2 heretic 1 sun 2 spirit 2 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 4 confucianism 6 mahayana 80 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Lam_Son_Province
+	Lam_Son
+	vietnam
+	Steppe_Rebels
+	250 228 128
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 2 heretic 1 sun 2 spirit 2 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 4 confucianism 6 mahayana 80 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Edo_Province
+	Edo
+	japan
+	Steppe_Rebels
+	14 244 165
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Yoshida_Province
+	Yoshida
+	japan
+	Steppe_Rebels
+	62 177 58
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Kyoto_Province
+	Kyoto
+	japan
+	Steppe_Rebels
+	6 18 128
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Osaka_Province
+	Osaka
+	japan
+	Steppe_Rebels
+	123 12 243
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Hiroshima_Province
+	Hiroshima
+	japan
+	Steppe_Rebels
+	176 141 57
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Kochi_Province
+	Kochi
+	japan
+	Steppe_Rebels
+	231 42 233
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Kumamoto_Province
+	Kumamoto
+	japan
+	Steppe_Rebels
+	19 120 15
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Tanegashima_Province
+	Tanegashima
+	japan
+	Steppe_Rebels
+	198 36 198
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 0 heretic 0 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 5 mahayana 1 theravada 1 tibetan_buddhism 2 shinto 85 hinduism 2 bantu_beliefs 0 }
+Gyeongju_Province
+	Gyeongju
+	korea
+	Steppe_Rebels
+	125 2 55
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 1 heretic 1 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 8 mahayana 70 theravada 2 tibetan_buddhism 4 shinto 8 hinduism 2 bantu_beliefs 0 }
+Inchon_Province
+	Inchon
+	korea
+	Steppe_Rebels
+	13 19 176
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 1 heretic 1 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 8 mahayana 70 theravada 2 tibetan_buddhism 4 shinto 8 hinduism 2 bantu_beliefs 0 }
+Pyongyang_Province
+	Pyongyang
+	korea
+	Steppe_Rebels
+	63 155 207
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 1 heretic 1 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 8 mahayana 70 theravada 2 tibetan_buddhism 4 shinto 8 hinduism 2 bantu_beliefs 0 }
+Hungnam_Province
+	Hungnam
+	korea
+	Steppe_Rebels
+	245 92 54
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 1 heretic 1 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 8 mahayana 70 theravada 2 tibetan_buddhism 4 shinto 8 hinduism 2 bantu_beliefs 0 }
+Daegu_Province
+	Daegu
+	korea
+	Steppe_Rebels
+	254 180 10
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 1 heretic 1 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 8 mahayana 70 theravada 2 tibetan_buddhism 4 shinto 8 hinduism 2 bantu_beliefs 0 }
+Tsushima_Province
+	Tsushima
+	korea
+	Steppe_Rebels
+	144 37 36
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 1 heretic 1 sun 0 spirit 0 tengri 2 protestant 0 judaism 0 shia 0 manchu_shamanism 2 confucianism 8 mahayana 70 theravada 2 tibetan_buddhism 4 shinto 8 hinduism 2 bantu_beliefs 0 }
+Suzhou_Province
+	Suzhou
+	ming
+	Steppe_Rebels
+	133 61 33
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Nanchan_Province
+	Nanchan
+	ming
+	Steppe_Rebels
+	131 32 100
+	silkroad
+	5
+	7
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Changsha_Province
+	Changsha
+	ming
+	Steppe_Rebels
+	224 147 38
+	silkroad
+	5
+	7
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Wuhan_Province
+	Wuhan
+	ming
+	Steppe_Rebels
+	129 87 192
+	silkroad
+	5
+	7
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Kaifeng_Province
+	Kaifeng
+	ming
+	Steppe_Rebels
+	1 65 135
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Guangzhou_Province
+	Guangzhou
+	ming
+	Steppe_Rebels
+	93 110 216
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Beijing_Province
+	Beijing
+	ming
+	Steppe_Rebels
+	117 130 33
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Hong_Kong_Province
+	Hong_Kong
+	ming
+	Steppe_Rebels
+	178 58 146
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Tianjin_Province
+	Tianjin
+	ming
+	Steppe_Rebels
+	183 248 3
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Qingdao_Province
+	Qingdao
+	ming
+	Steppe_Rebels
+	126 86 252
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Hohhot_Province
+	Hohhot
+	ming
+	Steppe_Rebels
+	57 78 131
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Jinan_Province
+	Jinan
+	ming
+	Steppe_Rebels
+	59 172 178
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 1 pagan 2 heretic 3 sun 0 spirit 0 tengri 2 protestant 0 judaism 1 shia 0 manchu_shamanism 2 confucianism 75 mahayana 5 theravada 5 tibetan_buddhism 3 shinto 1 hinduism 0 bantu_beliefs 0 }
+Taiyuan_Province
+	Taiyuan
+	manchuria
+	Steppe_Rebels
+	138 108 230
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Dalian_Province
+	Dalian
+	manchuria
+	Steppe_Rebels
+	129 32 101
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Chengde_Province
+	Chengde
+	manchuria
+	Steppe_Rebels
+	82 9 121
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Fengtian_Province
+	Fengtian
+	manchuria
+	Steppe_Rebels
+	2 67 136
+	silkroad
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Sipingje_Province
+	Sinpingje
+	manchuria
+	Steppe_Rebels
+	192 164 205
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Changchun_Province
+	Changchun
+	manchuria
+	Steppe_Rebels
+	249 91 55
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Harbin_Province
+	Harbin
+	manchuria
+	Steppe_Rebels
+	249 134 182
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Hulunbuir_Province
+	Hulunbuir
+	manchuria
+	Steppe_Rebels
+	201 192 16
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }
+Sakhalin_Province
+	Sakhalin
+	manchuria
+	Steppe_Rebels
+	197 254 253
+	none
+	5
+	4
+	religions { catholic 0 orthodox 0 islam 0 pagan 3 heretic 0 sun 0 spirit 0 tengri 10 protestant 0 judaism 0 shia 0 manchu_shamanism 82 confucianism 5 mahayana 0 theravada 0 tibetan_buddhism 0 shinto 0 hinduism 0 bantu_beliefs 0 }

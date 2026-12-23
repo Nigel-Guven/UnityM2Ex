@@ -31,6 +31,8 @@ regions Dumfries_Province
 regions Inveraray_Province
 regions Wick_Province
 regions Kirkwall_Province
+regions Montgomery_Province
+regions Shrewsbury_Province
  
 factions wales ireland scotland england
 
@@ -79,6 +81,12 @@ regions Angers_Province
 regions Poitiers_Province
 regions Orleans_Province
 regions Dijon_Province
+regions Lourdes_Province
+regions Hassleholm_Province
+regions Aalborg_Province
+regions Narva_Province
+regions Dresden_Province
+
 
 factions france hre denmark norway
 
@@ -129,6 +137,15 @@ regions Viatka_Province
 regions Smolensk_Province
 regions Ryazan_Province
 regions Toropets_Province
+regions Windau_Province
+regions Bialystok_Province
+regions Lida_Province
+regions Baranavichy_Province
+regions Chornobyl_Province
+regions Wroclaw_Province
+regions Craiova_Province
+regions Suceava_Province
+regions Zenica_Province
 
 factions russia poland hungary lithuania novgorod teutonic_order
 
@@ -248,7 +265,6 @@ regions Lang_Son_Province
 regions Ha_Tinh_Province
 regions Lam_Son_Province
 
-
 factions byzantium trebizond manchuria ming korea vietnam burma dzungaria
 
 music_type middle_eastern
@@ -346,6 +362,19 @@ regions Bushehr_Province
 regions Hamedan_Province
 regions Derbent_Province
 regions Quba_Province
+regions Amorium_Province
+regions Palaeokastron_Province
+regions Kirsehir_Province
+regions Heraclea_Province
+regions Sebastea_Province
+regions Diyabakir_Province
+regions Aguelhok_Province
+regions Taoudenni_Province
+regions Tambacounda_Province
+regions Niamey_Province
+regions Tarfaya_Province
+regions Rasht_Province
+
 
 factions moors turks egypt tuareg damascus azumi cilicia georgia uyunids jerusalem antioch edessa ismailites
 

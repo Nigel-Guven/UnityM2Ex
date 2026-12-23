@@ -5,84 +5,84 @@
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 event	historic	first_windmill
-date	50
+date	4
 
 event	historic	earthquake_in_aleppo
-date	58
+date	8
 position	257, 73
 
 event	historic	science_alchemy_book
-date	64
+date	10
 
 event	historic	first_european_paper
-date	72
+date	18
 
 event	historic	prester_john
-date	86
+date	22
 
 event	historic	first_magnetic_compass
-date	102
+date	26
 
 event	historic	first_wheelbarrow
-date	120
+date	28
 
 event	historic	science_maths_zero_europe
-date	122
+date	32
 
 event	historic	cathar_massacre
-date	130
+date	44
 
 event	historic	nibelungenlied
-date	144
+date	50
 
 event	historic	cathar_burn
-date	164
+date	58
 
 event	historic	music_note
-date	180
+date	62
 
 event	historic	science_bacon
-date	188
+date	66
 
 event	earthquake	earthquake_in_silicia
-date	188
+date	70
 position	232, 76
 
 event	historic	first_mechanical_clock
-date	200
+date	72
 
 event	historic	first_eyeglasses
-date	206
+date	78
 
 event	historic	gunpowder_discovered
-date	210 220
+date	84 88
 movie	event/gunpowder_invented.bik
 
 event	historic	marco_polo
-date	216
+date	90
 
 event	earthquake	earthquake_in_alexandria
-date	222
+date	92
 position	230, 38
 
 event	earthquake	earthquake_in_alexandria_2
-date	232
+date	94
 position	230, 38
 
 event	historic	football_banned
-date	234
+date	98
 
 event	historic	first_sawmill
-date	248
+date	100
 
 event	historic	first_public_clock
-date	254
+date	104
 
 event	historic	science_weather_forecast
-date	256
+date	114
 
 event	plague	black_death_hits
-date	266
+date	122
 position	281, 163
 position	258, 134
 position	233, 117
@@ -111,7 +111,7 @@ position	369, 132
 movie	event/black_death.bik
 
 event	plague	black_death_1
-date	268
+date	126
 position	278, 101
 position	258, 104
 position	213, 92
@@ -166,7 +166,7 @@ position	250, 63
 position	205, 39
 
 event	plague	black_death_2
-date	270
+date	130
 position	281, 79
 position	259, 64
 position	257, 73
@@ -211,10 +211,10 @@ position	244, 140
 position	133, 132
 
 event	historic	first_blast_furnace
-date	270
+date	136
 
 event	plague	black_death_3
-date	272
+date	138
 position	205, 125
 position	196, 114
 position	99, 181
@@ -243,7 +243,6 @@ position	184, 131
 position	181, 114
 position	165, 130
 position	105, 81
-
 position	73, 187
 position	57, 182
 position	34, 156
@@ -253,7 +252,7 @@ position	29, 106
 position	22, 98
 
 event	plague	black_death_4
-date	274
+date	144
 position	235, 169
 position	202, 179
 position	181, 174
@@ -285,42 +284,42 @@ position	5, 55
 position	11, 6
 
 event	historic	grote_mandenke
-date	282
+date	150
 
 event	historic	footloose
-date	294
+date	156
 
 event	historic	canterbury_tales
-date	312
+date	162
 
 event	historic	first_piano
-date	320
+date	166
 
 event	historic	hussites_uprising
-date	335
+date	168
 
 event	historic	first_oil_painting
-date	340
+date	170
 
 event	historic	science_de_docta_ignorantia
-date	364
+date	176
 
 event	historic	first_printing_press
-date	374
+date	180
 
 event	earthquake	earthquake_in_naples
-date	376
+date	188
 position	157, 82
 
 event	historic	spanish_inquisition
-date	398
+date	196
 
 event	historic	malleus_maleficarum
-date	406
+date	204
 
 event	historic	science_da_vinci_ornithopter
-date	412
+date	216
 
 event	historic	first_watch
-date	430
+date	228
 

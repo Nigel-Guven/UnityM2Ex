@@ -1100,7 +1100,7 @@ resource	camels,	385,	7
 
 ; ## Faction Provinces
 
-faction ireland, balanced smith
+faction ireland, comfortable mao
 ai_label        catholic
 denari          15000
 denari_kings_purse 3500
@@ -1239,7 +1239,7 @@ character_record		Aisling, 	female, age 32, alive, never_a_leader
 
 relative 	Connor MacCarthy,	Aisling,	Dermot MacCarthy,	end
 
-faction england, balanced smith
+faction england, trader henry
 ai_label        catholic
 denari          15000
 denari_kings_purse 5000
@@ -1412,6 +1412,54 @@ settlement castle
 	}
 }
 
+settlement castle
+{
+	level town
+	region Gloucester_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator england
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
+settlement
+{
+	level town
+	region Shrewsbury_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator england
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
 character	Harold Godwinson, named character, male, leader, age 35, x 189, y 262 
 traits Factionleader 1, Hatesegypt 3, AssassinMaster 1
 ancillaries crown_england, title_london, ibn_battuta
@@ -1472,6 +1520,23 @@ unit		Levy Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		Levy Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
 
+character	Edmund, named character, male, age 16, x 176, y 278 
+ancillaries irish_luck
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
+
+character	Geoffrey, named character, male, age 16, x 175, y 266 
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
+
 character	Stephen, admiral, male, age 32, x 168, y 252 
 traits Nomad 1, LaxPersonalSecurity 1, Sailor 3
 army
@@ -1500,7 +1565,7 @@ character_record		Ysabelle, 	female, age 32, alive, never_a_leader
 relative 	Harold Godwinson,	Ysabelle,	Nigel Godwinson,	Arthur Godwinson,	end
 
 
-faction wales, balanced smith
+faction wales, fortified mao
 ai_label        catholic
 denari          15000
 denari_kings_purse 3500
@@ -1627,7 +1692,7 @@ character_record		Gwenllian, 	female, age 32, alive, never_a_leader
 relative 	Llywelyn of Gwynedd,	Gwenllian,	Dafydd,	Rhodri,	end
 
 
-faction norway, balanced smith
+faction norway, sailor mao
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
@@ -1750,6 +1815,54 @@ settlement castle
 	}
 }
 
+settlement castle
+{
+	level town
+	region Tingvalla_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator norway
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
+settlement
+{
+	level large_town
+	region Gothenburg_Province
+	year_founded 0
+	population 9000
+	plan_set default_set
+	faction_creator norway
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
 character	Magnus Thorrodson, named character, male, leader, age 35, x 247, y 334 
 traits Factionleader 1, Liar 1, Unjust 2
 ancillaries crown_norway, title_oslo, beerkeg
@@ -1800,6 +1913,26 @@ unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
 unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
 unit		Viking Raiders			exp 1 armour 0 weapon_lvl 0
 
+character	Birger, named character, male, age 16, x 252, y 323 
+traits BadSiegeAttacker 1, ContentGeneral 3
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Huscarls			exp 1 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Viking Raiders			exp 1 armour 0 weapon_lvl 0
+
+
+character	Snorri, named character, male, age 16, x 257, y 333
+traits Cuckold 3, ContentGeneral 3
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Huscarls			exp 1 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Viking Raiders			exp 1 armour 0 weapon_lvl 0
+
+
 character	Lars, admiral, male, age 32, x 180, y 330 
 traits FamousPirate 1, Sailor 3, Nomad 1
 army
@@ -1837,7 +1970,7 @@ character_record		Freydis, 	female, age 32, alive, never_a_leader
 
 relative 	Magnus Thorrodson,	Freydis,	Olaf Thorrodson,	Valdemar Thorrodson,	Ellisif,	end
 
-faction scotland, balanced smith
+faction scotland, fortified mao
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
@@ -1984,7 +2117,7 @@ character_record		Anabella, 	female, age 32, alive, never_a_leader
 relative 	Robert Bruce,	Anabella,	Edward Bruce,	Muriel,	end
 
 
-faction denmark, balanced smith
+faction denmark, sailor stalin
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
@@ -2109,6 +2242,50 @@ settlement
 	}
 }
 
+settlement castle
+{
+	level town
+	region Narva_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator denmark
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
+settlement castle
+{
+	level town
+	region Aalborg_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator denmark
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 character	Bjorn Forkbeard, named character, male, leader, age 35, x 254, y 291 
 traits Factionleader 1, Fearshre 3, Intelligent 3, take_jerusalem 1
 ancillaries crown_denmark, title_bulgaria
@@ -2149,6 +2326,25 @@ unit		Norse Axemen			exp 1 armour 0 weapon_lvl 0
 unit		Feudal Knights			exp 1 armour 0 weapon_lvl 0
 unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
 
+character	Halstan, named character, male, age 16, x 332, y 321 
+traits ExRebel 2, Hatesmoors 2, Hatessicily 2, LoyaltyStarter 1
+ancillaries on_plague
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Norse Axemen			exp 1 armour 0 weapon_lvl 0
+unit		Norse Axemen			exp 1 armour 0 weapon_lvl 0
+unit		Feudal Knights			exp 1 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+
+character	Anund, named character, male, age 16, x 244, y 311 
+traits ExRebel 2, LoyaltyStarter 1
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Norse Axemen			exp 1 armour 0 weapon_lvl 0
+unit		Norse Axemen			exp 1 armour 0 weapon_lvl 0
+unit		Feudal Knights			exp 1 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+
 character	Haakon, admiral, male, age 32, x 301, y 321 
 traits FamousPirate 1, LaxPersonalSecurity 3, Landlubber 2, Nomad 1
 army
@@ -2177,7 +2373,7 @@ character_record		Ingrid, 	female, age 32, alive, never_a_leader
 relative 	Bjorn Forkbeard,	Ingrid,	Henrik Forkbeard,	Erik Forkbeard,	end
 
 
-faction france, balanced smith
+faction france, fortified napoleon
 ai_label        catholic
 denari          15000
 denari_kings_purse 5000
@@ -2354,6 +2550,40 @@ settlement
 	}
 }
 
+settlement castle
+{
+	level large_town
+	region Toulouse_Province
+	year_founded 0
+	population 2000
+	plan_set default_set
+	faction_creator savoy
+	building
+	{
+		type core_castle_building castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+	building
+	{
+		type equestrian stables
+	}
+	building
+	{
+		type hinterland_castle_roads c_roads
+	}
+	building
+	{
+		type castle_smith c_leather_tanner
+	}
+}
+
 character	Philip Poitevin, named character, male, leader, age 35, x 195, y 243 
 traits Factionleader 1, Divorced 1, Feck 2, BadDefender 3
 ancillaries crown_france, title_paris, title_sardinia
@@ -2414,6 +2644,15 @@ unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
 unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
 unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
 
+character	Anseau, named character, male, age 16, x 183, y 188 
+traits WifeIsFertile 1, Fearsislam 2
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+
 character	Richart, admiral, male, age 32, x 158, y 222 
 traits FamousPirate 1, Nomad 1
 army
@@ -2441,7 +2680,7 @@ character_record		Eustace, 	female, age 32, alive, never_a_leader
 relative 	Philip Poitevin,	Eustace,	Raoulet Poitevin,	Francois Poitevin,	end
 
 
-faction savoy, balanced smith
+faction savoy, fortified napoleon
 ai_label        catholic
 denari          15000
 denari_kings_purse 3500
@@ -2532,7 +2771,7 @@ character_record		Valentina, 	female, age 32, alive, never_a_leader
 relative 	Giacomo Laskaris,	Valentina,	Federico Laskaris,	end
 
 
-faction papal_states, balanced smith
+faction papal_states, religious caesar
 ai_label        papal_faction
 denari          15000
 denari_kings_purse 4000
@@ -2680,7 +2919,7 @@ traits SecretlyFemale 1, Peaceful 2
 character	Vivianus, merchant, male, age 22, x 265, y 155 
 traits WorldlyMerchant 2, GoodMerchant 2, NaturalMerchantSkill 1, MerchantsGuildTrained 1
 
-faction portugal, balanced smith
+faction portugal, sailor caesar
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
@@ -2847,7 +3086,7 @@ character_record		Catalina, 	female, age 32, alive, never_a_leader
 relative 	Manoel Fernandez,	Catalina,	Rodrigo Fernandez,	Johao Fernandez,	end
 
 
-faction spain, balanced smith
+faction spain, trader caesar
 ai_label        catholic
 denari          15000
 denari_kings_purse 5000
@@ -2891,28 +3130,6 @@ settlement
 	building
 	{
 		type hinterland_diaspora diaspora
-	}
-}
-
-settlement castle
-{
-	level town
-	region Badajoz_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator spain
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
 	}
 }
 
@@ -3006,6 +3223,54 @@ settlement
 	}
 }
 
+settlement
+{
+	level large_town
+	region Valencia_Province
+	year_founded 0
+	population 13000
+	plan_set default_set
+	faction_creator spain
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type city_hall town_hall
+	}
+	building
+	{
+		type market market
+	}
+	building
+	{
+		type catholic small_church
+	}
+}
+
+settlement
+{
+	level village
+	region Salamanca_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator spain
+}
+
 character	Vaasco Cortes, named character, male, leader, age 35, x 136, y 162 
 traits Factionleader 1, Fearsheretic 1, HarshRuler 2, Hatesmoors 3
 ancillaries crown_spain, siege_engineer
@@ -3046,7 +3311,7 @@ unit		Crossbow Militia			exp 1 armour 0 weapon_lvl 0
 unit		Jinetes			exp 1 armour 0 weapon_lvl 0
 unit		Spear Militia			exp 1 armour 0 weapon_lvl 0
 
-character	El_Cid, named character, male, age 16, x 114, y 157 
+character	El_Cid, named character, male, age 16, x 160, y 149 
 traits Hatesaztec 1, HasAdultress 1, AssassinCatcher 1
 ancillaries crown_spain
 army
@@ -3055,6 +3320,15 @@ unit		Jinetes			exp 1 armour 0 weapon_lvl 0
 unit		Crossbow Militia			exp 1 armour 0 weapon_lvl 0
 unit		Spear Militia			exp 1 armour 0 weapon_lvl 0
 unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
+
+character	Agosto, named character, male, age 16, x 124, y 174
+traits Corrupt 1, Sacrifice 1, Berserker 2, visitor_edessa 1
+army
+unit		SE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Crossbow Militia			exp 1 armour 0 weapon_lvl 0
+unit		Jinetes			exp 1 armour 0 weapon_lvl 0
+unit		Spear Militia			exp 1 armour 0 weapon_lvl 0
 
 character	Sancho, admiral, male, age 32, x 145, y 196 
 traits FamousPirate 1, Nomad 1
@@ -3093,7 +3367,7 @@ character_record		Manuela, 	female, age 32, alive, never_a_leader
 relative 	Vaasco Cortes,	Manuela,	Francisco Cortes,	Fernando Cortes,	Gracia,	end
 
 
-faction moors, balanced smith
+faction moors, trader genghis
 ai_label        islam
 denari          15000
 denari_kings_purse 5000
@@ -3260,6 +3534,62 @@ settlement castle
 	}
 }
 
+settlement
+{
+	level large_town
+	region Algiers_Province
+	year_founded 0
+	population 9000
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level town
+	region Sevilla_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type hinterland_diaspora diaspora
+	}
+}
+
 character	Mohamed Ouaziz, named character, male, leader, age 35, x 123, y 143 
 traits Factionleader 1, TourneyKnight 5, Fearshre 3, Hatesslave 1, GoodGunpowderCommander 2
 ancillaries crown_moors, master_mason
@@ -3310,6 +3640,24 @@ unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
 unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
 unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
 
+character	Azizudeen, named character, male, age 16, x 113, y 137
+traits Stoic 2, Nomad 1
+army
+unit		ME Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Tuareg Camel Spearmens			exp 1 armour 0 weapon_lvl 0
+unit		Tuareg Camel Spearmens			exp 1 armour 0 weapon_lvl 0
+unit		Tuareg Camel Spearmens			exp 1 armour 0 weapon_lvl 0
+unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
+
+character	Driss, named character, male, age 16, x 188, y 117 
+traits pilgrim_mekka 1, PublicFaith 4
+army
+unit		ME Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
+
 character	Galib, admiral, male, age 32, x 134, y 120 
 traits Sailor 3, FamousPirate 3
 army
@@ -3343,7 +3691,7 @@ character_record		Malika, 	female, age 32, alive, never_a_leader
 
 relative 	Mohamed Ouaziz,	Malika,	Qassim Ouaziz,	Salim Ouaziz,	end
 
-faction milan, balanced smith
+faction milan, trader napoleon
 ai_label        catholic
 denari          15000
 denari_kings_purse 5000
@@ -3416,6 +3764,16 @@ settlement
 	}
 }
 
+settlement
+{
+	level village
+	region Locarno_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator savoy
+}
+
 character	Bernardo Mondello, named character, male, leader, age 35, x 236, y 198 
 traits Factionleader 1, DeceiverVirtue 3, special_university_bologna 1, Stoic 1
 ancillaries crown_milan, title_milan, academic_advisor
@@ -3429,6 +3787,15 @@ unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
 character	Frolio Mondello, named character, male, heir, age 16, x 223, y 194 
 traits Factionheir 1, JihadHistory 1, Trusting 2, Brave 1
 ancillaries paris_scholar
+army
+unit		SE Bodyguard			exp 3 armour 0 weapon_lvl 0
+unit		Genoese Crossbowmen			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
+
+character	Cesare, named character, male, age 16, x 223, y 203 
+traits Trusting 1, Brave 1
 army
 unit		SE Bodyguard			exp 3 armour 0 weapon_lvl 0
 unit		Genoese Crossbowmen			exp 1 armour 0 weapon_lvl 0
@@ -3453,7 +3820,7 @@ character_record		Anastasia, 	female, age 32, alive, never_a_leader
 relative 	Bernardo Mondello,	Anastasia,	Frolio Mondello,	end
 
 
-faction genoa, balanced smith
+faction genoa, sailor napoleon
 ai_label        catholic
 denari          15000
 denari_kings_purse 5000
@@ -3559,6 +3926,44 @@ settlement
 settlement
 {
 	level large_town
+	region Pisa_Province
+	year_founded 0
+	population 13000
+	plan_set default_set
+	faction_creator genoa
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type city_hall town_hall
+	}
+	building
+	{
+		type market market
+	}
+	building
+	{
+		type catholic small_church
+	}
+}
+
+settlement
+{
+	level large_town
 	region Theodoro_Province
 	year_founded 0
 	population 13000
@@ -3638,6 +4043,15 @@ unit		Italian Colonial Crossbowmen			exp 1 armour 0 weapon_lvl 0
 unit		Italian Colonial Halberdiers			exp 1 armour 0 weapon_lvl 0
 unit		Italian Colonial Halberdiers			exp 1 armour 0 weapon_lvl 0
 
+character	Amero, named character, male, age 16, x 241, y 179
+traits MathematicsSkill 2, BadDisciplinarian 3, SpyMaster 3
+army
+unit		Italian Colonial Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Italian Colonial Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		Italian Colonial Crossbowmen			exp 1 armour 0 weapon_lvl 0
+unit		Italian Colonial Halberdiers			exp 1 armour 0 weapon_lvl 0
+unit		Italian Colonial Halberdiers			exp 1 armour 0 weapon_lvl 0
+
 character	Ludovico, admiral, male, age 32, x 408, y 207
 traits Nomad 1, Sailor 2, FamousPirate 3, LaxPersonalSecurity 1
 army
@@ -3674,7 +4088,7 @@ character_record		Jacopa, 	female, age 32, alive, never_a_leader
 
 relative 	Matteo Spinola,	Jacopa,	Massimiliano Spinola,	Francesco Spinola,	end
 
-faction venice, balanced smith
+faction venice, sailor napoleon
 ai_label        catholic
 denari          15000
 denari_kings_purse 5000
@@ -3899,7 +4313,7 @@ character_record		Florentia, 	female, age 32, alive, never_a_leader
 relative 	Leonardo Donatello,	Florentia,	Lorenzo Donatello,	Dragano Donatello,	end
 
 
-faction naples, balanced smith
+faction naples, sailor napoleon
 ai_label        catholic
 denari          15000
 denari_kings_purse 3500
@@ -3976,6 +4390,32 @@ settlement
 	}
 }
 
+settlement
+{
+	level town
+	region Durazzo_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator byzantium
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
 character	Napoleone Copolla, named character, male, leader, age 35, x 271, y 146 
 traits Factionleader 1, Miserly 2, Hatestimurids 1, Fearsengland 3, GoodDiplomacy 2
 ancillaries title_naples, governor_mexico_minor
@@ -3988,6 +4428,16 @@ unit		Italian Colonial Halberdiers			exp 1 armour 0 weapon_lvl 0
 
 character	Raimondo Copolla, named character, male, heir, age 16, x 277, y 157 
 traits Factionheir 1, Sacrifice 2, Fearshre 1, Fearsorthodox 2, Fearssicily 1
+ancillaries crown_aztecs
+army
+unit		Italian Colonial Bodyguard			exp 3 armour 0 weapon_lvl 0
+unit		Italian Colonial Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		Italian Colonial Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		Italian Colonial Halberdiers			exp 1 armour 0 weapon_lvl 0
+unit		Italian Colonial Halberdiers			exp 1 armour 0 weapon_lvl 0
+
+character	Guglielmo, named character, male, age 16, x 303, y 155 
+traits Sacrifice 2, Fearshre 1, Fearsorthodox 2, Fearssicily 1
 ancillaries crown_aztecs
 army
 unit		Italian Colonial Bodyguard			exp 3 armour 0 weapon_lvl 0
@@ -4017,7 +4467,7 @@ character_record		Ippolita, 	female, age 32, alive, never_a_leader
 relative 	Napoleone Copolla,	Ippolita,	Raimondo Copolla,	end
 
 
-faction antioch, balanced smith
+faction antioch, fortified henry
 ai_label        teutonic
 denari          15000
 denari_kings_purse 4500
@@ -4140,6 +4590,44 @@ settlement castle
 	}
 }
 
+settlement
+{
+	level large_town
+	region Aleppo_Province
+	year_founded 0
+	population 13000
+	plan_set default_set
+	faction_creator damascus
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type city_hall town_hall
+	}
+	building
+	{
+		type market market
+	}
+	building
+	{
+		type temple_muslim_shia small_masjid_shia
+	}
+}
+
 settlement castle
 {
 	level large_town
@@ -4219,6 +4707,15 @@ unit		Hospitaller Sergeant			exp 1 armour 0 weapon_lvl 0
 unit		Hospitaller Crossbowmen			exp 1 armour 0 weapon_lvl 0
 unit		Frankish Swordsmen			exp 1 armour 0 weapon_lvl 0
 
+character	William of Sidon, named character, male, age 16, x 444, y 130
+traits CrusaderHistory 1, GoodArtilleryCommander 2, TourneyKnight 5
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Hospitaller Sergeant			exp 1 armour 0 weapon_lvl 0
+unit		Hospitaller Sergeant			exp 1 armour 0 weapon_lvl 0
+unit		Hospitaller Crossbowmen			exp 1 armour 0 weapon_lvl 0
+unit		Frankish Swordsmen			exp 1 armour 0 weapon_lvl 0
+
 character	Guillaume, admiral, male, age 32, x 373, y 109
 traits Nomad 1, FamousPirate 2
 army
@@ -4245,7 +4742,7 @@ character_record		Catherine, 	female, age 32, alive, never_a_leader
 
 relative 	Philip Saisset,	Catherine,	Raymond Saisset,	Simon Saisset,	end
 
-faction sicily, balanced smith
+faction sicily, sailor henry
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
@@ -4296,6 +4793,32 @@ settlement
 	population 1800
 	plan_set default_set
 	faction_creator byzantium
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Cagliari_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator sicily
 	building
 	{
 		type core_building wooden_pallisade
@@ -4386,6 +4909,15 @@ unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		Norman Knights			exp 1 armour 0 weapon_lvl 0
 
+character	Coluccio, named character, male, age 17, x 229, y 135
+traits JaguarWarlord 1, Gregarious 1, BadInfantryGeneral 1
+army
+unit		SE Bodyguard			exp 3 armour 0 weapon_lvl 0
+unit		S Archer Militia			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Norman Knights			exp 1 armour 0 weapon_lvl 0
+
 character	Goffredo, admiral, male, age 32, x 275, y 129 
 traits Nomad 1, Landlubber 3
 army
@@ -4416,7 +4948,7 @@ character_record		Felicia, 	female, age 32, alive, never_a_leader
 
 relative 	Roger Borgia,	Felicia,	Deo Borgia, Teobaldo Borgia, Matilda,	end
 
-faction mali, balanced smith
+faction mali, trader mao
 ai_label        default
 denari          15000
 denari_kings_purse 4000
@@ -4501,6 +5033,64 @@ settlement
 	}
 }
 
+settlement
+{
+	level village
+	region Tamanrasset_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator mali
+}
+
+settlement castle
+{
+	level large_town
+	region Taoudenni_Province
+	year_founded 0
+	population 2000
+	plan_set default_set
+	faction_creator mali
+	building
+	{
+		type core_castle_building castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+	building
+	{
+		type castle_smith c_leather_tanner
+	}
+}
+
+settlement castle
+{
+	level town
+	region Sijilmasa_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 character	Masid Moussa, named character, male, leader, age 35, x 118, y 21 
 traits Factionleader 1, GoodTaxman 2, Superstitious 3
 ancillaries johannes_faustes
@@ -4514,6 +5104,33 @@ unit		Cannibals			exp 1 armour 0 weapon_lvl 0
 character	Aswad Moussa, named character, male, heir, age 16, x 57, y 16 
 traits Factionheir 1, ApacheanWarpath 1, Corrupt 1, Hatesbyzantium 2
 ancillaries codex_borbonicus
+army
+unit		RSTB_ME_Bodyguard			exp 3 armour 0 weapon_lvl 0
+unit		Chevaliers Foulbe Pied			exp 1 armour 0 weapon_lvl 0
+unit		Chevaliers Foulbe Pied			exp 1 armour 0 weapon_lvl 0
+unit		Chevaliers Zarma			exp 1 armour 0 weapon_lvl 0
+unit		Cannibals			exp 1 armour 0 weapon_lvl 0
+
+character	Rizah, named character, male, age 16, x 111, y 53 
+traits Corrupt 1, Hatesbyzantium 2, GoodTaxman 2
+army
+unit		RSTB_ME_Bodyguard			exp 3 armour 0 weapon_lvl 0
+unit		Chevaliers Foulbe Pied			exp 1 armour 0 weapon_lvl 0
+unit		Chevaliers Foulbe Pied			exp 1 armour 0 weapon_lvl 0
+unit		Chevaliers Zarma			exp 1 armour 0 weapon_lvl 0
+unit		Cannibals			exp 1 armour 0 weapon_lvl 0
+
+character	Kukuray, named character, male, age 16, x 191, y 53
+traits Corrupt 1, Hatesbyzantium 2
+army
+unit		RSTB_ME_Bodyguard			exp 3 armour 0 weapon_lvl 0
+unit		Chevaliers Foulbe Pied			exp 1 armour 0 weapon_lvl 0
+unit		Chevaliers Foulbe Pied			exp 1 armour 0 weapon_lvl 0
+unit		Chevaliers Zarma			exp 1 armour 0 weapon_lvl 0
+unit		Cannibals			exp 1 armour 0 weapon_lvl 0
+
+character	Adil, named character, male, age 16, x 134, y 76
+traits Corrupt 1, Hatesbyzantium 1
 army
 unit		RSTB_ME_Bodyguard			exp 3 armour 0 weapon_lvl 0
 unit		Chevaliers Foulbe Pied			exp 1 armour 0 weapon_lvl 0
@@ -4540,7 +5157,7 @@ character_record		Noor, 	female, age 32, alive, never_a_leader
 
 relative 	Masid Moussa,	Noor,	Aswad Moussa,	end
 
-faction zimbabwe, balanced smith
+faction zimbabwe, comfortable mao
 ai_label        mongol
 denari          15000
 denari_kings_purse 4000
@@ -4607,6 +5224,26 @@ settlement
 	faction_creator zimbabwe
 }
 
+settlement
+{
+	level village
+	region Gadira_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator zimbabwe
+}
+
+settlement
+{
+	level village
+	region Tazirbu_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator egypt
+}
+
 character	Matope Mututa, named character, male, leader, age 35, x 239, y 32 
 traits Factionleader 1, Hatesbyzantium 3, HighPersonalSecurity 1
 ancillaries title_szeged
@@ -4647,6 +5284,24 @@ unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		African Crossbowmen			exp 1 armour 0 weapon_lvl 0
 unit		Zimbabwe Nobles			exp 1 armour 0 weapon_lvl 0
 
+character	Nyatsusu, named character, male, age 16, x 303, y 4 
+traits HasAdultress 1, HorseRacer 3, HighPersonalSecurity 1
+army
+unit		Zimbabwe Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+
+character	Chikuyo, named character, male, age 16, x 317, y 4 
+traits HorseRacer 3, HighPersonalSecurity 1
+army
+unit		Zimbabwe Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		African Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+
 character	Kapararidze, diplomat, male, age 24, x 245, y 33 
 traits ExplorersGuildMember 1, ExplorersGuildTrained 1
 
@@ -4661,7 +5316,7 @@ character_record		Mudiwa, 	female, age 32, alive, never_a_leader
 relative 	Matope Mututa,	Mudiwa,	Baroma Mututa,	Mugabe Mututa,	end
 
 
-faction egypt, balanced smith
+faction egypt, trader henry
 ai_label        islam
 denari          15000
 denari_kings_purse 5000
@@ -4810,6 +5465,28 @@ settlement
 	}
 }
 
+settlement castle
+{
+	level town
+	region Al_Suways_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator egypt
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 settlement
 {
 	level village
@@ -4870,6 +5547,15 @@ unit		Bedouin Camel Riders			exp 1 armour 0 weapon_lvl 0
 unit		ME Spear Militia			exp 1 armour 0 weapon_lvl 0
 unit		Desert Cavalry			exp 1 armour 0 weapon_lvl 0
 
+character	al Mustain, named character, male, age 16, x 424, y 61 
+traits WifeIsWise 1, Hatescatholic 2
+army
+unit		ME Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		ME Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		Bedouin Camel Riders			exp 1 armour 0 weapon_lvl 0
+unit		ME Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		Desert Cavalry			exp 1 armour 0 weapon_lvl 0
+
 character	Habachi, admiral, male, age 32, x 389, y 75 
 traits Nomad 1, LaxPersonalSecurity 1, FamousPirate 3, Landlubber 1
 army
@@ -4900,7 +5586,7 @@ character_record		Sumayya, 	female, age 32, alive, never_a_leader
 relative 	Saladin Gaballah,	Sumayya,	Imad ad Din Gaballah,	Mostafa Gaballah,	end
 
 
-faction jerusalem, balanced smith
+faction jerusalem, religious caesar
 ai_label        teutonic
 denari          15000
 denari_kings_purse 4500
@@ -5120,7 +5806,7 @@ character_record		Estrelda, 	female, age 32, alive, never_a_leader
 relative 	Reynald Despenser,	Estrelda,	Raymond Despenser,	Morcar Despenser,	end
 
 
-faction ismailites, balanced smith
+faction ismailites, bureaucrat mao
 ai_label        pagan
 denari          15000
 denari_kings_purse 3500
@@ -5161,76 +5847,70 @@ settlement castle
 
 settlement
 {
-	level large_town
-	region Aleppo_Province
-	year_founded 0
-	population 13000
-	plan_set default_set
-	faction_creator damascus
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type hinterland_roads roads
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type city_hall town_hall
-	}
-	building
-	{
-		type market market
-	}
-	building
-	{
-		type temple_muslim_shia small_masjid_shia
-	}
-}
-
-settlement
-{
-	level large_town
-	region Erbil_Province
-	year_founded 0
-	population 9000
-	plan_set default_set
-	faction_creator turks
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type market corn_exchange
-	}
-}
-
-settlement
-{
 	level village
 	region Malatya_Province
 	year_founded 0
 	population 200
 	plan_set default_set
 	faction_creator turks
+}
+
+settlement castle
+{
+	level town
+	region Masyaf_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator ismailites
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
+settlement
+{
+	level town
+	region Ardabil_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator turks
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level village
+	region Rasht_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator azumi
 }
 
 character	Azedine Abrami, named character, male, leader, age 35, x 514, y 137 
@@ -5243,7 +5923,7 @@ unit		Fidai Swordsmen			exp 1 armour 0 weapon_lvl 0
 unit		Rafiqs			exp 1 armour 0 weapon_lvl 0
 unit		Lasiq Spearmen			exp 1 armour 0 weapon_lvl 0
 
-character	Ibrahim Abrami, named character, male, heir, age 17, x 499, y 143 
+character	Ibrahim Abrami, named character, male, heir, age 17, x 442, y 121 
 traits Factionheir 1, Loyal 1, Pragmatic 2, Hatesslave 3, Just 1
 ancillaries title_bologna
 army
@@ -5253,7 +5933,7 @@ unit		Fidai Swordsmen			exp 1 armour 0 weapon_lvl 0
 unit		Rafiqs			exp 1 armour 0 weapon_lvl 0
 unit		Lasiq Spearmen			exp 1 armour 0 weapon_lvl 0
 
-character	Tahar Abrami, named character, male, age 16, x 444, y 130 
+character	Tahar Abrami, named character, male, age 16, x 452, y 157 
 traits BadRiskyDefender 3, WifeIsBarren 3, Just 1
 ancillaries title_aragon
 army
@@ -5263,9 +5943,18 @@ unit		Tribal Militia			exp 1 armour 0 weapon_lvl 0
 unit		Rafiqs			exp 1 armour 0 weapon_lvl 0
 unit		Lasiq Spearmen			exp 1 armour 0 weapon_lvl 0
 
-character	Tamim Galib, named character, male, age 16, x 452, y 157 
+character	Tamim Galib, named character, male, age 16, x 530, y 150 
 traits Fearsmoors 2, Hatesmilan 3
 ancillaries title_szeged
+army
+unit		RSTB_ME_Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Tribal Militia			exp 1 armour 0 weapon_lvl 0
+unit		Fidai Swordsmen			exp 1 armour 0 weapon_lvl 0
+unit		Fidai Swordsmen			exp 1 armour 0 weapon_lvl 0
+unit		Rafiqs			exp 1 armour 0 weapon_lvl 0
+
+character	Hachim, named character, male, age 16, x 540, y 132 
+traits Fearsmoors 2
 army
 unit		RSTB_ME_Bodyguard			exp 2 armour 0 weapon_lvl 0
 unit		Tribal Militia			exp 1 armour 0 weapon_lvl 0
@@ -5296,7 +5985,7 @@ character_record		Fathima, 	female, age 32, alive, never_a_leader
 relative 	Azedine Abrami,	Fathima,	Ibrahim Abrami,	Tahar Abrami,	end
 
 
-faction damascus, balanced smith
+faction damascus, trader henry
 ai_label        islam
 denari          15000
 denari_kings_purse 4000
@@ -5349,22 +6038,50 @@ settlement
 
 settlement
 {
-	level village
-	region Bostra_Province
+	level large_town
+	region Raqqah_Province
 	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator uyunids
-}
-
-settlement
-{
-	level village
-	region Beni_Sulaym_Province
-	year_founded 0
-	population 200
+	population 9000
 	plan_set default_set
 	faction_creator tuareg
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement castle
+{
+	level town
+	region Banyas_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator damascus
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
 }
 
 character	Amir Yasser, named character, male, leader, age 35, x 448, y 115 
@@ -5377,7 +6094,7 @@ unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
 unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
 unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
 
-character	Saad Yasser, named character, male, heir, age 17, x 466, y 78 
+character	Saad Yasser, named character, male, heir, age 17, x 442, y 105 
 traits Factionheir 1, Fearshungary 2, special_university_wisdomhouse 1
 ancillaries title_lorraine
 army
@@ -5387,7 +6104,7 @@ unit		ME Spear Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Spear Militia			exp 1 armour 0 weapon_lvl 0
 unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
 
-character	Medhat Yasser, named character, male, age 16, x 473, y 103 
+character	Medhat Yasser, named character, male, age 16, x 465, y 128 
 traits Berserker 3, Objective 1
 ancillaries title_samarkand
 army
@@ -5414,7 +6131,7 @@ character_record		Itimad, 	female, age 32, alive, never_a_leader
 relative 	Amir Yasser,	Itimad,	Saad Yasser,	Medhat Yasser,	end
 
 
-faction edessa, balanced smith
+faction edessa, trader henry
 ai_label        catholic
 denari          15000
 denari_kings_purse 3500
@@ -5517,7 +6234,7 @@ character_record		Margot, 	female, age 32, alive, never_a_leader
 relative 	Baldwin Xavier,	Margot,	Hermant Xavier,	end
 
 
-faction uyunids, balanced smith
+faction uyunids, trader genghis
 ai_label        islam
 denari          15000
 denari_kings_purse 3500
@@ -5600,6 +6317,38 @@ settlement
 	}
 }
 
+settlement
+{
+	level village
+	region Al_Hofuf_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator uyunids
+}
+
+settlement castle
+{
+	level town
+	region Sakaka_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator uyunids
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 character	Ahmad Sulayman, named character, male, leader, age 35, x 584, y 26 
 traits Factionleader 1, special_university_bologna 1, Cuckold 2, DiscontentGeneral 1, Hateshre 3
 ancillaries crown_mecca, holy_quran
@@ -5620,9 +6369,26 @@ unit		oman swordsmen			exp 1 armour 0 weapon_lvl 0
 unit		oman medium archers			exp 1 armour 0 weapon_lvl 0
 unit		levy me archers			exp 1 armour 0 weapon_lvl 0
 
-character	Rassul Sulayman, named character, male, age 16, x 527, y 52 
+character	al Amir, named character, male, age 16, x 542, y 28 
+traits Fearsrussia 1
+army
+unit		uyunid bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		oman medium archers			exp 1 armour 0 weapon_lvl 0
+unit		oman medium archers			exp 1 armour 0 weapon_lvl 0
+unit		levy me archers			exp 1 armour 0 weapon_lvl 0
+unit		ayyubid ajnad cavalry			exp 1 armour 0 weapon_lvl 0
+
+character	al Hafiz, named character, male, age 16, x 527, y 52 
+traits Feck 1
+army
+unit		uyunid bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		oman medium archers			exp 1 armour 0 weapon_lvl 0
+unit		oman medium archers			exp 1 armour 0 weapon_lvl 0
+unit		levy me archers			exp 1 armour 0 weapon_lvl 0
+unit		ayyubid ajnad cavalry			exp 1 armour 0 weapon_lvl 0
+
+character	Rassul Sulayman, named character, male, age 16, x 490, y 57 
 traits Feck 2, Fearsrussia 1
-ancillaries crown_moors
 army
 unit		uyunid bodyguard			exp 2 armour 0 weapon_lvl 0
 unit		oman medium archers			exp 1 armour 0 weapon_lvl 0
@@ -5650,7 +6416,7 @@ character_record		Hakeema, 	female, age 32, alive, never_a_leader
 relative 	Ahmad Sulayman,	Hakeema,	Zein Sulayman,	Rassul Sulayman,	end
 
 
-faction tuareg, balanced smith
+faction tuareg, trader genghis
 ai_label        islam
 denari          15000
 denari_kings_purse 4000
@@ -5779,6 +6545,44 @@ settlement
 	}
 }
 
+settlement
+{
+	level large_town
+	region Kermanshah_Province
+	year_founded 0
+	population 13000
+	plan_set default_set
+	faction_creator azumi
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type city_hall town_hall
+	}
+	building
+	{
+		type market market
+	}
+	building
+	{
+		type muslim small_masjid
+	}
+}
+
 character	Salam Abbas, named character, male, leader, age 35, x 503, y 126 
 traits Factionleader 1, defend_constantinople 1, NaturalMilitarySkill 1
 ancillaries crown_baghdad, title_baghdad, crown_mongols
@@ -5819,6 +6623,15 @@ unit		Bedouin Camel Riders			exp 1 armour 0 weapon_lvl 0
 unit		Bedouin Camel Riders			exp 1 armour 0 weapon_lvl 0
 unit		Desert Cavalry			exp 1 armour 0 weapon_lvl 0
 
+character	al Ikhshid, named character, male, age 16, x 523, y 116 
+traits ChivalryLegacy 2, Perverted 1
+army
+unit		ME Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Bedouin Camel Riders			exp 1 armour 0 weapon_lvl 0
+unit		Bedouin Camel Riders			exp 1 armour 0 weapon_lvl 0
+unit		Desert Cavalry			exp 1 armour 0 weapon_lvl 0
+
 character	Tantawi, admiral, male, age 32, x 534, y 69 
 traits FamousPirate 2, Sailor 4, Nomad 1, LaxPersonalSecurity 2
 army
@@ -5846,7 +6659,7 @@ character_record		Nabila, 	female, age 32, alive, never_a_leader
 relative 	Salam Abbas,	Nabila,	Samy Abbas,	Rassul Abbas,	end
 
 
-faction turks, balanced smith
+faction turks, trader genghis
 ai_label        islam
 denari          15000
 denari_kings_purse 5000
@@ -5933,15 +6746,15 @@ settlement
 
 settlement
 {
-	level town
-	region Ardabil_Province
+	level large_town
+	region Erbil_Province
 	year_founded 0
-	population 1800
+	population 9000
 	plan_set default_set
 	faction_creator turks
 	building
 	{
-		type core_building wooden_pallisade
+		type core_building wooden_wall
 	}
 	building
 	{
@@ -5949,11 +6762,11 @@ settlement
 	}
 	building
 	{
-		type market corn_exchange
+		type barracks town_watch
 	}
 	building
 	{
-		type barracks town_watch
+		type market corn_exchange
 	}
 }
 
@@ -6047,6 +6860,50 @@ settlement
 	}
 }
 
+settlement castle
+{
+	level town
+	region Kirsehir_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator turks
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
+settlement castle
+{
+	level town
+	region Diyabakir_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator turks
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 character	Osman Arslan, named character, male, leader, age 35, x 401, y 136 
 traits Factionleader 1, GoodDefender 5, GoodMiner 2, Fearspoland 1
 ancillaries crown_turks, title_iconium, title_roanoke
@@ -6077,7 +6934,7 @@ unit		Saracen Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Halberd Militia			exp 1 armour 0 weapon_lvl 0
 unit		Ghazi Spearmen			exp 1 armour 0 weapon_lvl 0
 
-character	Malik Ihsanoglu, named character, male, age 16, x 530, y 150 
+character	Malik Ihsanoglu, named character, male, age 16, x 499, y 143 
 traits Trusting 2, Disloyal 3, Hatesspain 3, BattleChivalry 1
 ancillaries title_acre2
 army
@@ -6100,6 +6957,24 @@ unit		ME Halberd Militia			exp 1 armour 0 weapon_lvl 0
 character	Baybars Cobanoglu, named character, male, age 16, x 421, y 150 
 traits Fearshre 3, HarshJustice 2, MongolMarch 1, GoodSiegeDefender 3
 ancillaries title_sarkel
+army
+unit		ME Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Saracen Militia			exp 1 armour 0 weapon_lvl 0
+unit		Saracen Militia			exp 1 armour 0 weapon_lvl 0
+unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
+unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
+
+character	Aybak, named character, male, age 16, x 401, y 149 
+traits HarshJustice 1,  GoodSiegeDefender 3
+army
+unit		ME Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Saracen Militia			exp 1 armour 0 weapon_lvl 0
+unit		Saracen Militia			exp 1 armour 0 weapon_lvl 0
+unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
+unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
+
+character	Baydara, named character, male, age 16, x 464, y 158 
+traits HarshJustice 1,  GoodSiegeDefender 3
 army
 unit		ME Bodyguard			exp 2 armour 0 weapon_lvl 0
 unit		Saracen Militia			exp 1 armour 0 weapon_lvl 0
@@ -6137,7 +7012,7 @@ character_record		Emine, 	female, age 32, alive, never_a_leader
 relative 	Osman Arslan,	Emine,	Nur ed-Din Arslan,	Murad Arslan,	end
 
 
-faction byzantium, balanced smith
+faction byzantium, bureaucrat henry
 ai_label        orthodox
 denari          15000
 denari_kings_purse 5000
@@ -6364,6 +7239,42 @@ settlement
 	}
 }
 
+settlement
+{
+	level village
+	region Dorylaeum_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator byzantium
+}
+
+settlement
+{
+	level town
+	region Heraclea_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator byzantium
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
 character	Alexius Comnenus, named character, male, leader, age 35, x 369, y 164 
 traits Factionleader 1, Sport 1, silver_tree 1, special_university_ulug 1
 ancillaries crown_byzantium, title_constantinople, bayad_riyad
@@ -6434,6 +7345,26 @@ unit		Alan Light Cavalry			exp 1 armour 0 weapon_lvl 0
 unit		Alan Light Cavalry			exp 1 armour 0 weapon_lvl 0
 unit		Greek Militia Cavalry			exp 1 armour 0 weapon_lvl 0
 
+character	Tobromeros, named character, male, age 16, x 382, y 147 
+traits LogisticalSkill 3, AssassinCatcher 1
+ancillaries wisdomhouse_scholar
+army
+unit		Greek Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		SE Town Militia			exp 1 armour 0 weapon_lvl 0
+unit		SE Town Militia			exp 1 armour 0 weapon_lvl 0
+unit		SE Town Militia			exp 1 armour 0 weapon_lvl 0
+unit		Greek Militia Cavalry			exp 1 armour 0 weapon_lvl 0
+
+character	Anthes, named character, male, age 16, x 387, y 169 
+traits Subjective 1, Authoritarian 2
+ancillaries title_constantinople
+army
+unit		Greek Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Byzantine Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Alan Light Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		Alan Light Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		Greek Militia Cavalry			exp 1 armour 0 weapon_lvl 0
+
 character	Azumios, admiral, male, age 32, x 364, y 157 
 traits Sailor 3, Nomad 1, FamousPirate 3
 army
@@ -6474,7 +7405,7 @@ character_record		Irene, 	female, age 32, alive, never_a_leader
 relative 	Alexius Comnenus,	Irene,	Theodoros Comnenus,	Mavros Comnenus,	end
 
 
-faction trebizond, balanced smith
+faction trebizond, sailor henry
 ai_label        orthodox
 denari          15000
 denari_kings_purse 3500
@@ -6564,7 +7495,7 @@ character_record		Tobranna, 	female, age 32, alive, never_a_leader
 relative 	Constantine Palaeologus,	Tobranna,	Pyrros Palaeologus,	end
 
 
-faction hre, balanced smith
+faction hre, comfortable stalin
 ai_label        catholic
 denari          15000
 denari_kings_purse 5000
@@ -6735,6 +7666,54 @@ settlement castle
 	}
 }
 
+settlement
+{
+	level town
+	region Nuremburg_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator hre
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement castle
+{
+	level town
+	region Koblenz_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator hre
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 character	Ludwig Karolinger, named character, male, leader, age 35, x 246, y 252 
 traits Factionleader 1, ReligiousActivity 4, CrusaderHistory 1
 ancillaries crown_hre, title_frankfurt, john_wycliffe
@@ -6785,6 +7764,24 @@ unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
 
+character	Arnold von Heidelberg, named character, male, age 16, x 254, y 235 
+traits PopesEnforcer 1, GoodInfantryGeneral 1
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Mailed Knights			exp 1 armour 0 weapon_lvl 0
+
+character	Maximillian, named character, male, age 16, x 236, y 248 
+traits Perverted 2, Coward 2
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Religious Fanatics			exp 1 armour 0 weapon_lvl 0
+unit		Religious Fanatics			exp 1 armour 0 weapon_lvl 0
+unit		Sergeant Spearmen			exp 1 armour 0 weapon_lvl 0
+
 character	Siegfried, admiral, male, age 32, x 257, y 186 
 traits Sailor 4, Nomad 1, FamousPirate 3, LaxPersonalSecurity 1
 army
@@ -6812,7 +7809,7 @@ character_record		Olga, 	female, age 32, alive, never_a_leader
 relative 	Ludwig Karolinger,	Olga,	Heinrich Karolinger,	Dietrich Karolinger, Bertha,	end
 
 
-faction hungary, balanced smith
+faction hungary, fortified genghis
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
@@ -6885,6 +7882,28 @@ settlement
 	}
 }
 
+settlement castle
+{
+	level town
+	region Miskolc_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator hungary
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 settlement
 {
 	level town
@@ -6915,6 +7934,28 @@ settlement castle
 {
 	level town
 	region Bran_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator hungary
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
+settlement castle
+{
+	level town
+	region Mohacs_Province
 	year_founded 0
 	population 900
 	plan_set default_set
@@ -6973,6 +8014,24 @@ unit		Magyar Cavalry			exp 1 armour 0 weapon_lvl 0
 unit		S Archer Militia			exp 1 armour 0 weapon_lvl 0
 unit		Transilvanian Peasants			exp 1 armour 0 weapon_lvl 0
 
+character	Benedek, named character, male, age 16, x 297, y 194 
+traits TacticalSkill 1
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Magyar Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		Magyar Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		S Archer Militia			exp 1 armour 0 weapon_lvl 0
+unit		Transilvanian Peasants			exp 1 armour 0 weapon_lvl 0
+
+character	Adolar, named character, male, age 16, x 311, y 228
+traits TacticalSkill 2
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Magyar Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		Magyar Cavalry			exp 1 armour 0 weapon_lvl 0
+unit		S Archer Militia			exp 1 armour 0 weapon_lvl 0
+unit		Transilvanian Peasants			exp 1 armour 0 weapon_lvl 0
+
 character	Keresztes, diplomat, male, age 24, x 307, y 212 
 traits HighPersonalSecurity 3, BadDiplomat 2, ExplorersGuildTrained 1
 
@@ -6993,7 +8052,7 @@ character_record		Dorottya, 	female, age 32, alive, never_a_leader
 relative 	Istvan Ferenc,	Dorottya,	Laszlo Ferenc,	Baltasar Ferenc,	end
 
 
-faction poland, balanced smith
+faction poland, comfortable henry
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
@@ -7110,6 +8169,28 @@ settlement
 	}
 }
 
+settlement castle
+{
+	level town
+	region Peremyshl_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator poland
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
 character	Joachim Jagiello, named character, male, leader, age 35, x 302, y 243 
 traits Factionleader 1, Hatesbyzantium 3, Hatespoland 3, Ugly 5, Lewd 2
 ancillaries crown_poland, title_cracow, title_chernigov
@@ -7150,6 +8231,14 @@ unit		EE Spear Militia			exp 1 armour 0 weapon_lvl 0
 unit		EE Spear Militia			exp 1 armour 0 weapon_lvl 0
 unit		Woodsmen			exp 1 armour 0 weapon_lvl 0
 
+character	Chwalimir, named character, male, age 16, x 323, y 246 
+army
+unit		NE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Crossbowmen			exp 1 armour 0 weapon_lvl 0
+unit		EE Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		EE Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		Woodsmen			exp 1 armour 0 weapon_lvl 0
+
 character	Tomasz, diplomat, male, age 24, x 289, y 257 
 traits NaturalDiplomatSkill 1, Nomad 1, HighPersonalSecurity 2
 
@@ -7167,44 +8256,10 @@ character_record		Katarzina, 	female, age 32, alive, never_a_leader
 relative 	Joachim Jagiello,	Katarzina,	Wladyslaw Jagiello,	Godzimir Jagiello, Agata,	end
 
 
-faction teutonic_order, balanced smith
+faction teutonic_order, religious stalin
 ai_label        catholic
 denari          15000
 denari_kings_purse 4000
-
-settlement castle
-{
-	level large_town
-	region Marienburg_Province
-	year_founded 0
-	population 2000
-	plan_set default_set
-	faction_creator poland
-	building
-	{
-		type core_castle_building castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-	building
-	{
-		type equestrian stables
-	}
-	building
-	{
-		type hinterland_castle_roads c_roads
-	}
-	building
-	{
-		type castle_smith c_leather_tanner
-	}
-}
 
 settlement
 {
@@ -7213,7 +8268,7 @@ settlement
 	year_founded 0
 	population 13000
 	plan_set default_set
-	faction_creator hre
+	faction_creator teutonic_order
 	building
 	{
 		type core_building wooden_wall
@@ -7241,6 +8296,74 @@ settlement
 	building
 	{
 		type catholic small_church
+	}
+}
+
+settlement castle
+{
+	level large_town
+	region Marienburg_Province
+	year_founded 0
+	population 2000
+	plan_set default_set
+	faction_creator teutonic_order
+	building
+	{
+		type core_castle_building castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+	building
+	{
+		type equestrian stables
+	}
+	building
+	{
+		type hinterland_castle_roads c_roads
+	}
+	building
+	{
+		type castle_smith c_leather_tanner
+	}
+}
+
+settlement castle
+{
+	level large_town
+	region Windau_Province
+	year_founded 0
+	population 2000
+	plan_set default_set
+	faction_creator teutonic_order
+	building
+	{
+		type core_castle_building castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+	building
+	{
+		type equestrian stables
+	}
+	building
+	{
+		type hinterland_castle_roads c_roads
+	}
+	building
+	{
+		type castle_smith c_leather_tanner
 	}
 }
 
@@ -7284,6 +8407,16 @@ unit		Knechten			exp 1 armour 0 weapon_lvl 0
 unit		NE Ballista			exp 1 armour 0 weapon_lvl 0
 unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
 
+character	Albrecht von Schwarzenburg, named character, male, age 16, x 306, y 310 
+traits Unjust 2, Sobriety 2, Senile 1, special_university_bologna 1
+ancillaries title_saxony
+army
+unit		TO Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Order Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Knechten			exp 1 armour 0 weapon_lvl 0
+unit		NE Ballista			exp 1 armour 0 weapon_lvl 0
+unit		Peasant Archers			exp 1 armour 0 weapon_lvl 0
+
 character	Matthias, admiral, male, age 32, x 293, y 286 
 traits Sailor 3, FamousPirate 3
 army
@@ -7297,6 +8430,9 @@ traits ExplorersGuildMember 2, ReligiousIntolerance 3, special_university_diplom
 character	Helmut, priest, male, age 28, x 304, y 285 
 traits kaaba_priest 1, ProtestantPriest 1, Meteora_Priest 1, SecretlyFemale 1
 
+character	Lothar, priest, male, age 28, x 313, y 309
+traits outremer_tour2 1, Meteora_Priest 1
+
 character	Fritz, priest, male, age 28, x 322, y 312 
 traits outremer_tour2 1, Hussein_Mosque_Priest 1
 
@@ -7308,7 +8444,7 @@ character_record		Bertha, 	female, age 32, alive, never_a_leader
 relative 	Maximillian von Schwaben,	Bertha,	Leopold Blankenberg,	Tancred von Luxemburg,	end
 
 
-faction russia, balanced smith
+faction russia, fortified stalin
 ai_label        orthodox
 denari          15000
 denari_kings_purse 4000
@@ -7536,7 +8672,7 @@ character_record		Nastasiia, 	female, age 32, alive, never_a_leader
 relative 	Miroslav Ivanovich,	Nastasiia,	Vladimir Ivanovich, Artyom Ivanovich, Tatiana,	end
 
 
-faction lithuania, balanced smith
+faction lithuania, fortified genghis
 ai_label        pagan
 denari          15000
 denari_kings_purse 4000
@@ -7669,6 +8805,24 @@ settlement castle
 	}
 }
 
+settlement castle
+{
+	level town
+	region Lida_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator lithuania
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
 character	Mindaugas, named character, male, leader, age 35, x 331, y 292 
 traits Factionleader 1, BadBuilder 1, Prim 2, Stoic 3
 ancillaries crown_lithuania, title_vilnius, poisoner
@@ -7709,6 +8863,14 @@ unit		EE Spear Militia			exp 1 armour 0 weapon_lvl 0
 unit		EE Peasant Archers			exp 1 armour 0 weapon_lvl 0
 unit		Lithuanian Cavalry			exp 1 armour 0 weapon_lvl 0
 
+character	Gediminas, named character, male, age 16, x 337, y 280 
+traits Fearsmongols 3, GoodTaxman 3
+ancillaries overseer
+army
+unit		EE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		EE Spear Militia			exp 1 armour 0 weapon_lvl 0
+unit		Lithuanian Cavalry			exp 1 armour 0 weapon_lvl 0
+
 character	Stanislaw, admiral, male, age 32, x 298, y 298 
 traits Nomad 1, FamousPirate 2, Sailor 2, LaxPersonalSecurity 2
 army
@@ -7739,7 +8901,7 @@ character_record		Sofija, 	female, age 32, alive, never_a_leader
 relative 	Mindaugas,	Sofija,	Vaisalgas,	Preigilas,	end
 
 
-faction novgorod, balanced smith
+faction novgorod, trader stalin
 ai_label        orthodox
 denari          15000
 denari_kings_purse 4000
@@ -7811,7 +8973,7 @@ settlement castle
 settlement castle
 {
 	level large_town
-	region Smolensk_Province
+	region Tver_Province
 	year_founded 0
 	population 2000
 	plan_set default_set
@@ -7860,6 +9022,16 @@ settlement castle
 	}
 }
 
+settlement
+{
+	level village
+	region Tikhvin_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator novgorod
+}
+
 character	Viktor Kozlov, named character, male, leader, age 35, x 350, y 320 
 traits Factionleader 1, BadDiplomacy 3, BadBuilder 2, Fearsorthodox 1
 ancillaries crown_novgorod, title_novgorod, governor_arguin
@@ -7870,7 +9042,7 @@ unit		Viking Raiders			exp 1 armour 0 weapon_lvl 0
 unit		EE Cavalry Militia			exp 1 armour 0 weapon_lvl 0
 unit		Druzhina			exp 1 armour 0 weapon_lvl 0
 
-character	Yaroslav Kozlov, named character, male, heir, age 17, x 366, y 289 
+character	Yaroslav Kozlov, named character, male, heir, age 17, x 386, y 313 
 traits Factionheir 1, Pragmatic 1, Fearsaztec 1, PoliticsSkill 2, special_university_salamanca 1
 ancillaries catamite
 army
@@ -7893,6 +9065,15 @@ unit		Druzhina			exp 1 armour 0 weapon_lvl 0
 character	Stepan Vasilievich, named character, male, age 16, x 336, y 311 
 traits BadTrader 2, Fearshungary 2, Fearsaztec 2, InspiringSpeaker 1
 ancillaries adultress_she_man
+army
+unit		EE Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Viking Raiders			exp 1 armour 0 weapon_lvl 0
+unit		EE Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		Kazaks			exp 1 armour 0 weapon_lvl 0
+unit		Druzhina			exp 1 armour 0 weapon_lvl 0
+
+character	Buiak, named character, male, age 16, x 361, y 331 
+traits Fearshungary 2, InspiringSpeaker 1
 army
 unit		EE Bodyguard			exp 2 armour 0 weapon_lvl 0
 unit		Viking Raiders			exp 1 armour 0 weapon_lvl 0
@@ -7924,7 +9105,7 @@ character_record		Tatiana, 	female, age 32, alive, never_a_leader
 relative 	Viktor Kozlov,	Tatiana,	Yaroslav Kozlov,	Ysevolod Kozlov,	end
 
 
-faction cilicia, balanced smith
+faction cilicia, fortified henry
 ai_label        orthodox
 denari          15000
 denari_kings_purse 3500
@@ -8057,7 +9238,7 @@ character_record		Mariam, 	female, age 32, alive, never_a_leader
 relative 	Aram Kasabian,	Mariam,	Toros Kasabian,	Vardan Kasabian,	end
 
 
-faction georgia, balanced smith
+faction georgia, fortified henry
 ai_label        orthodox
 denari          15000
 denari_kings_purse 3500
@@ -8171,52 +9352,10 @@ character_record		Martha, 	female, age 32, alive, never_a_leader
 relative 	Stepane Palavandishvili,	Martha,	Demetrius Palavandishvili, Mariam,	end
 
 
-faction timurids, balanced smith
+faction timurids, fortified genghis
 ai_label        pagan
 denari          15000
 denari_kings_purse 4000
-
-settlement
-{
-	level city
-	region Samandar_Province
-	year_founded 0
-	population 16000
-	plan_set default_set
-	faction_creator timurids
-	building
-	{
-		type core_building stone_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type hinterland_roads roads
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type city_hall town_hall
-	}
-	building
-	{
-		type market market
-	}
-	building
-	{
-		type taverns brothel
-	}
-	building
-	{
-		type temple_tengri tengri_altar
-	}
-}
 
 settlement castle
 {
@@ -8255,9 +9394,9 @@ settlement castle
 settlement castle
 {
 	level town
-	region Oleshe_Province
+	region Iasi_Province
 	year_founded 0
-	population 900
+	population 1800
 	plan_set default_set
 	faction_creator timurids
 	building
@@ -8274,26 +9413,40 @@ settlement castle
 	}
 }
 
-settlement castle
+settlement
 {
 	level town
-	region Tmutarakan_Province
+	region Bucharest_Province
 	year_founded 0
-	population 900
+	population 1800
+	plan_set default_set
+	faction_creator hungary
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level village
+	region Suceava_Province
+	year_founded 0
+	population 200
 	plan_set default_set
 	faction_creator timurids
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
 }
 
 settlement castle
@@ -8312,16 +9465,6 @@ settlement castle
 	{
 		type castle_barracks garrison_quarters
 	}
-}
-
-settlement
-{
-	level village
-	region Gulistan_Province
-	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator timurids
 }
 
 settlement
@@ -8376,33 +9519,7 @@ settlement
 	}
 }
 
-settlement
-{
-	level large_town
-	region Saransk_Province
-	year_founded 0
-	population 9000
-	plan_set default_set
-	faction_creator timurids
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type market corn_exchange
-	}
-}
-
-character	Timurbugha Shah, named character, male, leader, age 35, x 507, y 215 
+character	Timurbugha Shah, named character, male, leader, age 35, x 357, y 220 
 traits Factionleader 1, Fearsspain 3, ContentGeneral 3, Hatesslave 2, MarriedAPrincess 1
 ancillaries crown_cuman, vasco_de_gama
 army
@@ -8422,7 +9539,7 @@ unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
 
-character	Janbulat Shah, named character, male, age 16, x 512, y 249 
+character	Janbulat Shah, named character, male, age 16, x 348, y 194 
 traits Cheapskate 2, Superstitious 2, JaguarWarlord 3, GoodInfantryGeneral 3
 ancillaries title_wallachia, governor_brazil
 army
@@ -8432,7 +9549,7 @@ unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
 
-character	Shaykh Burji, named character, male, age 16, x 541, y 290 
+character	Shaykh Burji, named character, male, age 16, x 335, y 229 
 traits Fearshre 1, ReligionStarter 1, Noctophobia 1, medina_tunis 1
 ancillaries witch_hunter
 army
@@ -8442,7 +9559,7 @@ unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
 
-character	Kaikosru Aricanli, named character, male, age 16, x 487, y 278 
+character	Kaikosru Aricanli, named character, male, age 16, x 448, y 236
 traits GoodCommander 2, GoodSiegeDefender 2, LaxPersonalSecurity 1
 ancillaries title_finland
 army
@@ -8452,7 +9569,7 @@ unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
 
-character	Kaikubad Skender, named character, male, age 16, x 386, y 220 
+character	Kaikubad Skender, named character, male, age 16, x 484, y 262 
 traits Fearsportugal 2, Prim 2
 ancillaries title_genoa
 army
@@ -8462,29 +9579,9 @@ unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
 
-character	Khushqadam Suker, named character, male, age 16, x 448, y 236 
+character	Khushqadam Suker, named character, male, age 16, x 541, y 290 
 traits Brave 4, Fearshre 2
 ancillaries title_smyrna2
-army
-unit		Khan's Guard			exp 2 armour 0 weapon_lvl 0
-unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
-unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
-unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
-unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
-
-character	Halil Sokollu, named character, male, age 16, x 417, y 213
-traits Fearsvenice 3, Fearsaztec 2
-ancillaries gesta_danorum
-army
-unit		Khan's Guard			exp 2 armour 0 weapon_lvl 0
-unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
-unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
-unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
-unit		Turkish Horse Archers			exp 1 armour 0 weapon_lvl 0
-
-character	Ekmel Zafer, named character, male, age 16, x 484, y 262 
-traits RansomChivalry 3, BadInfantryGeneral 2, HighPersonalSecurity 1, Xenophobia 3
-ancillaries title_trebizond
 army
 unit		Khan's Guard			exp 2 armour 0 weapon_lvl 0
 unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
@@ -8515,42 +9612,50 @@ character_record		Gulfem, 	female, age 32, alive, never_a_leader
 relative 	Timurbugha Shah,	Gulfem,	Jalal Shah,	Janbulat Shah,	end
 
 
-faction dzungaria, balanced smith
+faction dzungaria, fortified genghis
 ai_label        mongol
 denari          15000
 denari_kings_purse 4000
 
-settlement castle
+settlement
 {
-	level large_town
-	region Turkmenbashi_Province
+	level city
+	region Samandar_Province
 	year_founded 0
-	population 2000
+	population 16000
 	plan_set default_set
 	faction_creator dzungaria
 	building
 	{
-		type core_castle_building castle
+		type core_building stone_wall
 	}
 	building
 	{
-		type castle_barracks garrison_quarters
+		type hinterland_farms farms
 	}
 	building
 	{
-		type missiles bowyer
+		type hinterland_roads roads
 	}
 	building
 	{
-		type equestrian stables
+		type barracks town_watch
 	}
 	building
 	{
-		type hinterland_castle_roads c_roads
+		type city_hall town_hall
 	}
 	building
 	{
-		type castle_smith c_leather_tanner
+		type market market
+	}
+	building
+	{
+		type taverns brothel
+	}
+	building
+	{
+		type temple_tengri tengri_altar
 	}
 }
 
@@ -8616,7 +9721,45 @@ settlement
 	faction_creator dzungaria
 }
 
-character	M-07-0309-Xm, named character, male, leader, age 35, x 575, y 153 
+settlement
+{
+	level large_town
+	region Astrakhan_Province
+	year_founded 0
+	population 13000
+	plan_set default_set
+	faction_creator dzungaria
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type city_hall town_hall
+	}
+	building
+	{
+		type market market
+	}
+	building
+	{
+		type temple_tengri tengri_altar
+	}
+}
+
+character	M-07-0309-Xm, named character, male, leader, age 35, x 507, y 215 
 traits Factionleader 1, Hatesvenice 1, ReligiousActivity 1
 ancillaries title_veracruz
 army
@@ -8626,7 +9769,7 @@ unit		Nomadic_sword			exp 1 armour 0 weapon_lvl 0
 unit		Nomadic_archers			exp 1 armour 0 weapon_lvl 0
 unit		Khitan_Heavy_Archers			exp 1 armour 0 weapon_lvl 0
 
-character	M-09-0018-Xm, named character, male, heir, age 17, x 556, y 187 
+character	M-09-0018-Xm, named character, male, heir, age 17, x 477, y 234 
 traits Factionheir 1, JaguarWarlord 1, Hatestimurids 1
 ancillaries musician
 army
@@ -8646,9 +9789,18 @@ unit		Nomadic_archers			exp 1 armour 0 weapon_lvl 0
 unit		Nomadic_archers			exp 1 armour 0 weapon_lvl 0
 unit		Khitan_Heavy_Archers			exp 1 armour 0 weapon_lvl 0
 
-character	M-09-0026-Xm, named character, male, age 16, x 477, y 234 
+character	M-09-0026-Xm, named character, male, age 16, x 528, y 207
 traits BadDisciplinarian 3, WifeIsBitch 3, Fearscatholic 2, defender_special_castle 1
 ancillaries title_kasan
+army
+unit		Warlord			exp 2 armour 0 weapon_lvl 0
+unit		Nomadic_sword			exp 1 armour 0 weapon_lvl 0
+unit		Nomadic_archers			exp 1 armour 0 weapon_lvl 0
+unit		Nomadic_archers			exp 1 armour 0 weapon_lvl 0
+unit		Khitan_Heavy_Archers			exp 1 armour 0 weapon_lvl 0
+
+character	M-17-0026-Xm, named character, male, age 16, x 556, y 187
+traits WifeIsBitch 3, Fearscatholic 2
 army
 unit		Warlord			exp 2 armour 0 weapon_lvl 0
 unit		Nomadic_sword			exp 1 armour 0 weapon_lvl 0
@@ -8676,7 +9828,7 @@ character_record		Ayuanshi, 	female, age 32, alive, never_a_leader
 relative 	M-07-0309-Xm,	Ayuanshi,	M-09-0018-Xm,	M-09-0013-Xm,	end
 
 
-faction azumi, balanced smith
+faction azumi, trader genghis
 ai_label        islam
 denari          15000
 denari_kings_purse 5000
@@ -8845,38 +9997,46 @@ settlement
 
 settlement
 {
-	level large_town
-	region Mashad_Province
-	year_founded 0
-	population 9000
-	plan_set default_set
-	faction_creator azumi
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type market corn_exchange
-	}
-}
-
-settlement
-{
 	level village
 	region Damghan_Province
 	year_founded 0
 	population 200
 	plan_set default_set
 	faction_creator azumi
+}
+
+settlement castle
+{
+	level large_town
+	region Turkmenbashi_Province
+	year_founded 0
+	population 2000
+	plan_set default_set
+	faction_creator azumi
+	building
+	{
+		type core_castle_building castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+	building
+	{
+		type equestrian stables
+	}
+	building
+	{
+		type hinterland_castle_roads c_roads
+	}
+	building
+	{
+		type castle_smith c_leather_tanner
+	}
 }
 
 character	Shaykh al Turkumani, named character, male, leader, age 35, x 617, y 159 
@@ -8909,7 +10069,7 @@ unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		ME Town Militia			exp 1 armour 0 weapon_lvl 0
 unit		Bedouin Cavalry			exp 1 armour 0 weapon_lvl 0
 
-character	Faraj Boratav, named character, male, age 16, x 616, y 110 
+character	Faraj Boratav, named character, male, age 16, x 575, y 153 
 traits Subjective 1, Fearsengland 2, GoodRiskyAttacker 1, JihadHistory 3
 ancillaries taticius
 army
@@ -8982,7 +10142,7 @@ character_record		Neslihan, 	female, age 32, alive, never_a_leader
 relative 	Shaykh al Turkumani,	Neslihan,	Atilla al Turkumani,	Bayezid al Turkumani,	end
 
 
-faction india, balanced smith
+faction india, trader stalin
 ai_label        pagan
 denari          15000
 denari_kings_purse 3500
@@ -9063,6 +10223,32 @@ settlement
 	}
 }
 
+settlement
+{
+	level town
+	region Zahedan_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator azumi
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
 character	Vikrama Bharani, named character, male, leader, age 35, x 620, y 53 
 traits Factionleader 1, Fearsscotland 1, TooOldToFight 1, Hatespoland 1
 ancillaries deacon
@@ -9076,6 +10262,15 @@ unit		Afghan Javelinmen Mercs			exp 1 armour 0 weapon_lvl 0
 character	Rajendra Bharani, named character, male, heir, age 17, x 601, y 50 
 traits Factionheir 1, Superstitious 3, visitor_edessa 1, GloriousFool 1
 ancillaries paris_scholar
+army
+unit		RSTB_ME_Bodyguard			exp 3 armour 0 weapon_lvl 0
+unit		Indian Tribesmen			exp 1 armour 0 weapon_lvl 0
+unit		Indian Tribesmen			exp 1 armour 0 weapon_lvl 0
+unit		Indian Elephants Archers			exp 1 armour 0 weapon_lvl 0
+unit		Afghan Javelinmen Mercs			exp 1 armour 0 weapon_lvl 0
+
+character	Sundara, named character, male, age 16, x 616, y 74 
+traits Superstitious 1, visitor_edessa 1, GloriousFool 1
 army
 unit		RSTB_ME_Bodyguard			exp 3 armour 0 weapon_lvl 0
 unit		Indian Tribesmen			exp 1 armour 0 weapon_lvl 0
@@ -9109,7 +10304,7 @@ character_record		Elisai, 	female, age 32, alive, never_a_leader
 
 relative 	Vikrama Bharani,	Elisai,	Rajendra Bharani,	end
 
-faction mongols, balanced smith
+faction mongols, fortified genghis
 ai_label        mongol
 denari          30000
 denari_kings_purse 6000
@@ -9164,6 +10359,54 @@ settlement
 	population 200
 	plan_set default_set
 	faction_creator timurids
+}
+
+settlement
+{
+	level large_town
+	region Samara_Province
+	year_founded 0
+	population 13000
+	plan_set default_set
+	faction_creator timurids
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type hinterland_roads roads
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type city_hall town_hall
+	}
+	building
+	{
+		type market market
+	}
+	building
+	{
+		type temple_tengri tengri_altar
+	}
+}
+
+settlement
+{
+	level village
+	region Bugulma_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator dzungaria
 }
 
 
@@ -9237,6 +10480,24 @@ unit		Mongol Horse Archers			exp 1 armour 0 weapon_lvl 0
 unit		Elephants			exp 1 armour 0 weapon_lvl 0
 unit		Elephants			exp 1 armour 0 weapon_lvl 0
 
+character	Abashan, named character, male, age 17, x 593, y 290
+traits GoodAttacker 3, Xenophobia 1
+army
+unit		Khan's Guard			exp 3 armour 0 weapon_lvl 0
+unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		ME Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		ME Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Mongol Light Lancers			exp 1 armour 0 weapon_lvl 0
+
+character	Ayurbarwada, named character, male, age 17, x 539, y 271
+traits BoringSpeaker 3, Xenophobia 1
+army
+unit		Khan's Guard			exp 3 armour 0 weapon_lvl 0
+unit		ME Peasant Archers			exp 1 armour 0 weapon_lvl 0
+unit		ME Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		ME Levy Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Mongol Light Lancers			exp 1 armour 0 weapon_lvl 0
+
 character	Ugedai, diplomat, male, age 24, x 586, y 298 
 traits BraveDiplomat 1, GoodDiplomat 3, LaxPersonalSecurity 2, Talkative 1
 
@@ -9256,7 +10517,7 @@ character_record		Baichu, 	female, age 32, alive, never_a_leader
 
 relative 	Genghis,	Baichu,	Temublai,	end
 
-faction apachean, balanced smith
+faction apachean, fortified genghis
 ai_label        pagan
 denari          15000
 denari_kings_purse 3500
@@ -9363,7 +10624,7 @@ character_record		Nascha, 	female, age 32, alive, never_a_leader
 
 relative 	Geronimo,	Nascha,	Chalipun,	Dasodaha,	end
 
-faction chichimeca, balanced smith
+faction chichimeca, fortified genghis
 ai_label        pagan
 denari          15000
 denari_kings_purse 3500
@@ -9493,7 +10754,7 @@ character_record		Atototl, 	female, age 32, alive, never_a_leader
 relative 	Chimalpopoca of Azcapotzalco,	Atototl,	Tangaxoan of Zacatecas,	Yaotl of Capilico,	end
 
 
-faction tarascans, balanced smith
+faction tarascans, craftsman stalin
 ai_label        aztecs
 denari          15000
 denari_kings_purse 3500
@@ -9560,6 +10821,33 @@ settlement
 	building
 	{
 		type meso_market marketplace
+	}
+}
+
+settlement
+{
+	level large_town
+	region Apatzingan_Province
+
+	year_founded 0
+	population 4000
+	plan_set default_set
+	faction_creator tarascans
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type temple_aztecs pyramid
+	}
+	building
+	{
+		type meso_market marketplace
+	}
+	building
+	{
+		type hinterland_farms farms
 	}
 }
 
@@ -9640,6 +10928,16 @@ unit		Cuahchiqueh			exp 1 armour 0 weapon_lvl 0
 unit		Tarascan Spearmen			exp 1 armour 0 weapon_lvl 0
 unit		Jaguar Warriors			exp 1 armour 0 weapon_lvl 0
 
+character	Acolmiztli, named character, male, age 16, x 3, y 237 
+traits Corrupt 2, GoodTaxman 1, BadCavalryGeneral 1
+ancillaries horologion
+army
+unit		War Captain			exp 2 armour 0 weapon_lvl 0
+unit		Arrow Warriors			exp 1 armour 0 weapon_lvl 0
+unit		Cuahchiqueh			exp 1 armour 0 weapon_lvl 0
+unit		Tarascan Spearmen			exp 1 armour 0 weapon_lvl 0
+unit		Jaguar Warriors			exp 1 armour 0 weapon_lvl 0
+
 character	Nochehuatl, diplomat, male, age 24, x 9, y 235 
 traits LaxPersonalSecurity 3, SmoothTalker 3, AgentPiety 1
 
@@ -9651,7 +10949,7 @@ character_record		Omixochitl, 	female, age 32, alive, never_a_leader
 relative 	Cacamatzin,	Omixochitl,	Xolotl,	Tariacuri,	end
 
 
-faction aztecs, balanced smith
+faction aztecs, religious mao
 ai_label        aztecs
 denari          15000
 denari_kings_purse 4000
@@ -9786,6 +11084,33 @@ settlement
 
 settlement
 {
+	level large_town
+	region Huaxtepec_Province
+
+	year_founded 0
+	population 4000
+	plan_set default_set
+	faction_creator aztecs
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type temple_aztecs pyramid
+	}
+	building
+	{
+		type meso_market marketplace
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+}
+
+settlement
+{
 	level city
 	region Tehuacan_Province
 
@@ -9882,6 +11207,15 @@ unit		Eagle Warriors			exp 1 armour 0 weapon_lvl 0
 unit		Aztec Warriors			exp 1 armour 0 weapon_lvl 0
 unit		Aztec Warriors			exp 1 armour 0 weapon_lvl 0
 
+character	Acamapichtli, named character, male, age 16, x 24, y 222
+traits Berserker 1, EasternWarlord 1
+army
+unit		Aztec Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Eagle Warriors			exp 1 armour 0 weapon_lvl 0
+unit		Eagle Warriors			exp 1 armour 0 weapon_lvl 0
+unit		Aztec Warriors			exp 1 armour 0 weapon_lvl 0
+unit		Aztec Warriors			exp 1 armour 0 weapon_lvl 0
+
 character	Texcoyo, diplomat, male, age 24, x 24, y 229 
 traits ExplorersGuildMember 1, BraveDiplomat 2
 
@@ -9895,7 +11229,7 @@ character_record		Eloxochitl, 	female, age 32, alive, never_a_leader
 
 relative 	Montezuma,	Eloxochitl,	Cuitlauac,	Matlal,	end
 
-faction tlaxcalans, balanced smith
+faction tlaxcalans, craftsman napoleon
 ai_label        aztecs
 denari          15000
 denari_kings_purse 3500
@@ -10016,7 +11350,7 @@ character_record		Eloxochitl, 	female, age 32, alive, never_a_leader
 relative 	Tlacateotl,	Eloxochitl,	Tlalchiac,	Tlacotzin,	end
 
 
-faction mayans, balanced smith
+faction mayans, religious mao
 ai_label        pagan
 denari          15000
 denari_kings_purse 4000
@@ -10230,7 +11564,7 @@ character_record		Pichanto, 	female, age 32, alive, never_a_leader
 
 relative 	Ah Tzul,	Pichanto,	Cocijo,	Cocom,	end
 
-faction burma, balanced smith
+faction burma, trader mao
 ai_label        default
 denari          15000
 denari_kings_purse 3500
@@ -10348,7 +11682,7 @@ character_record		MfKhinKyi, 	female, age 32, alive, never_a_leader
 
 relative 	MsTheinAung,	MfKhinKyi,	MsWinNaing,	MsPeiTin,	end
 
-faction vietnam, balanced smith
+faction vietnam, fortified mao
 ai_label        default
 denari          15000
 denari_kings_purse 3500
@@ -10466,7 +11800,7 @@ character_record		Amashi, 	female, age 32, alive, never_a_leader
 
 relative 	M-06-0201-Xm,	Amashi,	M-06-0202-Xm,	M-06-0205-Xm,	end
 
-faction japan, balanced smith
+faction japan, craftsman napoleon
 ai_label        default
 denari          15000
 denari_kings_purse 4000
@@ -10579,6 +11913,32 @@ settlement castle
 	}
 }
 
+settlement
+{
+	level town
+	region Kochi_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator timurids
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
 character	Tsunemoto, named character, male, leader, age 35, x 68, y 111 
 traits Factionleader 1, BadSiegeDefender 1, Fearsvenice 2, Fearsegypt 1, Lewd 3
 ancillaries veil_of_veronica
@@ -10619,6 +11979,14 @@ unit		ashigaru archer			exp 1 armour 0 weapon_lvl 0
 unit		ashigaru archer			exp 1 armour 0 weapon_lvl 0
 unit		Yari Cavalry			exp 1 armour 0 weapon_lvl 0
 
+character	Shirakabe, named character, male, age 16, x 40, y 125
+army
+unit		Samurai Bodyguard			exp 2 armour 0 weapon_lvl 0
+unit		Armored_Sergeantsj			exp 1 armour 0 weapon_lvl 0
+unit		ashigaru archer			exp 1 armour 0 weapon_lvl 0
+unit		ashigaru archer			exp 1 armour 0 weapon_lvl 0
+unit		Yari Cavalry			exp 1 armour 0 weapon_lvl 0
+
 character	Noriyoshi, admiral, male, age 32, x 82, y 111 
 traits FamousPirate 3, Nomad 1, Sailor 2, LaxPersonalSecurity 2
 army
@@ -10646,7 +12014,7 @@ character_record		Natsumi, 	female, age 32, alive, never_a_leader
 relative 	Tsunemoto,	Natsumi,	Yorinobu,	Mitsusue,	end
 
 
-faction korea, balanced smith
+faction korea, bureaucrat stalin
 ai_label        default
 denari          15000
 denari_kings_purse 3500
@@ -10795,7 +12163,7 @@ character_record		Azhangshi, 	female, age 32, alive, never_a_leader
 relative 	J-1401-ZhangYan,	Azhangshi,	J-1402-ZhangFang,	J-1403-SunQing,	end
 
 
-faction ming, balanced smith
+faction ming, bureaucrat stalin
 ai_label        default
 denari          20000
 denari_kings_purse 5000
@@ -11034,7 +12402,7 @@ character_record		Ccaoshi, 	female, age 32, alive, never_a_leader
 
 relative 	M-12-0310-Xm,	Ccaoshi,	M-12-0311-Xm,	M-09-0013-Xm,	end
 
-faction manchuria, balanced smith
+faction manchuria, fortified genghis
 ai_label        mongol
 denari          30000
 denari_kings_purse 5000
@@ -11331,28 +12699,6 @@ settlement
 	}
 }
 
-settlement castle
-{
-	level town
-	region Gloucester_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator england
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-}
-
 settlement
 {
 	level large_town
@@ -11461,28 +12807,6 @@ settlement castle
 	}
 }
 
-settlement castle
-{
-	level town
-	region Tingvalla_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator norway
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-}
-
 settlement
 {
 	level large_town
@@ -11529,32 +12853,6 @@ settlement
 	population 200
 	plan_set default_set
 	faction_creator norway
-}
-
-settlement
-{
-	level large_town
-	region Gothenburg_Province
-	year_founded 0
-	population 9000
-	plan_set default_set
-	faction_creator norway
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type market corn_exchange
-	}
 }
 
 settlement
@@ -11827,40 +13125,6 @@ settlement
 	}
 }
 
-settlement castle
-{
-	level large_town
-	region Toulouse_Province
-	year_founded 0
-	population 2000
-	plan_set default_set
-	faction_creator savoy
-	building
-	{
-		type core_castle_building castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-	building
-	{
-		type equestrian stables
-	}
-	building
-	{
-		type hinterland_castle_roads c_roads
-	}
-	building
-	{
-		type castle_smith c_leather_tanner
-	}
-}
-
 settlement
 {
 	level large_town
@@ -11981,41 +13245,25 @@ settlement
 	}
 }
 
-settlement
+settlement castle
 {
-	level large_town
-	region Valencia_Province
+	level town
+	region Badajoz_Province
 	year_founded 0
-	population 13000
+	population 900
 	plan_set default_set
 	faction_creator spain
 	building
 	{
-		type core_building wooden_wall
+		type core_castle_building wooden_castle
 	}
 	building
 	{
-		type hinterland_farms farms
+		type castle_barracks garrison_quarters
 	}
 	building
 	{
-		type hinterland_roads roads
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type city_hall town_hall
-	}
-	building
-	{
-		type market market
-	}
-	building
-	{
-		type catholic small_church
+		type missiles bowyer
 	}
 }
 
@@ -12261,68 +13509,12 @@ settlement
 
 settlement
 {
-	level town
-	region Cagliari_Province
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator sicily
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type market corn_exchange
-	}
-	building
-	{
-		type barracks town_watch
-	}
-}
-
-settlement
-{
 	level village
 	region Sassari_Province
 	year_founded 0
 	population 200
 	plan_set default_set
 	faction_creator sicily
-}
-
-settlement
-{
-	level town
-	region Sevilla_Province
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator moors
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type market corn_exchange
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type hinterland_diaspora diaspora
-	}
 }
 
 settlement
@@ -12367,32 +13559,6 @@ settlement
 {
 	level large_town
 	region Agadir_Province
-	year_founded 0
-	population 9000
-	plan_set default_set
-	faction_creator moors
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type market corn_exchange
-	}
-}
-
-settlement
-{
-	level large_town
-	region Algiers_Province
 	year_founded 0
 	population 9000
 	plan_set default_set
@@ -12483,28 +13649,6 @@ settlement
 	faction_creator moors
 }
 
-settlement castle
-{
-	level town
-	region Sijilmasa_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator moors
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-}
-
 settlement
 {
 	level village
@@ -12519,16 +13663,6 @@ settlement
 {
 	level village
 	region Bambuk_Province
-	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator mali
-}
-
-settlement
-{
-	level village
-	region Tamanrasset_Province
 	year_founded 0
 	population 200
 	plan_set default_set
@@ -12559,16 +13693,6 @@ settlement
 	{
 		type barracks town_watch
 	}
-}
-
-settlement
-{
-	level village
-	region Gadira_Province
-	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator moors
 }
 
 settlement
@@ -12654,43 +13778,11 @@ settlement
 settlement
 {
 	level village
-	region Tazirbu_Province
-	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator egypt
-}
-
-settlement
-{
-	level village
 	region Ayla_Province
 	year_founded 0
 	population 200
 	plan_set default_set
 	faction_creator egypt
-}
-
-settlement castle
-{
-	level town
-	region Al_Suways_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator egypt
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
 }
 
 settlement castle
@@ -12843,26 +13935,24 @@ settlement
 	}
 }
 
-settlement castle
+settlement
 {
-	level town
-	region Sakaka_Province
+	level village
+	region Bostra_Province
 	year_founded 0
-	population 900
+	population 200
 	plan_set default_set
 	faction_creator uyunids
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
+}
+
+settlement
+{
+	level village
+	region Beni_Sulaym_Province
+	year_founded 0
+	population 200
+	plan_set default_set
+	faction_creator tuareg
 }
 
 settlement castle
@@ -12884,32 +13974,6 @@ settlement castle
 	building
 	{
 		type missiles bowyer
-	}
-}
-
-settlement
-{
-	level large_town
-	region Raqqah_Province
-	year_founded 0
-	population 9000
-	plan_set default_set
-	faction_creator tuareg
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type market corn_exchange
 	}
 }
 
@@ -13009,16 +14073,6 @@ settlement
 {
 	level village
 	region Isparta_Province
-	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator byzantium
-}
-
-settlement
-{
-	level village
-	region Dorylaeum_Province
 	year_founded 0
 	population 200
 	plan_set default_set
@@ -13375,32 +14429,6 @@ settlement
 	}
 }
 
-settlement
-{
-	level town
-	region Nuremburg_Province
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator hre
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type market corn_exchange
-	}
-	building
-	{
-		type barracks town_watch
-	}
-}
-
 settlement castle
 {
 	level large_town
@@ -13525,84 +14553,6 @@ settlement castle
 
 settlement
 {
-	level town
-	region Iasi_Province
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator timurids
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type market corn_exchange
-	}
-	building
-	{
-		type barracks town_watch
-	}
-}
-
-settlement
-{
-	level town
-	region Bucharest_Province
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator hungary
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type market corn_exchange
-	}
-	building
-	{
-		type barracks town_watch
-	}
-}
-
-settlement
-{
-	level town
-	region Durazzo_Province
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator byzantium
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type market corn_exchange
-	}
-	building
-	{
-		type barracks town_watch
-	}
-}
-
-settlement
-{
 	level village
 	region Kerkyra_Province
 	year_founded 0
@@ -13629,50 +14579,6 @@ settlement
 	population 200
 	plan_set default_set
 	faction_creator hungary
-}
-
-settlement castle
-{
-	level town
-	region Mohacs_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator hungary
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-}
-
-settlement castle
-{
-	level town
-	region Peremyshl_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator poland
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
 }
 
 settlement
@@ -13869,40 +14775,6 @@ settlement castle
 	}
 }
 
-settlement castle
-{
-	level large_town
-	region Tver_Province
-	year_founded 0
-	population 2000
-	plan_set default_set
-	faction_creator novgorod
-	building
-	{
-		type core_castle_building castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-	building
-	{
-		type equestrian stables
-	}
-	building
-	{
-		type hinterland_castle_roads c_roads
-	}
-	building
-	{
-		type castle_smith c_leather_tanner
-	}
-}
-
 settlement
 {
 	level large_town
@@ -13942,6 +14814,40 @@ settlement
 	building
 	{
 		type hinterland_diaspora diaspora
+	}
+}
+
+settlement castle
+{
+	level large_town
+	region Smolensk_Province
+	year_founded 0
+	population 2000
+	plan_set default_set
+	faction_creator novgorod
+	building
+	{
+		type core_castle_building castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+	building
+	{
+		type equestrian stables
+	}
+	building
+	{
+		type hinterland_castle_roads c_roads
+	}
+	building
+	{
+		type castle_smith c_leather_tanner
 	}
 }
 
@@ -13999,6 +14905,28 @@ settlement
 	population 200
 	plan_set default_set
 	faction_creator cilicia
+}
+
+settlement castle
+{
+	level town
+	region Tmutarakan_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator timurids
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
 }
 
 settlement castle
@@ -14081,39 +15009,33 @@ settlement
 
 settlement
 {
-	level large_town
-	region Astrakhan_Province
+	level village
+	region Gulistan_Province
 	year_founded 0
-	population 13000
+	population 200
+	plan_set default_set
+	faction_creator timurids
+}
+
+settlement castle
+{
+	level town
+	region Oleshe_Province
+	year_founded 0
+	population 900
 	plan_set default_set
 	faction_creator timurids
 	building
 	{
-		type core_building wooden_wall
+		type core_castle_building wooden_castle
 	}
 	building
 	{
-		type hinterland_farms farms
+		type castle_barracks garrison_quarters
 	}
 	building
 	{
-		type hinterland_roads roads
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type city_hall town_hall
-	}
-	building
-	{
-		type market market
-	}
-	building
-	{
-		type temple_tengri tengri_altar
+		type missiles bowyer
 	}
 }
 
@@ -14140,9 +15062,9 @@ settlement
 settlement
 {
 	level large_town
-	region Samara_Province
+	region Saransk_Province
 	year_founded 0
-	population 13000
+	population 9000
 	plan_set default_set
 	faction_creator timurids
 	building
@@ -14155,23 +15077,11 @@ settlement
 	}
 	building
 	{
-		type hinterland_roads roads
-	}
-	building
-	{
 		type barracks town_watch
 	}
 	building
 	{
-		type city_hall town_hall
-	}
-	building
-	{
-		type market market
-	}
-	building
-	{
-		type temple_tengri tengri_altar
+		type market corn_exchange
 	}
 }
 
@@ -14271,16 +15181,6 @@ settlement castle
 	}
 }
 
-settlement
-{
-	level village
-	region Bugulma_Province
-	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator dzungaria
-}
-
 settlement castle
 {
 	level town
@@ -14357,15 +15257,15 @@ settlement
 
 settlement
 {
-	level town
-	region Zahedan_Province
+	level large_town
+	region Mashad_Province
 	year_founded 0
-	population 1800
+	population 9000
 	plan_set default_set
 	faction_creator azumi
 	building
 	{
-		type core_building wooden_pallisade
+		type core_building wooden_wall
 	}
 	building
 	{
@@ -14373,11 +15273,11 @@ settlement
 	}
 	building
 	{
-		type market corn_exchange
+		type barracks town_watch
 	}
 	building
 	{
-		type barracks town_watch
+		type market corn_exchange
 	}
 }
 
@@ -14452,44 +15352,6 @@ settlement
 	building
 	{
 		type taverns brothel
-	}
-	building
-	{
-		type muslim small_masjid
-	}
-}
-
-settlement
-{
-	level large_town
-	region Kermanshah_Province
-	year_founded 0
-	population 13000
-	plan_set default_set
-	faction_creator azumi
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type hinterland_roads roads
-	}
-	building
-	{
-		type barracks town_watch
-	}
-	building
-	{
-		type city_hall town_hall
-	}
-	building
-	{
-		type market market
 	}
 	building
 	{
@@ -14690,33 +15552,6 @@ settlement
 
 settlement
 {
-	level large_town
-	region Apatzingan_Province
-
-	year_founded 0
-	population 4000
-	plan_set default_set
-	faction_creator tarascans
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type temple_aztecs pyramid
-	}
-	building
-	{
-		type meso_market marketplace
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-}
-
-settlement
-{
 	level village
 	region Tupinamba_Province
 	year_founded 0
@@ -14734,33 +15569,6 @@ settlement
 	population 4000
 	plan_set default_set
 	faction_creator tarascans
-	building
-	{
-		type core_building wooden_wall
-	}
-	building
-	{
-		type temple_aztecs pyramid
-	}
-	building
-	{
-		type meso_market marketplace
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-}
-
-settlement
-{
-	level large_town
-	region Huaxtepec_Province
-
-	year_founded 0
-	population 4000
-	plan_set default_set
-	faction_creator aztecs
 	building
 	{
 		type core_building wooden_wall
@@ -15122,32 +15930,6 @@ settlement castle
 	population 200
 	plan_set default_set
 	faction_creator japan
-}
-
-settlement
-{
-	level town
-	region Kochi_Province
-	year_founded 0
-	population 1800
-	plan_set default_set
-	faction_creator timurids
-	building
-	{
-		type core_building wooden_pallisade
-	}
-	building
-	{
-		type hinterland_farms farms
-	}
-	building
-	{
-		type market corn_exchange
-	}
-	building
-	{
-		type barracks town_watch
-	}
 }
 
 settlement castle

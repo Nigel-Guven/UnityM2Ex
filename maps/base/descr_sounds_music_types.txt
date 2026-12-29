@@ -33,6 +33,9 @@ regions Wick_Province
 regions Kirkwall_Province
 regions Montgomery_Province
 regions Shrewsbury_Province
+regions Kilkenny_Province
+regions Inverlochly_Province
+
  
 factions wales ireland scotland england
 
@@ -86,7 +89,9 @@ regions Hassleholm_Province
 regions Aalborg_Province
 regions Narva_Province
 regions Dresden_Province
-
+regions Koblenz_Province
+regions Klagenfurt_Province
+regions Eindhoven_Province
 
 factions france hre denmark norway
 
@@ -146,6 +151,11 @@ regions Wroclaw_Province
 regions Craiova_Province
 regions Suceava_Province
 regions Zenica_Province
+regions Suzdal_Province
+regions Tikhvin_Province
+regions Voronezh_Province
+regions Miskolc_Province
+regions Yoshkar_Ola_Province
 
 factions russia poland hungary lithuania novgorod teutonic_order
 
@@ -213,6 +223,10 @@ regions Caesarea_Province
 regions Malatya_Province
 regions South_Cyprus_Province
 regions North_Cyprus_Province
+regions Albacete_Province
+regions Salamanca_Province
+regions Locarno_Province
+regions Pisa_Province
 
 factions spain venice sicily milan portugal papal_states slave naples genoa savoy
 
@@ -264,6 +278,7 @@ regions Thai_Binh_Province
 regions Lang_Son_Province
 regions Ha_Tinh_Province
 regions Lam_Son_Province
+regions Theodosiopolis_Province
 
 factions byzantium trebizond manchuria ming korea vietnam burma dzungaria
 
@@ -374,7 +389,16 @@ regions Tambacounda_Province
 regions Niamey_Province
 regions Tarfaya_Province
 regions Rasht_Province
-
+regions Annaba_Province
+regions Rabat_Province
+regions Nepte_Province
+regions Arsuf_Province
+regions Banyas_Province
+regions Masyaf_Province
+regions Birjand_Province
+regions Al_Hofuf_Province
+regions Nabq_Province
+regions Nekhel_Province
 
 factions moors turks egypt tuareg damascus azumi cilicia georgia uyunids jerusalem antioch edessa ismailites
 
@@ -402,6 +426,11 @@ regions Aktau_Province
 regions Turkmenbashi_Province
 regions Tengiz_Province
 regions Bugulma_Province
+regions Kumertau_Province
+regions Perm_Province
+regions Yamantau_Province
+regions Cheboksary_Province
+regions Ulyanovsk_Province
 
 factions mongols timurids
 
@@ -459,6 +488,7 @@ regions Chichen_Itza_Province
 regions Havana_Province
 regions Guantanamo_Province
 regions Tucaia_Province
+regions Lucaya_Province
 
 factions aztecs apachean mayans tarascans tlaxcalans chichimeca
 

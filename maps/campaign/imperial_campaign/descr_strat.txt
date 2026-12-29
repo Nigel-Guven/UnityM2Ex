@@ -1098,6 +1098,216 @@ resource	ivory,	392,	2
 resource	elephants,	380,	2
 resource	camels,	385,	7
 
+resource	gold,	25,		231
+resource	gold,	21,		238
+resource	gold,	48,		231
+resource	gold,	65,		221
+resource	gold,	12,		237
+resource	gold,	3,		132
+resource	gold,	6,		312
+resource	gold,	30,		59
+resource	gold,	104,	3
+resource	gold,	152,	4
+resource	gold,	211,	22
+resource	gold,	610,	143
+resource	gold,	602,	70
+resource	gold,	532,	92
+resource	gold,	608,	299
+
+resource	silver,	54,		222
+resource	silver,	47,		231
+resource	silver,	83,		217
+resource	silver,	608,	46
+resource	silver,	604,	107
+resource	silver,	606,	246
+resource	silver,	601,	282
+
+resource	fish,	94,		312
+resource	fish,	102,	323
+resource	fish,	37,		309
+resource	fish,	81,		226
+resource	fish,	101,	256
+resource	fish,	121,	276
+resource	fish,	570,	129
+resource	fish,	566,	161
+resource	fish,	559,	181
+resource	fish,	540,	287
+resource	fish,	12,		21
+resource	fish,	42,		66
+
+resource	furs,	51,		108
+resource	furs,	55,		335
+resource	furs,	584,	274
+resource	furs,	567,	253
+resource	furs,	512,	230
+resource	furs,	4,		38
+
+resource	grain,	18,		33
+resource	grain,	19,		79
+resource	grain,	32,		85
+resource	grain,	54,		91
+resource	grain,	71,		118
+resource	grain,	32,		255
+resource	grain,	74,		227
+resource	grain,	60,		312
+resource	grain,	516,	84
+resource	grain,	548,	240
+resource	grain,	494,	276
+resource	grain,	3,		166
+resource	grain,	8,		196
+resource	grain,	21,		147
+resource	grain,	23,		117
+
+resource	timber,	27,		51
+resource	timber,	6,		128
+resource	timber,	2,		192
+resource	timber,	91,		238
+resource	timber,	548,	327
+resource	timber,	594,	326
+
+resource	iron,	609,	232
+resource	iron,	513,	206
+resource	iron,	500,	188
+resource	iron,	548,	120
+resource	iron,	546,	91
+resource	iron,	217,	15
+resource	iron,	15,		65
+resource	iron,	41,		58
+
+resource	ivory,	29,		135
+resource	ivory,	70,		39
+resource	ivory,	94,		6
+resource	ivory,	241,	12
+
+resource	wine,	521,	162
+resource	wine,	510,	218
+resource	wine,	549,	237
+resource	wine,	11,		98
+resource	wine,	52,		98
+resource	wine,	70,		125
+
+resource	slaves,	247,	28
+resource	slaves,	98,		267
+resource	slaves,	606,	202
+resource	slaves,	560,	197
+resource	slaves,	526,	153
+
+resource	chocolate,	38,		214
+resource	chocolate,	32,		217
+resource	chocolate,	65,		230
+resource	chocolate,	83,		242
+resource	chocolate,	1,		207
+resource	chocolate,	3,		234
+resource	chocolate,	28,		287
+
+resource	marble,	25,		82
+resource	marble,	2,		73
+resource	marble,	15,		42
+resource	marble,	32,		45
+resource	marble,	536,	103
+resource	marble,	508,	164
+
+resource	textiles,	623,	183
+resource	textiles,	579,	113
+resource	textiles,	13,		59
+resource	textiles,	1,		95
+resource	textiles,	40,		128
+resource	textiles,	41,		94
+
+resource	dyes,	506,	87
+resource	dyes,	523,	313
+resource	dyes,	610,	79
+resource	dyes,	18,		250
+
+resource	tobacco,	22,		290
+resource	tobacco,	36,		319
+resource	tobacco,	55,		218
+resource	tobacco,	84,		330
+resource	tobacco,	63,		312
+resource	tobacco,	120,	258
+resource	tobacco,	79,		209
+resource	tobacco,	3,		191
+
+resource	silk,	17,		131
+resource	silk,	74,		128
+resource	silk,	54,		84
+resource	silk,	15,		73
+resource	silk,	4,		79
+resource	silk,	612,	176
+resource	silk,	622,	39
+resource	silk,	622,	8
+resource	silk,	494,	126
+
+resource	sugar,	571,	98
+resource	sugar,	11,		120
+resource	sugar,	9,		111
+resource	sugar,	9,		151
+resource	sugar,	32,		44
+
+resource	sulfur,	0,		52
+resource	sulfur,	7,		79
+resource	sulfur,	2,		167
+resource	sulfur,	512,	169
+resource	sulfur,	502,	194
+resource	sulfur,	506,	210
+resource	sulfur,	513,	12
+resource	sulfur,	604,	11
+resource	sulfur,	559,	71
+
+resource	tin,	57,		126
+resource	tin,	84,		116
+resource	tin,	33,		40
+
+resource	spices,	56,		8
+resource	spices,	45,		71
+resource	spices,	73,		120
+resource	spices,	40,		242
+resource	spices,	54,		226
+resource	spices,	620,	159
+resource	spices,	615,	51
+
+resource	cotton,	7,		121
+resource	cotton,	19,		52
+resource	cotton,	61,		322
+resource	cotton,	56,		318
+resource	cotton,	98,		326
+resource	cotton,	567,	21
+resource	cotton,	609,	212
+resource	cotton,	586,	207
+
+resource	coal,	54,		111
+resource	coal,	89,		124
+resource	coal,	40,		47
+resource	coal,	23,		2
+resource	coal,	29,		34
+resource	coal,	595,	259
+resource	coal,	600,	300
+resource	coal,	601,	333
+
+resource	sheep,	493,	177
+resource	sheep,	506,	150
+resource	sheep,	516,	161
+
+resource	elephants,	621,	81
+resource	elephants,	604,	20
+resource	elephants,	174,	16
+resource	elephants,	11,		134
+
+resource	camels,	572,		176
+resource	camels,	584,		196
+resource	camels,	586,		152
+resource	camels,	100,		51
+resource	camels,	181,		46
+resource	camels,	228,		47
+
+resource	honey,	590,		78
+resource	honey,	554,		269
+resource	honey,	522,		278
+resource	honey,	475,		309
+resource	honey,	541,		310
+resource	honey,	86,			253
+resource	honey,	97,			239
+
 ; ## Faction Provinces
 
 faction ireland, comfortable mao
@@ -2246,28 +2456,6 @@ settlement castle
 {
 	level town
 	region Narva_Province
-	year_founded 0
-	population 900
-	plan_set default_set
-	faction_creator denmark
-	building
-	{
-		type core_castle_building wooden_castle
-	}
-	building
-	{
-		type castle_barracks garrison_quarters
-	}
-	building
-	{
-		type missiles bowyer
-	}
-}
-
-settlement castle
-{
-	level town
-	region Aalborg_Province
 	year_founded 0
 	population 900
 	plan_set default_set
@@ -3764,7 +3952,7 @@ settlement
 	}
 }
 
-settlement
+settlement castle
 {
 	level village
 	region Locarno_Province
@@ -5903,7 +6091,7 @@ settlement
 	}
 }
 
-settlement
+settlement castle
 {
 	level village
 	region Rasht_Province
@@ -6315,16 +6503,6 @@ settlement
 	{
 		type barracks town_watch
 	}
-}
-
-settlement
-{
-	level village
-	region Al_Hofuf_Province
-	year_founded 0
-	population 200
-	plan_set default_set
-	faction_creator uyunids
 }
 
 settlement castle
@@ -9441,12 +9619,28 @@ settlement
 
 settlement
 {
-	level village
+	level town
 	region Suceava_Province
 	year_founded 0
-	population 200
+	population 1800
 	plan_set default_set
 	faction_creator timurids
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
 }
 
 settlement castle
@@ -16201,6 +16395,878 @@ settlement
 	plan_set default_set
 	faction_creator ming
 }
+
+settlement
+{
+	level village
+	region Yamantau_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator mongols
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Cheboksary_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator timurids
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Aalborg_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator denmark
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Chornobyl_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator russia
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Lourdes_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator france
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Bialystok_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator poland
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Baranavichy_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator lithuania
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Sebastea_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator byzantium
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level village
+	region Lucaya_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator mayans
+	building
+	{
+		type hinterland_farms farms
+	}
+}
+
+settlement
+{
+	level village
+	region Nepte_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement castle
+{
+	level town
+	region Arsuf_Province
+	year_founded 0
+	population 900
+	plan_set default_set
+	faction_creator damascus
+	building
+	{
+		type core_castle_building wooden_castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+}
+
+settlement castle
+{
+	level large_town
+	region Ulyanovsk_Province
+	year_founded 0
+	population 2000
+	plan_set default_set
+	faction_creator dzungaria
+	building
+	{
+		type core_castle_building castle
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+	building
+	{
+		type missiles bowyer
+	}
+	building
+	{
+		type equestrian stables
+	}
+	building
+	{
+		type hinterland_castle_roads c_roads
+	}
+	building
+	{
+		type castle_smith c_leather_tanner
+	}
+}
+
+settlement
+{
+	level large_town
+	region Wroclaw_Province
+	year_founded 0
+	population 9000
+	plan_set default_set
+	faction_creator poland
+	building
+	{
+		type core_building wooden_wall
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type barracks town_watch
+	}
+	building
+	{
+		type market corn_exchange
+	}
+}
+
+settlement
+{
+	level town
+	region Montgomery_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator wales
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Hassleholm_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator denmark
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Dresden_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator hre
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Craiova_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator hungary
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Aguelhok_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator mali
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Tambacounda_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator zimbabwe
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Kilkenny_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator ireland
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Nabq_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator uyunids
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement
+{
+	level town
+	region Eindhoven_Province
+	year_founded 0
+	population 1800
+	plan_set default_set
+	faction_creator hre
+	building
+	{
+		type core_building wooden_pallisade
+	}
+	building
+	{
+		type hinterland_farms farms
+	}
+	building
+	{
+		type market corn_exchange
+	}
+	building
+	{
+		type barracks town_watch
+	}
+}
+
+settlement castle
+{
+	level village
+	region Zenica_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator hungary
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Amorium_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator turks
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Palaeokastron_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator byzantium
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Niamey_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator zimbabwe
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Tarfaya_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Inverlochly_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator norway
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Klagenfurt_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator hre
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Albacete_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Suzdal_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator novgorod
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Voronezh_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator russia
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Theodosiopolis_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator byzantium
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Annaba_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Rabat_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator moors
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Kumertau_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator mongols
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Perm_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator mongols
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Birjand_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator india
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Al_Hofuf_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator uyunids
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Yoshkar_Ola_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator dzungaria
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+settlement castle
+{
+	level village
+	region Nekhel_Province
+	year_founded 0
+	population 250
+	plan_set default_set
+	faction_creator egypt
+	building
+	{
+		type core_castle_building motte_and_bailey
+	}
+	building
+	{
+		type castle_barracks garrison_quarters
+	}
+}
+
+
 
 ; ## DIPLOMACY - Relations Points
 

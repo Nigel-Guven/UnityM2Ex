@@ -133,7 +133,7 @@ script
             event    counter    norway_conversion_declined
             event    counter    norse_question
              date    0
-         end_add_events
+        end_add_events
 	
 		generate_random_counter	norway_conversion_timer 4 8	
         set_event_counter norway_conversion_accepted 0
@@ -307,9 +307,9 @@ script
         add_events
             event    counter    lithuania_conversion_accepted
             event    counter    lithuania_conversion_declined
-            event    counter lithuania_conversion_timer
-             date    0
-         end_add_events
+            event    counter 	lithuania_conversion_timer
+            date    0
+        end_add_events
 
         generate_random_counter    lithuania_conversion_timer 1 3
         set_event_counter lithuania_conversion_accepted 0
@@ -580,13 +580,13 @@ script
     
             inc_event_counter protestant_conversion_timer 1
             
-            if I_EventCounter protestant_conversion_timer >= 220 
+            if I_EventCounter protestant_conversion_timer >= 200 
                 terminate_monitor
             end_if
             
     end_monitor
 	
-	monitor_conditions I_EventCounter protestant_conversion_timer >= 215
+	monitor_conditions I_EventCounter protestant_conversion_timer >= 110
         
         
                 
@@ -618,7 +618,7 @@ script
 		
 	monitor_event FactionTurnStart FactionType hre
     
-        if I_EventCounter protestant_conversion_timer >= 218
+        if I_EventCounter protestant_conversion_timer >= 116
            and I_EventCounter protestant_conversion_hre_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -689,7 +689,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType england
     
-        if I_EventCounter protestant_conversion_timer >= 218
+        if I_EventCounter protestant_conversion_timer >= 136
            and I_EventCounter protestant_conversion_england_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -760,7 +760,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType ireland
     
-        if I_EventCounter protestant_conversion_timer >= 218
+        if I_EventCounter protestant_conversion_timer >= 138
            and I_EventCounter protestant_conversion_ireland_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -831,7 +831,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType scotland
     
-        if I_EventCounter protestant_conversion_timer >= 218
+        if I_EventCounter protestant_conversion_timer >= 136
            and I_EventCounter protestant_conversion_scotland_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -902,7 +902,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType france
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 130 
            and I_EventCounter protestant_conversion_france_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -973,7 +973,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType spain
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 134 
            and I_EventCounter protestant_conversion_spain_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1044,7 +1044,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType portugal
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 138 
            and I_EventCounter protestant_conversion_portugal_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1116,7 +1116,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType venice
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 148 
            and I_EventCounter protestant_conversion_venice_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1188,7 +1188,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType milan
     
-        if I_EventCounter protestant_conversion_timer >= 218
+        if I_EventCounter protestant_conversion_timer >= 146
            and I_EventCounter protestant_conversion_milan_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1260,7 +1260,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType sicily
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 156 
            and I_EventCounter protestant_conversion_sicily_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1331,7 +1331,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType hungary
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 124 
            and I_EventCounter protestant_conversion_hungary_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1403,7 +1403,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType poland
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 124 
            and I_EventCounter protestant_conversion_poland_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1474,7 +1474,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType denmark
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 128 
            and I_EventCounter protestant_conversion_denmark_accepted = 0            
 					   
             ;offer conversion to protestantism
@@ -1545,7 +1545,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType norway
     
-        if I_EventCounter protestant_conversion_timer >= 218 
+        if I_EventCounter protestant_conversion_timer >= 130 
            and I_EventCounter protestant_conversion_norway_accepted = 0
 			and I_EventCounter norway_conversion_accepted = 0
 					   
@@ -1619,7 +1619,7 @@ script
 	
 	monitor_event FactionTurnStart FactionType lithuania
     
-        if I_EventCounter protestant_conversion_timer >= 218
+        if I_EventCounter protestant_conversion_timer >= 150
            and I_EventCounter protestant_conversion_lithuania_accepted = 0
 			and I_EventCounter lithuania_conversion_accepted = 1
 					   
@@ -1769,7 +1769,7 @@ script
     
     monitor_event FactionTurnStart FactionType mongols
         
-        if I_EventCounter mongols_conversion_timer >= 126
+        if I_EventCounter mongols_conversion_timer >= 30
             and I_EventCounter mongols_conversion_accepted = 0
 
             historic_event mongols_conversion true factions { mongols, }

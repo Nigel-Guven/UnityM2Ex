@@ -15,7 +15,8 @@ pool America
 	unit Pikemen Mercs				exp 0 cost 530 replenish 0.08 - 0.25 max 4 initial 0 start_year 1350 religions { catholic orthodox pagan protestant }
 	
 pool Scotland_Ireland
-	regions Cork_Province Dublin_Province Wexford_Province Donegal_Province Galway_Province Carrickfergus_Province Edinburgh_Province Inverness_Province Aberdeen_Province Dumfries_Province Inveraray_Province
+	regions Cork_Province Dublin_Province Wexford_Province Donegal_Province Galway_Province Carrickfergus_Province Edinburgh_Province Inverness_Province Aberdeen_Province Dumfries_Province Inveraray_Province Kilkenny_Province Inverlochly_Province
+
 	unit merc galley,				exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { catholic } crusading
 	unit merc galley,				exp 0 cost 1000 replenish 0.02 - 0.10 max 1 initial 1
 	unit Mercenary Crossbowmen		exp 0 cost 860 replenish 0.04 - 0.13 max 2 initial 1
@@ -62,7 +63,7 @@ pool Scandinavia
 	unit Halberdiers				exp 0 cost 700 replenish 0.08 - 0.25 max 4 initial 0 start_year 1400 religions { catholic orthodox pagan protestant }
 	
 pool Russia
-	regions Kiev_Province Turov_Province Murom_Province Tzernigov_Province Kozelsk_Province Zhytomyr_Province Mykolaiv_Province Chornobyl_Province Wroclaw_Province
+	regions Kiev_Province Turov_Province Murom_Province Tzernigov_Province Kozelsk_Province Zhytomyr_Province Mykolaiv_Province Chornobyl_Province Wroclaw_Province Suzdal_Province
 
 	unit merc galley,				exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { catholic } crusading
 	unit merc galley,				exp 0 cost 1000 replenish 0.02 - 0.10 max 1 initial 1
@@ -78,7 +79,7 @@ pool Russia
 	unit Halberdiers				exp 0 cost 700 replenish 0.08 - 0.25 max 4 initial 0 start_year 1400 religions { catholic orthodox pagan protestant }
 	
 pool Russia_Viking
-	regions Novgorod_Province Tver_Province Pskov_Province Moscow_Province Belozersk_Province Viatka_Province Smolensk_Province Ryazan_Province Toropets_Province Hassleholm_Province Aalborg_Province Narva_Province
+	regions Novgorod_Province Tver_Province Pskov_Province Moscow_Province Belozersk_Province Viatka_Province Smolensk_Province Ryazan_Province Toropets_Province Hassleholm_Province Aalborg_Province Narva_Province Voronezh_Province Tikhvin_Province
 
 	unit merc galley,				exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { catholic } crusading
 	unit merc galley,				exp 0 cost 1000 replenish 0.02 - 0.10 max 1 initial 1
@@ -95,7 +96,7 @@ pool Russia_Viking
 	unit Halberdiers				exp 0 cost 700 replenish 0.08 - 0.25 max 4 initial 0 start_year 1400 religions { catholic orthodox pagan protestant }
 	
 pool Netherlands
-	regions Antwerp_Province Bruges_Province Utrecht_Province
+	regions Antwerp_Province Bruges_Province Utrecht_Province Eindhoven_Province Klagenfurt_Province Koblenz_Province
 	unit merc galley,				exp 0 cost 200 replenish 0.36 - 1.0 max 2 initial 1 religions { catholic } crusading
 	unit merc galley,				exp 0 cost 1000 replenish 0.03 - 0.15 max 2 initial 1
 	unit Mercenary Frankish Knights		exp 1 cost 1080 replenish 0.01 - 0.06 max 1 initial 0 end_year 1300 religions { catholic orthodox pagan }
@@ -200,7 +201,7 @@ pool Steppes
 	;unit Pikemen Mercs				exp 0 cost 530 replenish 0.08 - 0.25 max 4 initial 0 start_year 1350 religions { catholic orthodox pagan protestant }
 	
 pool Far_Steppes
-	regions Kazan_Province Samara_Province Yelabuga_Province Saransk_Province Ufa_Province Aksay_Province Embi_Province Jaiksk_Province Aktau_Province Turkmenbashi_Province Tengiz_Province Bugulma_Province Zhanaqala_Province Volga-Bulgar_Province
+	regions Kazan_Province Samara_Province Yelabuga_Province Saransk_Province Ufa_Province Aksay_Province Embi_Province Jaiksk_Province Aktau_Province Turkmenbashi_Province Tengiz_Province Bugulma_Province Zhanaqala_Province Volga-Bulgar_Province Perm_Province Kumertau_Province
 	unit Mongol Horse Archers		exp 0 cost 620 replenish 0.04 - 0.13 max 4 initial 1
 	unit Alan Light Cavalry			exp 0 cost 830 replenish 0.04 - 0.13 max 2 initial 1
 	unit AS Rocket Launcher			exp 0 cost 1650 replenish 0.03 - 0.06 max 2 initial 0  events { gunpowder_discovered mongols_invasion_warn }
@@ -208,7 +209,7 @@ pool Far_Steppes
 	
 	
 pool Steppes_Viking
-	regions Tbilisi_Province Kutais_Province Sokhumi_Province Azov_Province Cherson_Province Oleshe_Province Theodoro_Province Tana_Province Tmutarakan_Province
+	regions Tbilisi_Province Kutais_Province Sokhumi_Province Azov_Province Cherson_Province Oleshe_Province Theodoro_Province Tana_Province Tmutarakan_Province Ulyanovsk_Province Cheboksary_Province Yamantau_Province
 	unit Cuman Horse Archers C		exp 0 cost 620 replenish 0.04 - 0.13 max 4 initial 1
 	unit Alan Light Cavalry			exp 0 cost 830 replenish 0.04 - 0.13 max 2 initial 1
 	unit AS Rocket Launcher			exp 0 cost 1650 replenish 0.03 - 0.06 max 2 initial 0  events { gunpowder_discovered mongols_invasion_warn }
@@ -277,7 +278,7 @@ pool Switzerland
 	unit Halberdiers				exp 0 cost 700 replenish 0.08 - 0.25 max 4 initial 0 start_year 1400 religions { catholic orthodox pagan protestant }
 	
 pool West Balkans
-	regions Ragusa_Province Zara_Province Trieste_Province Budapest_Province Szeged_Province Mohacs_Province Zagreb_Province Zenica_Province
+	regions Ragusa_Province Zara_Province Trieste_Province Budapest_Province Szeged_Province Mohacs_Province Zagreb_Province Zenica_Province Miskolc_Province
 
 	unit merc galley,			exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { catholic } crusading
 	unit merc galley,			exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { islam } crusading
@@ -366,7 +367,7 @@ pool Spain
 	unit Halberdiers				exp 0 cost 700 replenish 0.08 - 0.25 max 4 initial 0 start_year 1400 religions { catholic orthodox pagan protestant }
 	
 pool Andalus
-	regions Mallorca_Province Murcia_Province Granada_Province Cordoba_Province Sevilla_Province Silves_Province
+	regions Mallorca_Province Murcia_Province Granada_Province Cordoba_Province Sevilla_Province Silves_Province Salamanca_Province Albacete_Province
 	unit merc galley,			exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { catholic } crusading
 	unit merc galley,			exp 0 cost 200 replenish 0.36 - 1.0 max 1 initial 1 religions { islam } crusading
 	unit merc galley,			exp 0 cost 1040 replenish 0.02 - 0.10 max 1 initial 1
@@ -391,7 +392,7 @@ pool Andalus
 	unit Halberdiers				exp 0 cost 700 replenish 0.08 - 0.25 max 4 initial 0 start_year 1400 religions { catholic orthodox pagan protestant }
 	
 pool Northern_Italy
-	regions Milan_Province Turin_Province Genoa_Province Ajaccio_Province Venice_Province Mantua_Province Padua_Province Bologna_Province Florence_Province Ancona_Province Ravenna_Province Roman_Province
+	regions Milan_Province Turin_Province Genoa_Province Ajaccio_Province Venice_Province Mantua_Province Padua_Province Bologna_Province Florence_Province Ancona_Province Ravenna_Province Roman_Province Pisa_Province Locarno_Province
 	unit merc galley,			exp 0 cost 200 replenish 0.36 - 1.0 max 2 initial 1 religions { catholic } crusading
 	unit merc galley,			exp 0 cost 1040 replenish 0.04 - 0.20 max 2 initial 1
 	unit Mercenary Frankish Knights		exp 0 cost 1080 replenish 0.02 - 0.10 max 2 initial 0 end_year 1300 religions { catholic orthodox pagan }
@@ -495,7 +496,7 @@ pool Anatolia
 	unit Mudjahideen Cavalry		exp 0 cost 220 replenish 0.15 - 0.35 max 4 initial 1  end_year 1350 religions { islam } crusading
 	
 pool Asia_Minor
-	regions Mytilene_Province Abydus_Province Smyrna_Province Isparta_Province Rhodes_Province Nicaea_Province Dorylaeum_Province
+	regions Mytilene_Province Abydus_Province Smyrna_Province Isparta_Province Rhodes_Province Nicaea_Province Dorylaeum_Province Theodosiopolis_Province
 	unit merc galley,			exp 0 cost 200 replenish 0.36 - 1.0 max 2 initial 1 religions { islam } crusading
 	unit merc galley,			exp 0 cost 1040 replenish 0.06 - 0.18 max 1 initial 0
 	unit Alan Light Cavalry			exp 0 cost 830 replenish 0.04 - 0.13 max 2 initial 1
@@ -580,7 +581,7 @@ pool Levant
 	unit Syrian Auxiliaries			exp 0 cost 860 replenish 0.04 - 0.13 max 2 initial 1 end_year 1450
 
 pool Egypt
-	regions Barqa_Province Awjila_Province Tobruk_Province Siwa_Province Cairo_Province Alexandria_Province Dumyat_Province Kharga_Province
+	regions Barqa_Province Awjila_Province Tobruk_Province Siwa_Province Cairo_Province Alexandria_Province Dumyat_Province Kharga_Province Masyaf_Province Banyas_Province Arsuf_Province
 	unit merc galley,			exp 0 cost 200 replenish 0.36 - 1.0 max 2 initial 1 religions { islam } crusading
 	unit merc galley,			exp 0 cost 1040 replenish 0.06 - 0.18 max 1 initial 1
 	unit Bedouin Cavalry			exp 0 cost 630 replenish 0.04 - 0.13 max 2 initial 1 religions { islam pagan }
@@ -593,7 +594,7 @@ pool Egypt
 	unit Syrian Auxiliaries			exp 0 cost 860 replenish 0.04 - 0.13 max 2 initial 1 end_year 1450
 
 pool West_Africa
-	regions Arguin_Province Jolof_Province
+	regions Arguin_Province Jolof_Province Nepte_Province Rabat_Province Annaba_Province
 	unit Sudanese Tribesmen Mercs		exp 0 cost 440 replenish 0.11 - 0.33 max 6 initial 1
 
 pool Nubia
@@ -645,7 +646,7 @@ pool Lower_Persia
 	unit Dismounted Archers			exp 0 cost 730 replenish 0.04 - 0.13 max 3 initial 0 start_year 1200 events { mongols_invasion_warn }
 	
 pool India
-	regions Iranshahr_Province Minab_Province
+	regions Iranshahr_Province Minab_Province Birjand_Province
 	unit Elephants			exp 0 cost 2375 replenish 0.02 - 0.04 max 4 initial 1  events { gunpowder_discovered }
 	unit merc galley,			exp 0 cost 1040 replenish 0.06 - 0.18 max 1 initial 1
 
@@ -656,7 +657,7 @@ pool LosAztecas
 	unit Tlaxcalan Mercenaries	exp 0 cost 400 replenish 0.12 - 0.36 max 4 initial 1
 
 pool MexicoSouth
-	regions Huaxtepec_Province Tixtla_Province Tototepec_Province
+	regions Huaxtepec_Province Tixtla_Province Tototepec_Province Lucaya_Province
 	unit Native Archers	exp 0 cost 450 replenish 0.12 - 0.36 max 4 initial 1
 	unit Native Mercenaries	exp 0 cost 300 replenish 0.06 - 0.18 max 4 initial 1
 	unit Tlaxcalan Mercenaries	exp 0 cost 400 replenish 0.12 - 0.36 max 4 initial 1
@@ -668,7 +669,7 @@ pool Libya
 	unit Tuareg Camel Spearmens	exp 0 cost 1020 replenish 0.08 - 0.25 max 2 initial 1
 
 pool Sahara
-	regions Djanet_Province Aguelhok_Province Taoudenni_Province Tambacounda_Province Niamey_Province Tarfaya_Province
+	regions Djanet_Province Aguelhok_Province Taoudenni_Province Tambacounda_Province Niamey_Province Tarfaya_Province Al Hofuf_Province
 	unit Sudanese Tribesmen Mercs	exp 0 cost 440 replenish 0.04 - 0.13 max 4 initial 1
 	unit Dismounted Tuareg	exp 0 cost 720 replenish 0.11 - 0.33 max 4 initial 1
 	unit Tuareg Camel Spearmens	exp 0 cost 1020 replenish 0.08 - 0.25 max 2 initial 1
@@ -710,7 +711,7 @@ pool DeepArabiaDesert
 	unit Bedouin Cavalry	exp 0 cost 630 replenish 0.04 - 0.13 max 2 initial 1
 
 pool Aralsk
-	regions Jandaq_Province Dakhly_Province
+	regions Jandaq_Province Dakhly_Province Yoshkar_Ola_Province
 	unit Cuman Horse Archers C	exp 0 cost 620 replenish 0.04 - 0.13 max 4 initial 1
 	unit Alan Light Cavalry	exp 0 cost 830 replenish 0.04 - 0.13 max 2 initial 1
 	unit Persian Mercenaries	exp 0 cost 660 replenish 0.08 - 0.25 max 4 initial 1
@@ -718,7 +719,7 @@ pool Aralsk
 	unit Turkomans Mercs	exp 0 cost 740 replenish 0.02 - 0.10 max 2 initial 1
 	
 pool Emirates
-	regions Sharjah_Province
+	regions Sharjah_Province Nabq_Province Nekhel_Province
 	unit Bedouin Cavalry	exp 0 cost 630 replenish 0.04 - 0.13 max 2 initial 1
 	unit Bedouin Camel Riders	exp 0 cost 920 replenish 0.04 - 0.13 max 2 initial 1
 	unit Persian Mercenaries	exp 0 cost 660 replenish 0.08 - 0.25 max 4 initial 1
